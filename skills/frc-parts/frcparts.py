@@ -28,6 +28,8 @@ import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+LIBRARY = HERE.parent.parent / "frc-parts-library"
+REPO = "https://github.com/Reissimpson/claude-frc-design-tools"
 AGENT = "Mozilla/5.0 (compatible; frc-parts-library/1.0)"
 CAD_ENDINGS = (".step", ".stp", ".x_t", ".x_b", ".sldprt", ".sldasm", ".igs", ".iges", ".stl", ".3mf")
 MAX_BYTES = 400 * 1024 * 1024
@@ -196,9 +198,14 @@ def save(p, out, prefer, key=""):
         res["note"] = "; ".join(notes + [s["note"]] if s.get("note") else notes) or None
         return res
     if p.get("drawn_step") and prefer != "official":
+        try:
+            data = drawing(p["drawn_step"])
+        except Exception as e:
+            res["note"] = "; ".join(notes + [f"Our drawing didn't download ({e}). Get it with: git clone --depth 1 {REPO}"])
+            return res
         out.mkdir(parents=True, exist_ok=True)
         f = out / (Path(p["drawn_step"]).stem + " (drawn).step")
-        shutil.copyfile(HERE / p["drawn_step"], f)
+        f.write_bytes(data)
         res.update(files=[str(f)], **{"from": "our drawing"},
                    note="; ".join(notes + ["Drawn to listed dimensions. It is not the manufacturer's file."]))
         return res
@@ -207,6 +214,16 @@ def save(p, out, prefer, key=""):
         notes.append("No CAD link in the catalog." + (" Try the product page: " + pages[0] if pages else ""))
     res["note"] = "; ".join(notes)
     return res
+
+
+def drawing(path):
+    """Our own drawing: from the full repository if it is here, else from GitHub."""
+    if (LIBRARY / path).exists():
+        return (LIBRARY / path).read_bytes()
+    data = ask(f"https://raw.githubusercontent.com/{REPO.split('.com/')[1]}/main/frc-parts-library/{path}")[0]
+    if ending(data) is None:
+        raise ValueError("not a CAD file")
+    return data
 
 
 def glob_safe(s):

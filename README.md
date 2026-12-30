@@ -1,38 +1,43 @@
 # Claude FRC Design Tools
 
-Tools for designing FRC robots with Claude or another AI agent. They work without AI too.
+Tools for designing FRC robots with Claude or another AI agent. The parts library works without AI too.
+
+## Start designing
+
+**1. Add it to Claude, once.**
+
+- **Claude app or claude.ai:** open [Customize > Plugins](https://claude.ai/customize/plugins), choose **Add > Add marketplace**, and enter `Reissimpson/claude-frc-design-tools`. Then add **frc-design**.
+- **Claude Code:** type `/plugin install frc-design --marketplace Reissimpson/claude-frc-design-tools`
+- **Another AI agent:** paste this in front of your request: `Clone https://github.com/Reissimpson/claude-frc-design-tools and follow its AGENTS.md.`
+
+**2. Start a new chat and say what you want.** For example:
+
+> Design an over-the-bumper intake for this year's game piece, on a 27 x 27 in swerve robot. Show me a first version in 3D.
+
+Claude picks a layout, gets the CAD for the real parts and builds a first version. Then tell it what's wrong, and go again.
+
+**If downloads are blocked:** Claude's sandbox may not reach the manufacturers' sites. It then uses the drawings from this repository, or gives you links to click. To fix that, allow the hosts listed in [`AGENTS.md`](AGENTS.md) in your network settings.
+
+## What's in it
 
 | Folder | What it is |
 |---|---|
-| [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts with links to each manufacturer's own CAD, a tool that downloads them, and 426 parts drawn by Claude as STEP files |
-| [`skills`](skills) | Four skills that teach Claude how to design robots, printed parts, threads and wiring |
+| [`skills`](skills) | Six skills: a quick start, the parts tool, a robot rulebook, design style, printed threads and wiring |
+| [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts as a spreadsheet, and 426 parts drawn by Claude as STEP files |
 | [`design-log`](design-log) | An empty log for your own corrections, which the skills read |
 
-## Get a part's CAD
+## Get a part's CAD without AI
 
 You need Python 3.8 or later, and nothing else.
 
 ```
 git clone https://github.com/Reissimpson/claude-frc-design-tools
-cd claude-frc-design-tools/frc-parts-library
+cd claude-frc-design-tools/skills/frc-parts
 python frcparts.py search kraken x60
 python frcparts.py get WCP-0940 REV-21-1650
 ```
 
 The files land in a folder named `cad`. No Python? Open [`catalog.csv`](frc-parts-library/catalog.csv), search for the part and use its link.
-
-## Use it with an AI agent
-
-Give the agent this repository. [`AGENTS.md`](AGENTS.md) tells it how to find and download parts. For example:
-
-> Clone https://github.com/Reissimpson/claude-frc-design-tools, read AGENTS.md, then get the CAD for an SDS MK5n and a Kraken X60.
-
-The agent needs internet access to the manufacturers' sites. If its sandbox blocks them, allow the hosts listed in `AGENTS.md`.
-
-## Add the skills to Claude
-
-- **Claude Code:** copy the folders in `skills` to `~/.claude/skills`.
-- **Claude app:** zip one skill's folder and upload it under your skill settings.
 
 ## Good to know
 

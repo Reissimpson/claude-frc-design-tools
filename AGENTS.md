@@ -1,8 +1,10 @@
 # For AI agents
 
+Asked to design a robot or mechanism? Read `skills/start-frc-robot/SKILL.md` first and follow it.
+
 ## Get CAD for an FRC part
 
-Run these in `frc-parts-library`. Python 3.8 or later, no packages.
+Run these in `skills/frc-parts`. Python 3.8 or later, no packages.
 
 ```
 python frcparts.py search bearing 1/2 hex --brand rev --json   # find parts; every word must match
@@ -31,6 +33,8 @@ Read the skill that fits before you design: `skills/<name>/SKILL.md`.
 
 | Skill | Read it before |
 |---|---|
+| `start-frc-robot` | A new design that starts from nothing |
+| `frc-parts` | Any bought part, or a blocked download |
 | `cad-design-style` | Any CAD change |
 | `frc-robot-rulebook` | Anything on an FRC robot |
 | `printed-part-threads` | Any screw that holds in a 3D print |

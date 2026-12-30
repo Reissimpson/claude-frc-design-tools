@@ -1,0 +1,12 @@
+{
+  "name": "frc-design-tools",
+  "description": "Tools for designing FRC robots with Claude",
+  "owner": { "name": "Reissimpson" },
+  "plugins": [
+    {
+      "name": "frc-design",
+      "source": "./",
+      "description": "Design FRC robots with Claude: a robot rulebook, design, print and wiring skills, and a search and download tool for about 1,500 real parts."
+    }
+  ]
+}

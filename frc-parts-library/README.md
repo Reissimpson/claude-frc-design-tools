@@ -13,6 +13,8 @@
 
 ## Commands
 
+Run these in [`skills/frc-parts`](../skills/frc-parts).
+
 | Command | What it does |
 |---|---|
 | `python frcparts.py search spacer 1/2 hex` | Find parts. Every word must match |
@@ -29,7 +31,7 @@ Put `#` in quotes, as in `search "#25" sprocket`, or your shell drops it.
 
 | File | What it is |
 |---|---|
-| `catalog.json` | The catalog, for programs and AI agents |
+| [`../skills/frc-parts/catalog.json`](../skills/frc-parts/catalog.json) | The catalog, for programs and AI agents |
 | `catalog.csv` | The same as a spreadsheet, one row for each part number |
 | `drawn-parts/step` | Our drawings as STEP, one for each size that is sold |
 | `drawn-parts/partdown` | The adjustable originals, in the text format of 3D Builds, the CAD tool in Claude. Change the tooth count or length and export again |
@@ -60,7 +62,7 @@ Put `#` in quotes, as in `search "#25" sprocket`, or your shell drops it.
 
 ## Add or fix a part
 
-Edit `catalog.json`, then open a pull request. A part looks like this:
+Edit `skills/frc-parts/catalog.json`, then open a pull request. A part looks like this:
 
 ```json
 {

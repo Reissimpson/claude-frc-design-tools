@@ -1,0 +1,9 @@
+{
+  "name": "frc-design",
+  "description": "Design FRC robots with Claude: a robot rulebook, design, print and wiring skills, and a search and download tool for about 1,500 real parts.",
+  "author": { "name": "Reissimpson" },
+  "homepage": "https://github.com/Reissimpson/claude-frc-design-tools",
+  "repository": "https://github.com/Reissimpson/claude-frc-design-tools",
+  "license": "MIT",
+  "keywords": ["frc", "robotics", "cad"]
+}

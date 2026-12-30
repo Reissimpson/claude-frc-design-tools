@@ -59,7 +59,7 @@ Look in this order:
 
 ### If a parts library is at hand
 
-This repository has one, `frc-parts-library/`: a catalog of about 1,500 parts and a download tool. `python frcparts.py search kraken`, then `python frcparts.py get WCP-0940`.
+These tools have one: a catalog of about 1,500 parts and a download tool. Load the `frc-parts` skill to use it.
 
 - Look there first, so that no file is fetched twice. Keep every manufacturer's file that gets fetched in your own project's folder. Don't add manufacturers' files to a public library: link to them.
 - **Don't change a library while building a robot.** If a part is missing, get it, use it, and offer to add it.
