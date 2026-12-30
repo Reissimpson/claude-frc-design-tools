@@ -27,7 +27,7 @@ Claude picks a layout, gets the CAD for the real parts and builds a first versio
 
 ## The viewer
 
-![A robot frame and intake in the viewer](docs/viewer.png)
+![A whole 2026 robot in the viewer](docs/viewer.png)
 
 Claude can make [a viewer](skills/cad-viewer/SKILL.md) for each design: a web page with Onshape-style controls that opens fast, also on a phone.
 
