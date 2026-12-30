@@ -7,14 +7,7 @@ description: "Make a fast web viewer for a CAD design, with Onshape-style contro
 
 The model is built in 3D Builds, and looked at here. The viewer opens fast, also on a phone, and never changes the design. It makes the loop short: **Claude builds, the user looks and draws on the parts, Claude reads that and fixes it, until it's right.**
 
-A design has up to two pages. Keep refreshing the same ones:
-
-| Page | For | Has |
-|---|---|---|
-| **Editor** | The user, and people who work on the design | Everything: notes, drawings, Send to Claude, earlier versions, the link to 3D Builds |
-| **Viewer** | Anyone else | Only looking: turn, hide, section, measure, move joints and positions |
-
-Neither page changes the model itself. In the editor, the user marks what to change, and Claude makes the change. Make the viewer when the user wants to share the design. Always give the user the editor's link first, and the 3D Builds link second.
+Give every design one viewer page and refresh that same page. Always give the user the viewer's link first, and the 3D Builds link second.
 
 ## Make one
 
@@ -29,13 +22,11 @@ node tools/refresh.mjs --cad ./cad.sh --project robot/project --out robot/viewer
 - It ends with the list of files to publish. It also keeps every version in `viewer-history/` beside the project folder. Keep that folder with the project.
 - `--source` takes the link of the 3D Builds page, for the button that leads there.
 
-**Then publish** the files that it lists as one artifact, titled "<Design> editor", with the `history/` folder kept. It starts private, and should stay so, or be shared only with people who work on the design. Give it these capabilities, or notes, drawings and saved views won't work:
+**Then publish** the files that it lists as one artifact, titled "<Design> viewer", with the `history/` folder kept. It starts private, and sharing it is up to the user. Give it these capabilities, or notes, drawings and saved views won't work:
 
 ```json
 {"db": {"rules": [{"path": "notes", "read": "interact", "write": "interact"}, {"path": "ink", "read": "interact", "write": "interact"}]}, "user": {"scopes": ["profile"]}, "comments": {}, "assets": {}, "dictation": {}}
 ```
-
-**To share it,** add `--share robot/shared` to the same command. That makes a second folder: the same model without notes, drawings, history or the link to 3D Builds. Publish it as an artifact of its own, titled "<Design> viewer", with no capabilities. The user decides who can open it. From then on, refresh both pages.
 
 **Without Claude artifacts:** the folder is a plain web page. Run `python3 -m http.server` in it, or put it on any web host. Everything works except notes, drawings and views saved online.
 
@@ -52,7 +43,7 @@ node tools/refresh.mjs --cad ./cad.sh --project robot/project --out robot/viewer
 
 ## After every save
 
-Run the same command again, and publish the files that it lists to the same pages. Remove the ones that it names for removal. Skip it for a save that changes no shape, place, color, joint or position. The open page updates itself and keeps the camera.
+Run the same command again, and publish the files that it lists to the same page. Remove the ones that it names for removal. Skip it for a save that changes no shape, place, color, joint or position. The open page updates itself and keeps the camera.
 
 ## The review, at the start of every round
 
@@ -73,6 +64,6 @@ On a shared page, others may have written notes. Check with the user before a bi
 ## Limits
 
 - Keep a design under about 3.5 million triangles. The command prints the count. Threads, bent wires and bought parts weigh the most.
-- Everyone who can open the editor can see its earlier versions. Only people with at least Contributor access can read or leave notes there.
+- Everyone who can open the page can see its earlier versions.
 - Motor and ball simulations are estimates that were never checked against a real robot. Compare settings with them, and don't promise numbers.
 - Don't edit the files in `tools/page` for one design. Put what only that design needs in `viewer-layer/` beside the project. See the end of [LINES.md](LINES.md).

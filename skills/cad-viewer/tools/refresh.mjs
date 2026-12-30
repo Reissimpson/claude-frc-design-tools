@@ -3,13 +3,12 @@
 //
 //   node refresh.mjs --cad <3D Builds command> --project <folder with main.asm.txt> --out <folder for the viewer>
 //        [--source <link of the 3D Builds page>] [--title "Name"] [--still yes] [--at <time>] [--keep yes]
-//        [--share <folder for a view-only copy>] [--history <folder>, or no] [--groups <file>, or no] [--layer <folder>, or no]
+//        [--history <folder>, or no] [--groups <file>, or no] [--layer <folder>, or no]
 //
 // <3D Builds command> is one file that runs it, called as: <command> model.build <folder> '<JSON>'.
 // The design is built twice, the second time with every joint moved a little, which shows the viewer what each joint
 // carries. --still yes skips that, and the viewer then has no joints.
 // Beside the project folder it looks for viewer-history/ (which it makes), viewer-groups.json and viewer-layer/.
-// --share makes a second page to give to other people: no notes, drawings, history or link to the 3D Builds page.
 // --at is the time of the last save, as in 2026-01-31T18:00:00Z, if that was a while ago.
 import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -45,17 +44,6 @@ function call(where, name, asked) {
   });
 }
 const bodiesOf = (v) => (v.parts || []).map((p) => `"${p.name}": about x ${p.xMm.join('..')}, y ${p.yMm.join('..')}, z ${p.zMm.join('..')} mm${p.mm3 != null ? `, ${p.mm3} mm3` : ''}${p.mass ? `, ${p.mass.value} ${p.mass.unit}` : ''}`);
-
-// The page for sharing: the same model, with everything left out that belongs to the design's own review.
-function share(files) {
-  if (resolve(arg.share) === resolve(arg.out)) throw Error('--share needs a folder of its own'); const own = files.filter((f) => !/^history/.test(f));
-  for (const f of own) {
-    const to = join(arg.share, f); mkdirSync(dirname(to), { recursive: true }); if (!/^(model|light)\.json$|^index\.html$/.test(f)) { copyFileSync(join(arg.out, f), to); continue; } let t = readFileSync(join(arg.out, f), 'utf8');
-    if (f === 'index.html') { if (!t.includes('<html lang="en">')) throw Error('index.html has changed'); t = t.replace('<html lang="en">', '<html lang="en" data-view="only">'); } else if (arg.source) t = t.replaceAll(JSON.stringify(arg.source), '""');
-    if (arg.source && t.includes(arg.source)) throw Error(`${f} still has the link of the 3D Builds page`); writeFileSync(to, t);
-  }
-  console.log(`the page for sharing is in ${arg.share}. Publish it as a second artifact: ${own.join(', ')}`);
-}
 
 // An export leaves out the colours of single faces, as in "color label.top". In a scratch copy, each of them gets a note on the
 // same faces, whose name tells the colour, because notes are exported with the faces that they stand on.
@@ -110,7 +98,6 @@ if (!r.status) {
   // The shared viewer comes along each time, so that no design falls behind.
   const base = join(dirname(fileURLToPath(import.meta.url)), 'page'); if (existsSync(join(base, 'viewer.js'))) { for (const f of ['index.html', 'viewer.css', 'viewer.js']) copyFileSync(join(base, f), join(arg.out, f)); files.push('index.html', 'viewer.css', 'viewer.js'); }
   try { thumb(arg.out); files.push('thumb.png'); } catch (e) { console.error('No preview picture was made:', e.message); }
-  console.log(`the viewer is in ${arg.out}. Publish: ${files.join(', ')}`);
-  if (arg.share) try { share(files); } catch (e) { console.error('The page for sharing was not made:', e.message); }
+  console.log(`the viewer is in ${arg.out}. Publish:  ${files.join(', ')}`);
 }
 console.log(`done in ${secs()}`); process.exit(r.status ?? 1);
