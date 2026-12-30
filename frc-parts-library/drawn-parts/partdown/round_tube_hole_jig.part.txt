@@ -1,0 +1,26 @@
+partdown 2
+part "Round tube hole jig" {
+  // A printed cap that goes over a round tube's end and guides a drill. It has the same settings as FRCDesignLib's.
+  material "PETG"
+  color "#5a5d63"
+
+  param tube_id: length = 28.575 in 12.7..101.6 "Tube inside diameter"
+  param tube_od: length = 31.75 in 15.24..106.68 "Tube outside diameter"
+  param hole_size: length = 5.08 in 2.54..12.7 "Hole size"
+  param edge: length = 12.7 in 5.08..76.2 "Hole's distance from the tube's end"
+  param clearance: length = 0.2032 in 0..0.762 "Gap to the tube"
+  let wall = 6.35
+  let height = edge + 12.7
+
+  // The tube's end sits on the floor of the ring-shaped slot.
+  sketch outside_plan on xy { outline = circle(d: tube_od + 2 * wall) }
+  jig = extrude(outside_plan, height + wall)
+  sketch slot_plan on jig.top { ring = circle(d: tube_od + 2 * clearance) - circle(d: tube_id - 2 * clearance) }
+  tube_slot = cut(slot_plan, depth: height)
+  sketch drill_plan on xz { drill = circle(d: hole_size, center: [0, wall + edge]) }
+  drill_hole = cut(drill_plan, both: true)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, height + wall], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

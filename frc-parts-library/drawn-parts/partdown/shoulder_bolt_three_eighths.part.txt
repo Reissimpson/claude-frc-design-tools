@@ -1,0 +1,22 @@
+partdown 2
+part "Shoulder bolt, 3/8 in, 5/16 in thread" {
+  // Made to official dimensions, measured from WCP-0106 and WCP-0351. It is not the maker's own file.
+  bought
+  designation "Shoulder bolt, 3/8 x {shoulder:inch} in, 5/16 in thread"
+  material "alloy steel" (density: 0.00785 g/mm3)
+  color "#6b6f75"
+
+  // 0 = 5/16 in long, 5/16-18, WCP-0106
+  // 1 = 3/8 in long, 5/16-18 or 5/16-24, WCP-0351, WCP-0352
+  param size: count = 0 in 0..1 "Shoulder: 0 = 5/16 in long, 5/16-18, 1 = 3/8 in long, 5/16-18 or 5/16-24"
+  let shoulder = [7.9375, 9.525][size]
+
+  // Its head's underside is at Z = 0. The thread is drawn as a plain rod.
+  sketch half_plan on xz { half = polygon([[0, -shoulder - 12.7], [3.96875, -shoulder - 12.7], [3.96875, -shoulder], [4.7371, -shoulder], [4.7371, 0], [7.00024, 0], [7.00024, 4.25196], [0, 4.25196]]) }
+  bolt = revolve(half_plan, axis: y)
+  sketch key_plan on bolt.top { outline = ngon(6, across: 4.7625) }
+  key = cut(key_plan, depth: 2.55118)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -shoulder - 12.7], z: [0, 0, 1], x: [1, 0, 0])
+}

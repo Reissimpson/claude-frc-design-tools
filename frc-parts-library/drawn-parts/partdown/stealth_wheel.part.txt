@@ -1,0 +1,36 @@
+partdown 2
+part "AndyMark stealth wheel" {
+  // Made to official dimensions, measured from am-3155, 3436, 4716, 4718, 2647 and 3435. It is not the maker's own file.
+  bought
+  param size: count = 2 in 0..2 "Size: 0 = 2 in, 1 = 3 in, 2 = 4 in"
+  param bore: count = 0 in 0..1 "Bore: 0 = 1/2 in hex, 1 = 3/8 in hex"
+  param durometer: count = 3 in 0..4 "Durometer: 0 = 35A green, 1 = 40A orange, 2 = 50A blue, 3 = 60A black, 4 = 80A gray"
+  let number = [[3155, 3436], [4716, 4718], [2647, 3435]][size][bore]
+  let shore = [35, 40, 50, 60, 80][durometer]
+  designation "am-{number}, {shore}A"
+  material "Rubber" (density: 0.00115 g/mm3)
+  // Black is 60A. AndyMark's 35A is green (#3f9b4b), 40A is orange (#e8792b), 50A is blue (#2f6fb5) and 80A is gray (#8a8a8a).
+  color "#2b2b2b"
+
+  let od = [50.8, 76.2, 101.6][size]
+  let width = 25.4
+  let rim = [33.528, 58.42, 83.82][size]
+  let boss = 22.86
+  let web = 3.81
+  // How far the six ribs stand up from the closed side.
+  let rib_top = [19.05, 12.7, 12.7][size]
+
+  sketch wheel_plan on xy { outline = circle(d: od) }
+  wheel = extrude(wheel_plan, width, both: true)
+  // One side is open, and the web closes the other.
+  sketch pocket_plan on wheel.top { pocket = circle(d: rim) - circle(d: boss) }
+  pocket = cut(pocket_plan, depth: width - web)
+  sketch rib_plan on xy(web - width / 2) { ribs = spin(rect(rim / 2, 2.54, center: [rim / 4 + boss / 4, 0]), count: 6) & (circle(d: rim) - circle(d: boss)) }
+  ribs = extrude(rib_plan, rib_top - web)
+  let hex = [12.7, 9.525][bore]
+  sketch bore_plan on wheel.top { outline = ngon(6, across: hex) }
+  bore_cut = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

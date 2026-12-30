@@ -1,0 +1,25 @@
+partdown 2
+part "Nut, M3" {
+  // Made to the sizes listed for the DIN 985, ISO 4032 and ISO 4035 standards. It is not the maker's own file.
+  bought
+  designation "M3 nut, {height} mm high"
+  material "Steel 1018"
+  color "#b4b8bd"
+
+  // 0 = lock nut, DIN 985
+  // 1 = hex nut, ISO 4032
+  // 2 = thin hex nut, ISO 4035
+  param size: count = 0 in 0..2 "Nut: 0 = lock nut, DIN 985, 1 = hex nut, ISO 4032, 2 = thin hex nut, ISO 4035"
+  let height = [4, 2.4, 1.8][size]
+  let collar = [1.2, 0.1, 0.1][size]
+
+  sketch plan on xy { outline = ngon(6, across: 5.5) }
+  nut = extrude(plan, height)
+  sketch collar_plan on nut.top { ring = circle(d: 5.225) }
+  collar_edge = cut(collar_plan, depth: collar, outside: true)
+  thread_hole = hole(nut.bottom, at: [0, 0], d: 2.5)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, height], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

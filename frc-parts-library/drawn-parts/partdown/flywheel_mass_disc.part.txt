@@ -1,0 +1,16 @@
+partdown 2
+part "Thrifty 3 in flywheel mass disc" {
+  // Made to official dimensions, measured from The Thrifty Bot's drawing of TTB-0336. It is not the maker's own file.
+  bought
+  designation "TTB-0336"
+  material "Steel" (density: 0.00785 g/mm3)
+  color "#2b2b2b"
+  let width = 6.35
+
+  // rough: the middle hole is scaled off the drawing, and the pockets for the bolt heads and nuts are left out.
+  sketch disc_plan on xy { outline = circle(d: 60.2742) - circle(d: 33.02) - spin(circle(d: 4.9784, center: [23.8125, 0]), count: 6) }
+  disc = extrude(disc_plan, width, both: true)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

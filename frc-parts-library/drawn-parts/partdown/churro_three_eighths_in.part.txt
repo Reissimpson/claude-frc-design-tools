@@ -1,0 +1,18 @@
+partdown 2
+part "Hex churro lite, 3/8 in" {
+  // Made to official dimensions, measured from AndyMark am-5867. It is not the maker's own file.
+  bought
+  designation "AndyMark am-5867, cut to {length:inch} in"
+  material "6061-T6"
+  color "#c9cdd2"
+
+  param length: length = 152.4 in 12.7..1193.8 "Length"
+
+  // A hexagon with a round groove along each flat, along X.
+  sketch section on yz { outline = ngon(6, across: 9.398) - spin(circle(d: 2.1336, center: [4.699, 0]), count: 6) - circle(d: 4.318) }
+  churro = extrude(section, length)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame finish = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -9.398 / sqrt(3)], z: [0, 0, 1], x: [1, 0, 0])
+}

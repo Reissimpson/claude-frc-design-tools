@@ -1,0 +1,21 @@
+partdown 2
+part "Drill bushing, press fit" {
+  // Made to official dimensions, measured from WCP-0320, 0321 and 0322. It is not the maker's own file.
+  bought
+  designation "Press fit drill bushing, {bore:inch} in"
+  material "alloy steel" (density: 0.00785 g/mm3)
+  color "#6b6f75"
+
+  // 0 = 0.196 in, #10 clearance, WCP-0321
+  // 1 = 0.159 in, #10-32 tap, WCP-0320
+  // 2 = 0.250 in, WCP-0322
+  param size: count = 0 in 0..2 "Drill: 0 = 0.196 in, #10 clearance, 1 = 0.159 in, #10-32 tap, 2 = 0.250 in"
+  let bore = [4.9784, 4.0386, 6.35][size]
+
+  sketch half_plan on xz { half = polygon([[bore / 2, 0], [5.99948, 0], [5.99948, 1.524], [4.7625, 1.524], [4.7625, 11.049], [bore / 2, 11.049]]) }
+  bushing = revolve(half_plan, axis: y)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, 11.049], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

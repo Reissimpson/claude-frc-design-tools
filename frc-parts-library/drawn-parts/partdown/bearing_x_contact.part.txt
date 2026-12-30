@@ -1,0 +1,45 @@
+partdown 2
+part "X-contact bearing, 1 to 10 in bore" {
+  // Made to the sizes listed for WCP's X-contact bearings, 14 of them checked against WCP's files, and ThriftyBot's. It is not the maker's own file.
+  bought
+  designation "X-contact bearing, {bore:inch} x {od:inch} x {width:inch} in"
+  material "bearing steel" (density: 0.0078 g/mm3)
+  color "#aeb3b9"
+
+  // 0 = 3 in ID, 3.5 in OD, WCP-0357, WCP-0887, TTB-0026, TTB-0114
+  // 1 = 4 in ID, 4.5 in OD, WCP-0216, TTB-0091
+  // 2 = 6 in ID, 6.5 in OD, WCP-0302, TTB-0328
+  // 3 = 1 in ID, 1.375 in OD, WCP-1868
+  // 4 = 1.5 in ID, 1.875 in OD, WCP-1869
+  // 5 = 1.75 in ID, 2.125 in OD, WCP-1870
+  // 6 = 2 in ID, 2.5 in OD, WCP-1871
+  // 7 = 2.5 in ID, 3 in OD, WCP-1503, TTB-0039, TTB-0115
+  // 8 = 2.5 in ID, 3.125 in OD, WCP-1111
+  // 9 = 3.5 in ID, 4 in OD, WCP-0037, WCP-0896, TTB-0003, TTB-0050
+  // 10 = 4.5 in ID, 5 in OD, WCP-1557
+  // 11 = 5 in ID, 5.5 in OD, WCP-2499
+  // 12 = 5.5 in ID, 6 in OD, TTB-0329
+  // 13 = 7 in ID, 7.5 in OD, WCP-2500, TTB-0327
+  // 14 = 7.5 in ID, 8 in OD, TTB-0362
+  // 15 = 8 in ID, 8.5 in OD, WCP-0337
+  // 16 = 9 in ID, 9.5 in OD, WCP-2501
+  // 17 = 10 in ID, 10.5 in OD, WCP-1045
+  param size: count = 0 in 0..17 "Bearing, 0 to 17 (the list is at the top of this part)"
+  let bore = [76.2, 101.6, 152.4, 25.4, 38.1, 44.45, 50.8, 63.5, 63.5, 88.9, 114.3, 127, 139.7, 177.8, 190.5, 203.2, 228.6, 254][size]
+  let od = [88.9, 114.3, 165.1, 34.925, 47.625, 53.975, 63.5, 76.2, 79.375, 101.6, 127, 139.7, 152.4, 190.5, 203.2, 215.9, 241.3, 266.7][size]
+  let width = [6.35, 6.35, 6.35, 4.7625, 4.7625, 4.7625, 6.35, 6.35, 7.9375, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35, 6.35][size]
+  let mean = (od + bore) / 2
+  let gap = 0.42 * (od - bore) / 2
+
+  sketch body_plan on xy { outline = circle(d: od) - circle(d: bore) }
+  body = extrude(body_plan, width)
+  // The space between the rings is drawn as a plain shield, set in slightly.
+  sketch top_shield on body.top { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  top_recess = cut(top_shield, depth: 0.04 * width)
+  sketch bottom_shield on body.bottom { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  bottom_recess = cut(bottom_shield, depth: 0.04 * width)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, width], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

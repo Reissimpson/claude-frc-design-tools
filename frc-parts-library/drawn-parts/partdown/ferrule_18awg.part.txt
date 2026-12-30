@@ -1,0 +1,25 @@
+partdown 2
+part "Ferrule, 18 AWG, insulated, 12 mm long" {
+  // WIRE: wire_1 enters the collar. mate is the collar face that stops at the port, so join it to a push-in port.
+  // GAUGE: 18 AWG (0.75 mm2). Its pin is 6 mm long.
+  // WIDEST ACROSS THE WIRE: 2.8 mm.
+  // Sizes from Altech's table of UL ferrules. Collar colors differ between makers.
+  // Used in: Weidmuller ports on Systemcore, roboRIO and CAN devices, and WAGO style ports on the power distribution.
+  // It is not the maker's own file.
+  bought
+  material "Tinned copper with a plastic collar" (density: 0.0045 g/mm3)
+  color "#e8e8e6"
+
+  sketch collar_plan on xz { outline = circle(d: 2.8) - circle(d: 2.1) }
+  collar = extrude(collar_plan, 4.8, down: true)
+  sketch collar_end_plan on xz(-4.8) { outline = circle(d: 2.8) }
+  collar_end = extrude(collar_end_plan, 1.2, down: true)
+  sketch pin_plan on xz(-5.5) { outline = circle(d: 1.2) }
+  pin = extrude(pin_plan, 6.5, down: true)
+  color pin "#c9ccd1"
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame mate = place(origin: [0, 6, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -1.4], z: [0, 0, 1], x: [1, 0, 0])
+}

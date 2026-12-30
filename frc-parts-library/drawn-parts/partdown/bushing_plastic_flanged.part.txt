@@ -1,0 +1,36 @@
+partdown 2
+part "Plastic flanged bushing" {
+  // Made to official dimensions, measured from WCP-1001, 1002 and 2468 to 2474 and REV-21-3900, 3902 and 3903. It is not the maker's own file.
+  bought
+  designation "Plastic flanged bushing, {bore:inch} x {od:inch} x {length:inch} in"
+  material "Acetal" (density: 0.00141 g/mm3)
+  color "#5a5d63"
+
+  // 0 = 3/4 in bore x 1-1/8 in bearing hole, WCP-1002
+  // 1 = 7/8 in bore x 1-1/8 in bearing hole, WCP-2469
+  // 2 = 5/8 in bore x 7/8 in bearing hole, WCP-2468
+  // 3 = 7/8 in bore x 1 in hole, WCP-1001
+  // 4 = 1-1/4 in bore x 1-1/2 in hole, WCP-2470
+  // 5 = 1-1/2 in bore x 1-3/4 in hole, WCP-2471
+  // 6 = 2 in bore x 2-1/4 in hole, WCP-2472
+  // 7 = 2-1/2 in bore x 2-3/4 in hole, WCP-2473
+  // 8 = 3 in bore x 3-1/4 in hole, WCP-2474
+  // 9 = 1/2 in rounded hex x 3/4 in, REV-21-3900
+  // 10 = 1/2 in rounded hex x 1 in, REV-21-3902
+  // 11 = 1/2 in rounded hex x 1-1/8 in, REV-21-3903
+  param size: count = 0 in 0..11 "Bushing, 0 to 11 (the list is at the top of this part)"
+  let bore = [19.2278, 22.352, 16.20266, 22.3266, 31.9786, 38.3159, 51.0032, 63.6143, 76.3016, 13.74902, 13.74902, 13.74902][size]
+  let od = [28.448, 28.448, 22.098, 25.273, 37.973, 44.323, 57.023, 69.723, 82.423, 18.9992, 25.3492, 28.5369][size]
+  let flange_d = [31.75, 31.75, 25.4, 28.575, 44.45, 50.8, 63.5, 76.2, 88.9, 21.59, 27.94, 31.115][size]
+  let length = [9.525, 9.525, 9.525, 9.525, 9.525, 9.525, 9.525, 9.525, 9.525, 7.9375, 7.9375, 7.9375][size]
+  let flange_t = [3.175, 3.175, 3.175, 3.175, 3.175, 3.175, 3.175, 3.175, 3.175, 1.5875, 1.5875, 1.5875][size]
+
+  // Its flange's inside face, at flange_t up, rests on the plate.
+  sketch half_plan on xz { half = polygon([[bore / 2, 0], [flange_d / 2, 0], [flange_d / 2, flange_t], [od / 2, flange_t], [od / 2, length], [bore / 2, length]]) }
+  bushing = revolve(half_plan, axis: y)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, length], z: [0, 0, 1], x: [1, 0, 0])
+  frame flange_seat = place(origin: [0, 0, flange_t], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,40 @@
+partdown 2
+part "AndyMark compliant star" {
+  // Made to official dimensions, measured from am-5740, 5709, 5123 and 5124. It is not the maker's own file.
+  bought
+  param size: count = 1 in 0..1 "Size: 0 = 3 in with 6 teeth, 1 = 5 in with 8 teeth"
+  param bore: count = 0 in 0..1 "Bore: 0 = 1/2 in hex, 1 = 3/8 in hex"
+  param durometer: count = 0 in 0..4 "Durometer: 0 = 35A green, 1 = 40A orange, 2 = 50A blue, 3 = 60A black, 4 = 80A gray"
+  param cut_to: length = 127 in 76.2..127 "Cut to this diameter: the 5 in star is marked at 3 and 4 in"
+  let number = [[5740, 5709], [5123, 5124]][size][bore]
+  let shore = [35, 40, 50, 60, 80][durometer]
+  designation "am-{number}, {shore}A"
+  material "Rubber" (density: 0.00115 g/mm3)
+  // Green is 35A. AndyMark's 40A is orange (#e8792b), 50A is blue (#2f6fb5), 60A is black (#222222) and 80A is gray (#8a8a8a).
+  color "#3f9b4b"
+
+  let arms = [6, 8][size]
+  let hub = [31.75, 44.45][size]
+  let reach = [35.56, 62.23][size]
+  let root = [6.0173, 5.7556][size]
+  let tip = [2.54, 1.27][size]
+  // The plastic core is longer than the arms, and longest on the 3 in star with a 3/8 in bore.
+  let width = [[13.97, 24.13], [13.97, 13.97]][size][bore]
+  let arms_from = [[-5.715, 0.635], [-5.715, -5.715]][size][bore]
+
+  sketch core_plan on xy(-width / 2) { outline = circle(d: 20) }
+  core = extrude(core_plan, width)
+  sketch star_plan on xy(arms_from) {
+    arm = polygon([[0, -root], [reach, -tip], [reach, tip], [0, root]]) + circle(d: 2 * tip, center: [reach, 0])
+    body = circle(d: hub) + spin(arm, count: arms)
+    outline = body & circle(d: cut_to) - circle(d: 20)
+  }
+  // rough: the grooves that mark where to cut the arms are left out.
+  star = extrude(star_plan, 10.16)
+  let hex = [12.7, 9.525][bore]
+  sketch bore_plan on core.top { outline = ngon(6, across: hex) }
+  bore_cut = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

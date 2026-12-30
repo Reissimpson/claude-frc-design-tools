@@ -1,0 +1,36 @@
+partdown 2
+part "Blind rivet, countersunk, any size" {
+  // Made to the sizes listed for FRCDesignLib's countersunk rivet, whose shank length is yours to set for the grip. It is not the maker's own file.
+  bought
+  designation "Countersunk blind rivet, {diameter:inch} in x {shank:inch} in"
+  material "Aluminum 5052" (density: 0.00268 g/mm3)
+  color "#d3d6da"
+
+  param diameter: length = 4.7625 in 2.4..6.4 "Shank diameter"
+  param shank: length = 8 in 4..30 "Shank length"
+  param head: length = 8.8392 in 4..14 "Head diameter"
+  param head_height: length = 1.8034 in 0.6..4 "Head height"
+
+  // Its head's top is at Z = 0, and its blind end points down.
+  // 97447A230: .188" - .25" Grip Length, Aluminum
+  // 97447A240: .251" - .375" Grip Length, Aluminum
+  // 97447A175: .376" - .5" Grip Length, Aluminum
+  // 97447A176: .501" - .625" Grip Length, Aluminum
+  // 97447A177: .626" - .75" Grip Length, Aluminum
+  // 97447A178: .751" - .875" Grip Length, Aluminum
+  // 97447A179: .876" - 1" Grip Length, Aluminum
+  // 97517A199: .062" - .125" Grip Length, Aluminum, Steel Mandrel
+  // 97517A240: .188" - .250" Grip Length, Aluminum, Steel Mandrel
+  // 97517A250: .251" - .375" Grip Length, Aluminum, Steel Mandrel
+  // 97519A234: .062" - .125" Grip Length, Steel
+  // 97519A204: .188" - .250" Grip Length, Steel
+  // 97519A208: .251" - .375" Grip Length, Steel
+  // 97519A225: .376" - .5" Grip Length, Steel
+  // 97519A226: .501" - .625" Grip Length, Steel
+  // 97519A227: .626" - .75" Grip Length, Steel
+  sketch half_plan on xz { half = polygon([[0, 0], [head / 2, 0], [diameter / 2, -head_height], [diameter / 2, -shank], [0, -shank]]) }
+  rivet = revolve(half_plan, axis: y)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -shank], z: [0, 0, 1], x: [1, 0, 0])
+}

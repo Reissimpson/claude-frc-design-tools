@@ -1,0 +1,21 @@
+partdown 2
+part "Button head screw, #10-32, any length" {
+  // Made to official dimensions, measured from WCP-0253. It is not the maker's own file.
+  bought
+  designation "Button head cap screw #10-32 x {length:inch} in"
+  material "alloy steel" (density: 0.00785 g/mm3)
+  color "#6b6f75"
+
+  param length: length = 12.7 in 6.35..127 "Length under the head"
+
+  // The thread is drawn as a plain 0.19 in rod.
+  sketch shank_plan on xy { outline = circle(d: 4.826) }
+  shank = extrude(shank_plan, length, down: true)
+  sketch head_half on xz { half = path([0, 0], line([4.5847, 0]), line([4.5847, 0.38354]), arc([2.413, 2.5654], radius: 4.064, way: ccw), line([0, 2.5654])) }
+  head = revolve(head_half, axis: y)
+  sketch key_plan on head.top { outline = ngon(6, across: 3.175) }
+  key = cut(key_plan, depth: 1.778)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -length], z: [0, 0, 1], x: [1, 0, 0])
+}

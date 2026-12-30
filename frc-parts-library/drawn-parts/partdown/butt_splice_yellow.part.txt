@@ -1,0 +1,23 @@
+partdown 2
+part "Butt splice, yellow, 12 to 10 AWG" {
+  // WIRES: wire_1 at one end, wire_2 at the other.
+  // GAUGE: 12 to 10 AWG.
+  // WIDEST ACROSS THE WIRE: 6.6 mm.
+  // rough: typical sizes, not one maker's drawing.
+  // It is not the maker's own file.
+  bought
+  material "Tinned copper in a nylon sleeve" (density: 0.0028 g/mm3)
+  color "#e0b400"
+
+  sketch near_end_plan on xz { outline = circle(d: 6.6) - circle(d: 5.0) }
+  near_end = extrude(near_end_plan, 8, down: true)
+  sketch middle_plan on xz(-8) { outline = circle(d: 6.199999999999999) }
+  middle = extrude(middle_plan, 12, down: true)
+  sketch far_end_plan on xz(-20) { outline = circle(d: 6.6) - circle(d: 5.0) }
+  far_end = extrude(far_end_plan, 8, down: true)
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame wire_2 = place(origin: [0, 28, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -3.3], z: [0, 0, 1], x: [1, 0, 0])
+}

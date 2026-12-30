@@ -1,0 +1,29 @@
+partdown 2
+part "Anderson Powerpole, one red housing, PP15 to PP45 (1327)" {
+  // WIRES: wire_1 is the only one. Housings slide together side by side, 7.9 mm apart.
+  // WIDEST ACROSS THE WIRE: 8.4 x 8.2 mm.
+  // CONTACTS: 45 A is 261G2 (10 to 14 AWG), 30 A is 1331 (12 to 16), 15 A is 1332 (16 to 20). All three fit this housing.
+  // GAUGE: 20 to 10 AWG, insulation up to 4.45 mm. Kraken power leads are 10 AWG.
+  // SIZES: Anderson drawing 1-9597S1: 24.6 long, 7.9 square, 41.2 plugged together. The shape was measured from WCP's own file of its Kraken board, WCP-1380 Rev4.
+  // Plugged in, each housing goes 8 mm into the other. The hood is on +Z.
+  // It is not the maker's own file.
+  bought
+  designation "Anderson 1327 housing with contact 261G2, 1331 or 1332"
+  material "Connector housing with silver plated copper contact" (density: 0.0035 g/mm3)
+  color "#c8202a"
+
+  sketch body_back_plan on xz { outline = rect(7.9, 7.9, center: [0, 0], corner: 0.5) - polygon([[-1.45, -4], [1.45, -4], [1.75, -3.24], [-1.75, -3.24]]) + polygon([[-1.4, 3.9], [1.4, 3.9], [1.7, 4.26], [-1.7, 4.26]]) + polygon([[-3.9, -1.4], [-4.35, -1.7], [-4.35, 1.7], [-3.9, 1.4]]) - polygon([[4, -1.45], [3.24, -1.75], [3.24, 1.75], [4, 1.45]]) - rect(5.6, 5.6, center: [0, 0]) }
+  body_back = extrude(body_back_plan, 12.6, down: true)
+  sketch body_neck_plan on xz(-12.6) { outline = rect(7.9, 7.9, center: [0, 0], corner: 0.5) - rect(5.6, 5.6, center: [0, 0]) }
+  body_neck = extrude(body_neck_plan, 3.07, down: true)
+  sketch body_floor_plan on xz(-15.67) { outline = rect(7.9, 7.9, center: [0, 0], corner: 0.5) }
+  body_floor = extrude(body_floor_plan, 1.0, down: true)
+  sketch body_front_plan on xz(-16.17) { outline = polygon([[-3.87, 0], [-3.87, 3.87], [3.87, 3.87], [3.87, 0], [2.97, 0], [2.97, 3.05], [-2.97, 3.05], [-2.97, 0]]) + rect(5.88, 2.72, center: [0, -1.4]) }
+  body_front = extrude(body_front_plan, 8.43, down: true)
+  pin_holes = hole(body_back.near([0, 6, 4.26]), at: [[-3.95, 14.85], [3.95, 14.85]], d: 2.6)
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame mate = place(origin: [0, 24.6, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -3.95], z: [0, 0, 1], x: [1, 0, 0])
+}

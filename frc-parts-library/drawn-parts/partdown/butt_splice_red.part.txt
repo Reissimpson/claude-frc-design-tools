@@ -1,0 +1,23 @@
+partdown 2
+part "Butt splice, red, 22 to 18 AWG" {
+  // WIRES: wire_1 at one end, wire_2 at the other.
+  // GAUGE: 22 to 18 AWG.
+  // WIDEST ACROSS THE WIRE: 4.1 mm.
+  // rough: typical sizes, not one maker's drawing.
+  // It is not the maker's own file.
+  bought
+  material "Tinned copper in a nylon sleeve" (density: 0.0028 g/mm3)
+  color "#c8202a"
+
+  sketch near_end_plan on xz { outline = circle(d: 4.1) - circle(d: 2.4999999999999996) }
+  near_end = extrude(near_end_plan, 8, down: true)
+  sketch middle_plan on xz(-8) { outline = circle(d: 3.6999999999999997) }
+  middle = extrude(middle_plan, 9, down: true)
+  sketch far_end_plan on xz(-17) { outline = circle(d: 4.1) - circle(d: 2.4999999999999996) }
+  far_end = extrude(far_end_plan, 8, down: true)
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame wire_2 = place(origin: [0, 25, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -2.05], z: [0, 0, 1], x: [1, 0, 0])
+}

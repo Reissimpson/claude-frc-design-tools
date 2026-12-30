@@ -1,0 +1,34 @@
+partdown 2
+part "Blind rivet, 3/16 or 5/32 in, aluminum" {
+  // Made to official dimensions, measured from WCP-0445 to 0451 and REV-29-2971 and 2972. It is not the maker's own file.
+  bought
+  designation "Aluminum blind rivet, {shank_d:inch} in x {shank:inch} in shank"
+  material "Aluminum 5052" (density: 0.00268 g/mm3)
+  color "#d3d6da"
+
+  // 0 = 3/16 in, 0.125 to 0.250 in grip, WCP, WCP-0449
+  // 1 = 3/16 in, 0.090 to 0.159 in grip, WCP, WCP-0448
+  // 2 = 3/16 in, 0.250 to 0.438 in grip, WCP, WCP-0450
+  // 3 = 3/16 in, 0.375 to 0.500 in grip, WCP, WCP-0451
+  // 4 = 3/16 in, 0.126 to 0.250 in grip, REV, REV-29-2971
+  // 5 = 3/16 in, 0.251 to 0.375 in grip, REV, REV-29-2972
+  // 6 = 5/32 in, 0.030 to 0.125 in grip, WCP, WCP-0445
+  // 7 = 5/32 in, 0.125 to 0.188 in grip, WCP, WCP-0446
+  // 8 = 5/32 in, 0.159 to 0.250 in grip, WCP, WCP-0447
+  param size: count = 0 in 0..8 "Rivet, 0 to 8 (the list is at the top of this part)"
+  let shank = [12.0015, 7.99846, 14.9987, 18.00098, 6.35, 9.525, 7.99846, 8.99922, 11.00074][size]
+  let shank_d = [4.8006, 4.8006, 4.8006, 4.8006, 4.7625, 4.7625, 4.0005, 4.0005, 4.0005][size]
+  let head_d = [9.29894, 9.29894, 9.29894, 9.29894, 10.0076, 10.0076, 7.80034, 7.80034, 7.80034][size]
+  let head_h = [1.30048, 1.30048, 1.30048, 1.30048, 1.6002, 1.6002, 1.20142, 1.20142, 1.20142][size]
+  let pin = [2.99974, 2.99974, 2.99974, 2.99974, 2.37998, 2.37998, 2.49936, 2.49936, 2.49936][size]
+  let ball = [3.42392, 3.42392, 3.42392, 3.42392, 4.7117, 4.7117, 2.54, 2.54, 2.54][size]
+  let ball_h = [2.4003, 2.4003, 2.4003, 2.4003, 4.064, 4.064, 2.00152, 2.00152, 2.00152][size]
+  let tail = [25.69972, 25.69972, 25.69972, 25.69972, 0.0254, 0.0254, 25.79878, 25.79878, 25.79878][size]
+
+  // It isn't set yet. Its head's underside is at Z = 0, its blind end points down, and its mandrel points up.
+  sketch half_plan on xz { half = polygon([[0, -shank - ball_h], [ball / 2, -shank - ball_h], [ball / 2, -shank], [shank_d / 2, -shank], [shank_d / 2, 0], [head_d / 2, 0], [head_d / 2, 0.254], [0.62 * shank_d, head_h], [pin / 2, head_h], [pin / 2, head_h + tail], [0, head_h + tail]]) }
+  rivet = revolve(half_plan, axis: y)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -shank - ball_h], z: [0, 0, 1], x: [1, 0, 0])
+}

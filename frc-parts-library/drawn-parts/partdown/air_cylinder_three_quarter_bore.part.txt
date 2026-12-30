@@ -1,0 +1,43 @@
+partdown 2
+part "Air cylinder, 3/4 in bore, double acting" {
+  // Made to official dimensions, measured from the am-2034 cylinders with 1/2 and 7 in stroke. It is not the maker's own file.
+  bought
+  designation "Air cylinder, 3/4 in bore x {stroke:inch} in stroke, 1/8 NPT"
+  material "Stainless steel 304" (density: 0.008 g/mm3)
+  color "#aeb3b9"
+
+  // 0 = 2 in stroke, am-2034_2
+  // 1 = 1/2 in stroke, am-2034_05
+  // 2 = 4 in stroke, am-2034_4
+  // 3 = 6 in stroke, am-2034_6
+  // 4 = 7 in stroke, am-2034_7
+  param size: count = 0 in 0..4 "Stroke: 0 = 2 in stroke, 1 = 1/2 in stroke, 2 = 4 in stroke, 3 = 6 in stroke, 4 = 7 in stroke"
+  param extend: length = 0 in 0..177.8 "Rod extended by"
+  let stroke = [50.8, 12.7, 101.6, 152.4, 177.8][size]
+  let out = min(extend, stroke)
+
+  // It lies along X. X = 0 is the threaded nose's end, and the rod points to -X. Its hose ports face up.
+  sketch rod_plan on yz { outline = circle(d: 6.35) }
+  rod = extrude(rod_plan, 12.7 + out, down: true)
+  sketch nose_plan on yz { outline = circle(d: 15.875) }
+  nose = extrude(nose_plan, 15.24)
+  sketch front_plan on yz { outline = circle(d: 21.9075) }
+  front_cap = extrude(front_plan, 21.59, from: 12.7)
+  sketch barrel_plan on yz { outline = circle(d: 20.5105) }
+  barrel = extrude(barrel_plan, stroke + 33.274, from: 34.163)
+  sketch rear_plan on yz { outline = circle(d: 21.9075) }
+  rear_cap = extrude(rear_plan, 18.9992, from: stroke + 67.4116)
+  sketch tail_plan on yz { outline = circle(d: 19.2405) & rect(15.875, 9.525) }
+  tail = extrude(tail_plan, 16.256, from: stroke + 86.1568)
+  sketch nut_plan on yz { outline = ngon(6, across: 23.876) - circle(d: 15.748) }
+  nut = extrude(nut_plan, 9.652, from: 0.6604)
+  sketch pivot_plan on xy { outline = circle(d: 6.35, center: [stroke + 95.25, 0]) }
+  pivot_hole = cut(pivot_plan, both: true)
+  sketch port_plan on xy(11.43) { ports = circle(d: 9.144, center: [24.6126, 0]) + circle(d: 9.144, center: [stroke + 79.2988, 0]) }
+  port_holes = cut(port_plan, depth: 7.62)
+
+  frame rod_end = place(origin: [-12.7 - out, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame pivot = place(origin: [stroke + 95.25, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame mount = place(origin: [12.7, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -11.938], z: [0, 0, 1], x: [1, 0, 0])
+}

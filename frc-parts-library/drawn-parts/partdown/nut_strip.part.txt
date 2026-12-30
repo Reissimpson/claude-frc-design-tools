@@ -1,0 +1,20 @@
+partdown 2
+part "Nut strip, 1/2 in, #10-32, any length" {
+  // Made to official dimensions, measured from WCP-0336, WCP-1553 and WCP-2495. It is not the maker's own file.
+  bought
+  designation "Nut strip 1/2 x 1/2 in, #10-32 every 1/2 in, {holes} holes a side"
+  material "6061-T6"
+  color "#c9cdd2"
+
+  param holes: count = 6 in 2..94 "Holes on the first side"
+  let length = holes * 12.7
+
+  // Tapped on two sides, with the second side's holes half a step along.
+  sketch section on yz { outline = rect(12.7, 12.7, corner: 0.34798) }
+  strip = extrude(section, length)
+  first_side = hole(strip.front, at: row(from: [6.35, 0], to: [length - 6.35, 0], count: holes), thread: "10-32")
+  second_side = hole(strip.top, at: row(from: [12.7, 0], to: [length - 12.7, 0], count: holes - 1), thread: "10-32")
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -6.35], z: [0, 0, 1], x: [1, 0, 0])
+}

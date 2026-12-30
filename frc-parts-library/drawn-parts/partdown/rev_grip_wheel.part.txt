@@ -1,0 +1,35 @@
+partdown 2
+part "REV ION grip wheel" {
+  // Made to official dimensions, measured from REV-21-2043, 2047, 2432, 2433, 2444, 2445 and 2446. It is not the maker's own file.
+  bought
+  param size: count = 4 in 0..6 "Size: 0 = 1 in, 1/2 in hex, 1 = 2 in, 1/2 in hex, 2 = 2 in, MAXSpline, 3 = 3 in, MAXSpline, 4 = 4 in, MAXSpline, 5 = 5 in, MAXSpline, 6 = 6 in, MAXSpline"
+  param durometer: count = 2 in 0..2 "Durometer: 4 to 6 in come only in 60A: 0 = 30A, 1 = 45A, 2 = 60A"
+  let number = [[2048, 2047, 2024], [2044, 2043, 2026], [2432, 2437, 2442], [2433, 2438, 2443], [2444, 2444, 2444], [2445, 2445, 2445], [2446, 2446, 2446]][size][durometer]
+  let shore = [[30, 45, 60], [30, 45, 60], [30, 45, 60], [30, 45, 60], [60, 60, 60], [60, 60, 60], [60, 60, 60]][size][durometer]
+  designation "REV-21-{number}, {shore}A"
+  material "Rubber" (density: 0.00115 g/mm3)
+  // Black is REV's hard, 60A. Soft is light gray (#c8c8c8) and medium is dark gray (#545454).
+  color "#2a2a2a"
+
+  let od = [25.4, 50.8, 50.8, 76.2, 101.6, 127, 152.4][size]
+  let width = [12.7, 12.7, 24.0132, 36.7132, 36.7132, 36.7132, 36.7132][size]
+  let hex = [12.7, 12.7, 5, 5, 5, 5, 5][size]
+  let spline = [0.1, 0.1, 1, 1, 1, 1, 1][size]
+  let pocket_out = [10.16, 10.16, 10.16, 47.625, 73.025, 98.425, 123.825][size]
+  let pocket_in = [3.81, 3.81, 3.81, 40.259, 40.259, 40.259, 40.259][size]
+  let rib = [1.27, 1.27, 1.27, 3.175, 3.175, 3.175, 3.175][size]
+
+  sketch tire_plan on xy { outline = circle(d: od) }
+  tire = extrude(tire_plan, width, both: true)
+  // From 3 in up, both sides are pocketed down to a 1/8 in web and six ribs.
+  sketch pocket_plan on tire.top {
+    pocket = circle(d: pocket_out) - circle(d: pocket_in) - spin(rect(pocket_out, rib, center: [pocket_out / 2, 0]), count: 6)
+  }
+  pocket = cut(pocket_plan, depth: width / 2 - 1.5875)
+  other_pocket = mirror(pocket, across: xy)
+  sketch bore_plan on tire.top { outline = ngon(6, across: hex) + import("maxspline_bore.dxf", scale: spline) }
+  bore = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

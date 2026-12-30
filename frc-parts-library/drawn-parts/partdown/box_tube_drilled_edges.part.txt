@@ -1,0 +1,29 @@
+partdown 2
+part "Box tube, drilled on its narrow faces" {
+  // Made to official dimensions, measured from the vendors' files. It is not the maker's own file.
+  // Set the sizes to one that is sold:
+  //   Box tube, 2 x 1 x 1/16, drilled on its 1 in faces (WCP-0894)
+  //   Box tube, 2 x 1 x 3/32, drilled on its 1 in faces (WCP-1427)
+  //   Box tube, 2 x 1 x 1/8, drilled on its 1 in faces (WCP-1024)
+  bought
+  designation "Box tube drilled on its narrow faces, {width:inch} x {height:inch} x {wall:inch} in, cut to {length:inch} in"
+  material "6061-T6"
+  color "#c9cdd2"
+
+  param length: length = 152.4 in 6.35..1193.8 "Length"
+  param width: length = 50.8 in 12.7..76.2 "Width"
+  param height: length = 25.4 in 12.7..76.2 "Height"
+  param wall: length = 3.175 in 0.762..6.35 "Wall: 1/16, 3/32 or 1/8 in"
+  param first: length = 12.7 in 6.35..25.4 "First hole from the end"
+  let holes = floor((length - 2 * first + 0.00254) / (12.7)) + 1
+
+  // The stock, along X, centered on the origin.
+  sketch section on yz { outline = rect(width, height) - rect(width - 2 * wall, height - 2 * wall) }
+  stock = extrude(section, length)
+  // Holes for #10 screws, every half inch.
+  narrow_holes = hole(stock.front, at: grid(center: [first + 6.35 * (holes - 1), 0], count: [holes, 1], step: [12.7, 12.7]), d: 4.9784)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame finish = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -height / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

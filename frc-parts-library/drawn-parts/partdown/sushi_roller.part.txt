@@ -1,0 +1,23 @@
+partdown 2
+part "AndyMark sushi roller" {
+  // Made to official dimensions, measured from am-4541 and am-4590. It is not the maker's own file.
+  bought
+  param bore: count = 0 in 0..1 "Bore: 0 = 1/2 in hex, 1 = 3/8 in hex"
+  param durometer: count = 0 in 0..4 "Durometer: 0 = 35A green, 1 = 40A orange, 2 = 50A blue, 3 = 60A black, 4 = 80A gray"
+  let number = [4541, 4590][bore]
+  let shore = [35, 40, 50, 60, 80][durometer]
+  designation "am-{number}, {shore}A"
+  material "Rubber" (density: 0.00115 g/mm3)
+  // Green is 35A. AndyMark's 40A is orange (#e8792b), 50A is blue (#2f6fb5), 60A is black (#222222) and 80A is gray (#8a8a8a).
+  color "#3f9b4b"
+  let width = 25.4
+
+  sketch tire_plan on xy { outline = circle(d: 25.4) }
+  tire = extrude(tire_plan, width, both: true)
+  let hex = [12.7, 9.525][bore]
+  sketch bore_plan on tire.top { outline = ngon(6, across: hex) }
+  bore_cut = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

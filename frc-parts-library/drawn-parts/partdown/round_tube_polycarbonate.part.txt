@@ -1,0 +1,32 @@
+partdown 2
+part "Round tube, polycarbonate" {
+  // Made to official dimensions, measured from the vendors' files. It is not the maker's own file.
+  // Set the sizes to one that is sold:
+  //   Round tube, polycarbonate, 1.25 in OD, 1/16 in wall (WCP-1276)
+  //   Round tube, polycarbonate, 1.5 in OD, 1/16 in wall (WCP-1277)
+  //   Round tube, polycarbonate, 2 in OD, 1/16 in wall (WCP-1278)
+  //   Round tube, polycarbonate, 2.5 in OD, 1/16 in wall (WCP-1279)
+  //   Round tube, polycarbonate, 3 in OD, 1/16 in wall (WCP-1280)
+  //   Round tube, polycarbonate, 0.875 in OD, 1/8 in wall (WCP-2228)
+  //   Round tube, polycarbonate, 1 in OD, 1/8 in wall (WCP-2229)
+  //   Round tube, polycarbonate, 1.125 in OD, 1/8 in wall (WCP-2230)
+  //   Round tube, polycarbonate, 1.25 in OD, 1/8 in wall (WCP-2231)
+  //   Round tube, polycarbonate, 1.375 in OD, 1/8 in wall (WCP-2232)
+  //   Round tube, polycarbonate, 1.5 in OD, 1/8 in wall (WCP-2233)
+  bought
+  designation "Round tube, polycarbonate, {outside_d:inch} in OD x {inside_d:inch} in ID, cut to {length:inch} in"
+  material "Polycarbonate" (density: 0.0012 g/mm3)
+  color "#dfe7ec"
+
+  param length: length = 152.4 in 6.35..1193.8 "Length"
+  param outside_d: length = 25.4 in 6.35..88.9 "Outside diameter"
+  param inside_d: length = 22.225 in 2.54..86.36 "Inside diameter"
+
+  // The stock, along X, centered on the origin.
+  sketch section on yz { outline = circle(d: outside_d) - circle(d: inside_d) }
+  stock = extrude(section, length)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame finish = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -outside_d / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

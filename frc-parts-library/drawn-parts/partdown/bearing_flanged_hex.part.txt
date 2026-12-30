@@ -1,0 +1,42 @@
+partdown 2
+part "Flanged bearing, hex or rounded hex bore" {
+  // Made to the sizes listed for the vendors' flanged bearings (as tabled by FRCDesignApp, flanges from REV's drawings and WCP's files). It is not the maker's own file.
+  bought
+  designation "Flanged bearing, {bore:inch} in hex x {od:inch} x {width:inch} in"
+  material "bearing steel" (density: 0.0078 g/mm3)
+  color "#aeb3b9"
+
+  // 0 = 1/2 in rounded hex x 1-1/8 in x 0.313 in, WCP-0785, REV-21-1916, TTB-0014
+  // 1 = 1/2 in hex x 1-1/8 in x 0.313 in, WCP-0783, am-2986, REV-21-1915, TTB-0001, BRG-1001
+  // 2 = 1/2 in rounded hex x 1 in x 0.281 in, WCP-2058, REV-21-3197
+  // 3 = 1/2 in rounded hex x 7/8 in x 0.281 in, WCP-2057
+  // 4 = 3/8 in hex x 1-1/8 in x 0.313 in, WCP-1507, am-0692
+  // 5 = 3/8 in rounded hex x 7/8 in x 0.281 in, WCP-0784, TTB-0028
+  // 6 = 3/8 in hex x 7/8 in x 0.281 in, am-4489
+  param size: count = 0 in 0..6 "Bearing, 0 to 6 (the list is at the top of this part)"
+  let bore = [12.7, 12.7, 12.7, 12.7, 9.525, 9.525, 9.525][size]
+  let od = [28.575, 28.575, 25.4, 22.225, 28.575, 22.225, 22.225][size]
+  let width = [7.95, 7.95, 7.137, 7.137, 7.95, 7.137, 7.137][size]
+  let flange_d = [31.115, 31.115, 26.924, 24.638, 31.115, 24.638, 24.765][size]
+  let flange_t = [1.6002, 1.6002, 1.524, 1.524, 1.6002, 1.524, 1.524][size]
+  // A rounded hex bore's corners are cut back to a 0.541 or 0.404 in circle. A plain hex keeps its own.
+  let corner = [13.75, 15.24, 13.75, 13.75, 11.43, 10.25, 11.43][size]
+  let mean = (od + corner) / 2
+  let gap = 0.42 * (od - corner) / 2
+
+  sketch body_plan on xy { outline = circle(d: od) - (ngon(6, across: bore) & circle(d: corner)) }
+  body = extrude(body_plan, width)
+  sketch flange_plan on xy { outline = circle(d: flange_d) - (ngon(6, across: bore) & circle(d: corner)) }
+  flange = extrude(flange_plan, flange_t)
+  // The space between the rings is drawn as a plain shield, set in slightly.
+  sketch top_shield on body.top { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  top_recess = cut(top_shield, depth: 0.04 * width)
+  sketch bottom_shield on body.bottom { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  bottom_recess = cut(bottom_shield, depth: 0.04 * width)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, width], z: [0, 0, 1], x: [1, 0, 0])
+  // The flange's inside face, which rests on the plate.
+  frame flange_seat = place(origin: [0, 0, flange_t], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

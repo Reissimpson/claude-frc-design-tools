@@ -1,0 +1,21 @@
+partdown 2
+part "20 DP gear, any tooth count, 1/2 in hex" {
+  // Made to official dimensions, measured from WCP-0700 to WCP-0730. It is not the maker's own file.
+  bought
+  designation "WCP 20 DP aluminum gear, 1/2 in hex, {teeth} teeth"
+  material "7075-T6"
+  color "#c9cdd2"
+
+  param teeth: count = 40 in 18..84 "Teeth: WCP sells even counts"
+
+  // 20 DP, 3/8 in wide, with a flat step for the bearing on each side.
+  sketch rim_plan on xy { outline = gear(teeth, module: 1.27, pressure_angle: 14.5 deg) }
+  rim = extrude(rim_plan, 9.525, both: true)
+  sketch hub_plan on xy { outline = circle(d: 19.05) }
+  hub = extrude(hub_plan, 12.6492, both: true)
+  sketch bore_plan on hub.top { outline = ngon(6, across: 12.7508) }
+  bore = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -6.3246], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,72 @@
+partdown 2
+part "Flanged bearing, round bore" {
+  // Made to the sizes listed for the vendors' flanged bearings (as tabled by FRCDesignApp, flanges from REV's drawings and WCP's files). It is not the maker's own file.
+  bought
+  designation "Flanged bearing, {bore:inch} x {od:inch} x {width:inch} in"
+  material "bearing steel" (density: 0.0078 g/mm3)
+  color "#aeb3b9"
+
+  // 0 = 1/2 in x 1-1/8 in x 0.313 in, WCP-0781, am-0030, am-4465, TTB-0025
+  // 1 = 3/8 in x 7/8 in x 0.281 in, WCP-0779, am-0028, am-4463, TTB-0008, BRG-1002
+  // 2 = 3/8 in x 1 in x 0.281 in, WCP-2060
+  // 3 = 3/8 in x 1-1/8 in x 0.313 in, WCP-0780, am-0573
+  // 4 = #10 x 7/8 in x 0.281 in, REV-21-3199
+  // 5 = 5 mm x 11 mm x 4 mm, am-5606, 57155K571
+  // 6 = 5 mm x 13 mm x 4 mm, am-5469, 57155K575
+  // 7 = 6 mm x 12 mm x 4 mm, am-3377
+  // 8 = 1/4 in x 1/2 in x 0.188 in, WCP-0072
+  // 9 = 1/4 in x 5/8 in x 0.196 in, WCP-0042
+  // 10 = 8 mm x 14 mm x 5 mm, BRG-8mm-14mm-01
+  // 11 = 8 mm x 16 mm x 5 mm, WCP-1508, 57155K825
+  // 12 = 8 mm x 16 mm x 6.3 mm, TTB-0006
+  // 13 = 8 mm x 19 mm x 6 mm, am-0931, 57155K627, 57155K511
+  // 14 = 8 mm x 22 mm x 7 mm, am-4457, 57155K629, 57155K513
+  // 15 = 0.315 in x 7/8 in x 0.281 in, WCP-2054
+  // 16 = 12 mm x 24 mm x 6 mm, WCP-1734
+  // 17 = 15 mm x 21 mm x 4 mm, am-5536
+  // 18 = 30 mm x 42 mm x 7 mm, WCP-0299, 4390N181
+  // 19 = 35 mm x 47 mm x 7 mm, WCP-1471, REV-29-3295, TTB-0065
+  // 20 = 5 mm x 8 mm x 2 mm, 57155K455
+  // 21 = 5 mm x 9 mm x 2.5 mm, 57155K457
+  // 22 = 5 mm x 9 mm x 3 mm, 57155K643
+  // 23 = 5 mm x 10 mm x 3 mm, 57155K459
+  // 24 = 5 mm x 10 mm x 4 mm, 57155K568
+  // 25 = 5 mm x 11 mm x 3 mm, 57155K462
+  // 26 = 5 mm x 11 mm x 5 mm, 57155K573
+  // 27 = 5 mm x 14 mm x 5 mm, 57155K577, 57155K466
+  // 28 = 5 mm x 16 mm x 5 mm, 57155K579, 57155K468
+  // 29 = 5 mm x 19 mm x 6 mm, 57155K471
+  // 30 = 6 mm x 10 mm x 2.5 mm, 57155K472
+  // 31 = 6 mm x 10 mm x 3 mm, 57155K584
+  // 32 = 6 mm x 13 mm x 3.5 mm, 57155K476
+  // 33 = 6 mm x 13 mm x 5 mm, 57155K588
+  // 34 = 6 mm x 15 mm x 5 mm, 57155K591, 57155K478
+  // 35 = 6 mm x 17 mm x 6 mm, 57155K593, 57155K481
+  // 36 = 6 mm x 19 mm x 6 mm, 57155K595, 57155K483
+  // 37 = 8 mm x 14 mm x 4 mm, 57155K823
+  // 38 = 8 mm x 16 mm x 4 mm, 57155K498
+  param size: count = 0 in 0..38 "Bearing, 0 to 38 (the list is at the top of this part)"
+  let bore = [12.7, 9.525, 9.525, 9.525, 4.826, 5, 5, 6, 6.35, 6.35, 8, 8, 8, 8, 8, 8, 12, 15, 30, 35, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 8, 8][size]
+  let od = [28.575, 22.225, 25.4, 28.575, 22.225, 11, 13, 12, 12.7, 15.875, 14, 16, 16, 19, 22, 22.225, 24, 21, 42, 47, 8, 9, 9, 10, 10, 11, 11, 14, 16, 19, 10, 10, 13, 13, 15, 17, 19, 14, 16][size]
+  let width = [7.95, 7.137, 7.137, 7.95, 7.137, 4, 4, 4, 4.775, 4.978, 5, 5, 6.3, 6, 7, 7.137, 6, 4, 7, 7, 2, 2.5, 3, 3, 4, 3, 5, 5, 5, 6, 2.5, 3, 3.5, 5, 5, 6, 6, 4, 4][size]
+  let flange_d = [31.115, 24.638, 26.924, 31.115, 24.6126, 12.5, 15, 13.6, 14.351, 17.526, 15, 18, 18, 22.1, 25, 24.638, 26.5, 22.5, 45, 50, 9.2, 10.2, 10.2, 11.2, 11.6, 12.5, 12.5, 16, 18, 22, 11.2, 11.2, 15, 15, 17, 19, 22, 15.6, 18][size]
+  let flange_t = [1.6002, 1.524, 1.524, 1.6002, 1.524, 0.8, 1, 0.8, 1.0668, 1.0668, 1, 1.1, 1.3, 1.5, 1.5, 1.524, 1.5, 0.8, 1.5, 1.5, 0.6, 0.6, 0.6, 0.6, 0.8, 0.8, 1, 1, 1, 1.5, 0.6, 0.6, 1, 1.1, 1.2, 1.2, 1.5, 0.8, 1][size]
+  let mean = (od + bore) / 2
+  let gap = 0.42 * (od - bore) / 2
+
+  sketch body_plan on xy { outline = circle(d: od) - circle(d: bore) }
+  body = extrude(body_plan, width)
+  sketch flange_plan on xy { outline = circle(d: flange_d) - circle(d: bore) }
+  flange = extrude(flange_plan, flange_t)
+  // The space between the rings is drawn as a plain shield, set in slightly.
+  sketch top_shield on body.top { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  top_recess = cut(top_shield, depth: 0.04 * width)
+  sketch bottom_shield on body.bottom { outline = circle(d: mean + gap) - circle(d: mean - gap) }
+  bottom_recess = cut(bottom_shield, depth: 0.04 * width)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, width], z: [0, 0, 1], x: [1, 0, 0])
+  // The flange's inside face, which rests on the plate.
+  frame flange_seat = place(origin: [0, 0, flange_t], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

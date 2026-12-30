@@ -1,0 +1,12 @@
+# Skills
+
+| Skill | What it teaches |
+|---|---|
+| [`cad-design-style`](cad-design-style/SKILL.md) | How to think a design through, and ten checks before showing it |
+| [`frc-robot-rulebook`](frc-robot-rulebook/SKILL.md) | Materials, fasteners, shafts, belts, motors, electronics and checks for an FRC robot |
+| [`printed-part-threads`](printed-part-threads/SKILL.md) | Five ways to hold a screw in a 3D print, with sizes |
+| [`robot-wiring`](robot-wiring/SKILL.md) | How to lay power and CAN wires in a robot model |
+
+- They come from corrections on real robot designs. They are one designer's preferences and shop, so change them to fit yours.
+- Some steps name 3D Builds, the CAD tool in Claude. The rules hold in any CAD program.
+- *(unconfirmed)* marks a guess.

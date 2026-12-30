@@ -1,0 +1,37 @@
+partdown 2
+part "Colson wheel hub" {
+  // Made to official dimensions, measured from WCP-0809 and WCP-0808. It is not the maker's own file.
+  bought
+  param type: count = 0 in 0..1 "Type: 0 = live, 1/2 in hex, 1 = dead, 7/8 in bearings"
+  let last = [9, 8][type]
+  designation "WCP-080{last}"
+  material "Aluminum 6061" (density: 0.0027 g/mm3)
+  color "#2b2b2b"
+  // The flange is at the bottom. The barrel presses into the 1.19 in hole of a Colson wheel.
+  let width = 47.625
+  let flange_d = [34.925, 63.5][type]
+  let flange_from = [3.175, 0][type]
+  let flange = [3.175, 6.35][type]
+  let barrel = [30.6324, 31.2217][type]
+  let foot = [19.05, 31.2217][type]
+  let hex = [12.7508, 7.62][type]
+  let round_bore = [7.62, 19.05][type]
+  let seat = [7.62, 22.225][type]
+
+  sketch foot_plan on xy(-width / 2) { outline = circle(d: foot) }
+  foot_body = extrude(foot_plan, width)
+  sketch barrel_plan on xy(flange_from - width / 2) { outline = circle(d: barrel + 0.01) }
+  barrel_body = extrude(barrel_plan, width - flange_from)
+  sketch flange_plan on xy(flange_from - width / 2) { outline = circle(d: flange_d) }
+  flange_body = extrude(flange_plan, flange)
+  // rough: the grip lines on the dead hub's barrel and its flange holes are left out.
+  sketch top_seat_plan on xy(width / 2) { outline = circle(d: seat) }
+  top_seat = cut(top_seat_plan, depth: 7.1425)
+  sketch bottom_seat_plan on xy(7.1425 - width / 2) { outline = circle(d: seat) }
+  bottom_seat = cut(bottom_seat_plan, depth: 7.1425)
+  sketch bore_plan on xy(width / 2) { outline = ngon(6, across: hex) + circle(d: round_bore) }
+  bore = cut(bore_plan)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

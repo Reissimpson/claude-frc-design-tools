@@ -1,0 +1,31 @@
+partdown 2
+part "Round tube, aluminum" {
+  // Made to official dimensions, measured from the vendors' files. It is not the maker's own file.
+  // Set the sizes to one that is sold:
+  //   Round shaft, 1/2 in, 0.196 in bore (WCP-0913)
+  //   Round shaft, 3/8 in, 0.196 in bore (WCP-0910)
+  //   Dead axle tube, 3/4 in (REV-21-2510)
+  //   Round tube, aluminum, 0.75 in OD, 1/16 in wall (WCP-1269)
+  //   Round tube, aluminum, 1 in OD, 1/16 in wall (WCP-1270)
+  //   Round tube, aluminum, 1.25 in OD, 1/16 in wall (WCP-1271)
+  //   Round tube, aluminum, 1.5 in OD, 1/16 in wall (WCP-1272)
+  //   Round tube, aluminum, 2 in OD, 1/16 in wall (WCP-1273)
+  //   Round tube, aluminum, 2.5 in OD, 1/16 in wall (WCP-1274)
+  //   Round tube, aluminum, 3 in OD, 1/16 in wall (WCP-1275)
+  bought
+  designation "Round tube, aluminum, {outside_d:inch} in OD x {inside_d:inch} in ID, cut to {length:inch} in"
+  material "6061-T6"
+  color "#c9cdd2"
+
+  param length: length = 152.4 in 6.35..1193.8 "Length"
+  param outside_d: length = 25.4 in 6.35..88.9 "Outside diameter"
+  param inside_d: length = 22.225 in 2.54..86.36 "Inside diameter"
+
+  // The stock, along X, centered on the origin.
+  sketch section on yz { outline = circle(d: outside_d) - circle(d: inside_d) }
+  stock = extrude(section, length)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame finish = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -outside_d / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

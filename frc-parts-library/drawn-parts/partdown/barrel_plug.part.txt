@@ -1,0 +1,22 @@
+partdown 2
+part "Barrel plug, 5.5 x 2.1 mm" {
+  // WIRE: wire_1 is the centre of the cable.
+  // WIDEST ACROSS THE CABLE: 10 mm.
+  // Used for: older radios and network switches.
+  // rough: boots differ between cables.
+  // It is not the maker's own file.
+  bought
+  material "Plastic boot with a brass barrel" (density: 0.002 g/mm3)
+  color "#1a1b1e"
+
+  sketch boot_plan on xz { outline = circle(d: 10) }
+  boot = extrude(boot_plan, 22, down: true)
+  sketch barrel_plan on xz(-21) { outline = circle(d: 5.5) - circle(d: 2.1) }
+  barrel = extrude(barrel_plan, 10.5, down: true)
+  color barrel "#c9ccd1"
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame mate = place(origin: [0, 22, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -5], z: [0, 0, 1], x: [1, 0, 0])
+}

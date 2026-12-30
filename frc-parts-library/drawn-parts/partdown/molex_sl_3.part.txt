@@ -1,0 +1,35 @@
+partdown 2
+part "Molex SL plug, 3 circuits, female, 2.54 mm (50-57-9403)" {
+  // WIRES: wire_1 to wire_3 run from -X to +X, 2.54 mm apart.
+  // WIDEST ACROSS THE WIRES: 7.6 x 6.5 mm.
+  // The latch is on -Z and the key rib on +Z. Put the latch on the side of the wide slot.
+  // GAUGE: 22 to 24 AWG with terminal 16-02-0103 or 16-02-0086. Kraken and CTRE CAN is 22 AWG, yellow (high) and green (low).
+  // Used for CAN on the Kraken Powerpole boards, and for Systemcore's I/O, I2C and signal light ports.
+  // Drawn to the same section as Molex's own 2 and 4 circuit files.
+  // It is not the maker's own file.
+  bought
+  designation "Molex 50-57-9403"
+  material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)
+  color "#1a1b1e"
+
+  sketch back_plan on xz { outline = rect(7.6000000000000005, 2.52) - rect(1.86, 1.78, center: [-2.54, 0]) - rect(1.86, 1.78, center: [0.0, 0]) - rect(1.86, 1.78, center: [2.54, 0]) }
+  back = extrude(back_plan, 8.4, down: true)
+  sketch front_plan on xz(-8.4) { outline = rect(7.6000000000000005, 2.52) - rect(1.42, 1.62, center: [-2.54, 0]) - rect(1.42, 1.62, center: [0.0, 0]) - rect(1.42, 1.62, center: [2.54, 0]) }
+  front = extrude(front_plan, 6.4, down: true)
+  sketch tip_plan on xz(-14.8) { outline = rect(7.6000000000000005, 2.52) - rect(1.2, 1.2, center: [-2.54, 0]) - rect(1.2, 1.2, center: [0.0, 0]) - rect(1.2, 1.2, center: [2.54, 0]) }
+  tip = extrude(tip_plan, 0.44, down: true)
+  sketch rib_plan on yz { rib = rect(3.8, 1.3, center: [13.34, 1.62]) }
+  key_rib = extrude(rib_plan, 0.76, both: true)
+  sketch latch_plan on yz { side = path([11.9, -1.2], line([12.0, -1.26]), line([12.32, -1.55]), line([12.0, -1.85]), line([6.1, -2.2]), line([2.4, -3.05]), line([2.4, -4.18]), line([6.1, -4.18]), line([6.1, -3.05]), line([8.2, -2.9]), line([8.2, -3.6]), line([8.7, -3.6]), line([9.4, -2.9]), line([12.6, -2.7]), line([13.32, -1.9]), line([13.32, -1.2])) }
+  latch = extrude(latch_plan, 2.44, both: true)
+  sketch guard_plan on yz { side = polygon([[2.6, -1.2], [2.6, -1.6], [5, -1.9], [5, -4.18], [6.6, -4.18], [6.6, -1.2]]) }
+  guard_near = extrude(guard_plan, 0.93, from: 2.86)
+  guard_far = extrude(guard_plan, 0.93, from: -3.79)
+
+  frame wire_1 = place(origin: [-2.54, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame wire_2 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame wire_3 = place(origin: [2.54, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame mate = place(origin: [0, 15.24, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -4.18], z: [0, 0, 1], x: [1, 0, 0])
+}

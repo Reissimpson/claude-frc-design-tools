@@ -1,0 +1,18 @@
+partdown 2
+part "Hex standoff, 3/8 in, #10-32, any length" {
+  // Made to official dimensions, measured from WCP-0317. It is not the maker's own file.
+  bought
+  designation "WCP 3/8 in hex standoff, #10-32, {length:inch} in"
+  material "6061-T6"
+  color "#c9cdd2"
+
+  param length: length = 76.2 in 25.4..203.2 "Length"
+
+  // A rounded hexagon, along X, tapped #10-32 at both ends.
+  sketch section on yz { outline = (ngon(6, across: 9.525) & circle(d: 10.23874)) - circle(d: 4.0386) }
+  standoff = extrude(section, length)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame finish = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -10.23874 / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

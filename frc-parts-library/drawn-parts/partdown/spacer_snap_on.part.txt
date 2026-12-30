@@ -1,0 +1,18 @@
+partdown 2
+part "Snap-on hex shaft spacer" {
+  // A printed spacer that snaps onto a hex shaft from the side. It has the same settings as FRCDesignLib's.
+  material "PETG"
+  color "#5a5d63"
+
+  param hex: length = 12.7 in 6.35..25.4 "Hex shaft size"
+  param od: length = 19.05 in 10.16..76.2 "Outside diameter"
+  param length: length = 6.35 in 1.524..152.4 "Length"
+  param gap: length = 9.525 in 2.54..25.4 "Opening at the side"
+
+  sketch section on xy { outline = circle(d: od) - ngon(6, across: hex) - rect(od, gap, center: [od / 2, 0]) }
+  spacer = extrude(section, length)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, length], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,24 @@
+partdown 2
+part "Data port plug, 10 way, 1.27 mm (Samtec ISDF-05-D-M)" {
+  // WIRES: ten 28 to 30 AWG wires. wire_1 is the centre of the bundle.
+  // WIDEST ACROSS THE WIRES: 10.0 x 6.3 mm.
+  // Used for: the SPARK MAX and SPARK Flex data port.
+  // rough: only the width and the height are the maker's. The length and the latch are guesses.
+  // It is not the maker's own file.
+  bought
+  designation "Samtec ISDF-05-D-M"
+  material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)
+  color "#1a1b1e"
+
+  sketch body_plan on xz { outline = rect(10.03, 5.0, corner: 0.3) }
+  body = extrude(body_plan, 7, down: true)
+  sketch nose_plan on xz(-7) { outline = rect(8.2, 3.2, corner: 0.2) - rect(0.5, 0.5, center: [-2.54, -0.635]) - rect(0.5, 0.5, center: [-2.54, 0.635]) - rect(0.5, 0.5, center: [-1.27, -0.635]) - rect(0.5, 0.5, center: [-1.27, 0.635]) - rect(0.5, 0.5, center: [0.0, -0.635]) - rect(0.5, 0.5, center: [0.0, 0.635]) - rect(0.5, 0.5, center: [1.27, -0.635]) - rect(0.5, 0.5, center: [1.27, 0.635]) - rect(0.5, 0.5, center: [2.54, -0.635]) - rect(0.5, 0.5, center: [2.54, 0.635]) }
+  nose = extrude(nose_plan, 3, down: true)
+  sketch latch_plan on xz(-0.5) { outline = rect(3.4, 1.4, center: [0, 3.1]) }
+  latch = extrude(latch_plan, 8.5, down: true)
+
+  frame wire_1 = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame mate = place(origin: [0, 7, 0], z: [0, 1, 0], x: [1, 0, 0])
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -2.5], z: [0, 0, 1], x: [1, 0, 0])
+}

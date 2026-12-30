@@ -1,0 +1,27 @@
+partdown 2
+part "Shear pin for 3D prints" {
+  // Made to official dimensions, measured from WCP-2379 to 2385. It is not the maker's own file.
+  bought
+  designation "Shear pin, {dia} mm x {length:inch} in"
+  material "Steel 1018"
+  color "#b4b8bd"
+
+  // 0 = 3 mm x 1 in, WCP-2383
+  // 1 = 3 mm x 3/4 in, WCP-2382
+  // 2 = 3 mm x 1-1/2 in, WCP-2384
+  // 3 = 3 mm x 2 in, WCP-2385
+  // 4 = 1.5 mm x 1/2 in, WCP-2379
+  // 5 = 1.5 mm x 3/4 in, WCP-2380
+  // 6 = 1.5 mm x 1 in, WCP-2381
+  param size: count = 0 in 0..6 "Size: 0 = 3 mm x 1 in, 1 = 3 mm x 3/4 in, 2 = 3 mm x 1-1/2 in, 3 = 3 mm x 2 in, 4 = 1.5 mm x 1/2 in, 5 = 1.5 mm x 3/4 in, 6 = 1.5 mm x 1 in"
+  let dia = [2.99999, 2.99999, 2.99999, 2.99999, 1.5, 1.5, 1.5][size]
+  let length = [25.4, 19.05, 38.1, 50.8, 12.7, 19.05, 25.4][size]
+
+  sketch section on xy { outline = circle(d: dia) }
+  pin = extrude(section, length)
+  ends = chamfer(edges(pin.top + pin.bottom, pin.sides), 0.25)
+
+  frame bottom = place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame top = place(origin: [0, 0, length], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

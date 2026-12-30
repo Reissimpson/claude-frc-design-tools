@@ -1,0 +1,23 @@
+partdown 2
+part "Crush block for box tube" {
+  // A printed block that fills a box tube, so that bolts can be tightened through it. It has the same settings as FRCDesignLib's, and the holes are at 1/2 in steps.
+  material "PETG"
+  color "#5a5d63"
+
+  param tube: count = 0 in 0..2 "Tube: 0 = 2 x 1, 1 = 1 x 1, 2 = 2 x 2"
+  param wall: length = 3.175 in 0.9906..4.7625 "Tube wall"
+  param holes: count = 5 in 1..40 "Holes along the block"
+  param end: length = 12.7 in 3.175..25.4 "First hole from the end"
+  param clearance: length = 0.127 in 0..0.508 "Gap to the tube"
+  let wide = [50.8, 25.4, 50.8][tube] - 2 * wall - 2 * clearance
+  let tall = [25.4, 25.4, 50.8][tube] - 2 * wall - 2 * clearance
+  let length = (holes - 1) * 12.7 + 2 * end
+
+  // It lies along X. The holes clear a #10 screw.
+  sketch section on yz { outline = rect(wide, tall, corner: 1 mm) }
+  block = extrude(section, length)
+  bolt_holes = hole(block.top, at: grid(center: [length / 2, 0], count: [holes, 1], step: [12.7, 10]), d: 5.1054)
+
+  frame start = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame shelf = place(origin: [0, 0, -tall / 2], z: [0, 0, 1], x: [1, 0, 0])
+}

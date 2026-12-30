@@ -1,0 +1,23 @@
+partdown 2
+part "McMaster rubber drive roller" {
+  // Made to the sizes that FRCDesignLib lists for McMaster 2476K31 to 2477K37. It is not the maker's own file.
+  bought
+  param size: count = 2 in 0..6 "Size in inches: 0 = 1.5 x 1-1/4, 1 = 2 x 29/32, 2 = 2 x 1-15/16, 3 = 2.5 x 29/32, 4 = 2.5 x 1-15/16, 5 = 4 x 29/32, 6 = 4 x 1-15/16"
+  param compound: count = 0 in 0..1 "Compound: 0 = neoprene, 1 = urethane"
+  param durometer: count = 0 in 0..1 "Durometer: 0 = 35A, 1 = 60A"
+  let family = 2476 + compound
+  let item = 31 + size
+  let shore = [35, 60][durometer]
+  designation "McMaster {family}K{item}, {shore}A"
+  material "Rubber" (density: 0.00115 g/mm3)
+  color "#2b2b2b"
+  let od = [38.1, 50.8, 50.8, 63.5, 63.5, 101.6, 101.6][size]
+  let width = [31.75, 23.0187, 49.2125, 23.0187, 49.2125, 23.0187, 49.2125][size]
+  let bore_d = [22.225, 31.75, 31.75, 31.75, 31.75, 31.75, 31.75][size]
+
+  sketch tire_plan on xy { outline = circle(d: od) - circle(d: bore_d) }
+  tire = extrude(tire_plan, width, both: true)
+
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame shelf = place(origin: [0, 0, -width / 2], z: [0, 0, 1], x: [1, 0, 0])
+}
