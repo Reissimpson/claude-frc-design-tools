@@ -35,6 +35,7 @@ Read the skill that fits before you design: `skills/<name>/SKILL.md`.
 |---|---|
 | `start-frc-robot` | A new design that starts from nothing |
 | `robot-workflow` | A robot with more than one mechanism |
+| `cad-viewer` | Showing a design, or changing one that has a viewer |
 | `frc-parts` | Any bought part, or a blocked download |
 | `cad-design-style` | Any CAD change |
 | `frc-robot-rulebook` | Anything on an FRC robot |

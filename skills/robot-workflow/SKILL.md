@@ -7,7 +7,7 @@ description: "How to build a whole FRC robot in CAD: one shared layout, then a s
 
 Don't model a robot as one big unit. Agree on one layout, build each subassembly by itself against it, then merge. A change then stays in one place, and a clash shows up where two subassemblies meet.
 
-`frc-robot-rulebook` has the engineering rules, `cad-design-style` the looks and checks. This file is the order of work. Show something at the end of every step, and carry on with the next without waiting, unless the user asked to approve steps.
+`frc-robot-rulebook` has the engineering rules, `cad-design-style` the looks and checks. This file is the order of work. Show something at the end of every step, in the design's viewer (`cad-viewer`), and carry on with the next without waiting, unless the user asked to approve steps.
 
 ## 1. Rules and robot sheet
 
@@ -77,12 +77,12 @@ Last, with `robot-wiring`, and as an assembly that can be hidden. Keep their pat
 
 Expect several rounds. The first full version is never the last.
 
-1. The user looks at it, moves it, and notes what is wrong on each part.
+1. The user looks at it in the viewer, moves it, and draws or writes on the parts that are wrong. Read those notes first, at the start of every round.
 2. Fix each point everywhere it occurs, also on the other subassemblies.
 3. Write it in the design log: what was wrong, the rule it gives, and the check that would have caught it.
-4. Rebuild that subassembly, merge, and check again. Say what changed, and what still fails.
+4. Rebuild that subassembly, merge, and check again. Refresh the viewer, answer each note there, and say what still fails.
 
-Keep a restore point before each round.
+The viewer's history keeps every version, so any round can be undone.
 
 ## An existing robot that is one long list
 
