@@ -81,7 +81,8 @@ let joints = [], vals = [], acts = -1, carried = new Set(), states = [], stateAt
 const plainOf = (text) => { if (Uint8Array.fromBase64) return Uint8Array.fromBase64(text); const s = atob(text), out = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i); return out; };
 // The page asks for the files that every opening needs before this script is there. Each answer serves once.
 // Another page of its owner can hold this viewer in a frame and say in the address where a design's files are (README, "Inside another page").
-const FILES = globalThis.files || '', bring = (url) => fetch(FILES + url, { cache: 'no-cache' });
+// A page for sharing (data-view="only" on <html>, set by refresh.mjs --share) has no notes, drawings or history.
+const FILES = globalThis.files || '', LOOK = document.documentElement.dataset.view === 'only', bring = (url) => fetch(FILES + url, { cache: 'no-cache' });
 const ask = async (url) => { const early = globalThis.ahead?.get(url); globalThis.ahead?.delete(url); return (early && (await early)) || bring(url); };
 async function unzip(url, total, say, size = 0) {                // total: how long the file is, size: how long it is once unpacked, where that is known
   const r = await ask(url); if (!r.ok) throw Error(`${url} answered ${r.status}`);
@@ -2068,7 +2069,7 @@ async function dropView(name) { store.set(mineKey(), store.get(mineKey(), []).fi
 // The way back to the page of all designs: only someone who keeps its address in their own private data here ("home") sees the button.
 function homeward(url) { const ok = typeof url === 'string' && url.startsWith('https://claude.ai/'); for (const a of document.querySelectorAll('.home')) { if (ok) a.href = url; else a.removeAttribute('href'); a.hidden = !ok; } }
 async function connect() {
-  if (FILES) return withoutNotes(); const C = globalThis.claude; if (!C?.use || connect.done) return; connect.done = true; const use = (n) => C.use(n).catch(() => null);
+  if (FILES || LOOK) return withoutNotes(); const C = globalThis.claude; if (!C?.use || connect.done) return; connect.done = true; const use = (n) => C.use(n).catch(() => null);
   use('embed').then(beside);
   const [d, u] = await Promise.all([use('db'), use('user')]); if (!d) return withoutNotes(); cloud = d; who = u; me = (await u?.id?.()) || ''; canWrite = (await u?.can?.('data.write')) !== false; let brought = false;
   if (canWrite) { use('comments').then((c) => { sayer = c; canSend(); }); use('dictation').then(hearing); d.collection('ink').onSnapshot((s) => { inks = new Map(s.docs.map((x) => [x.id, x.data()]).filter(([, v]) => Array.isArray(v.strokes) && Array.isArray(v.views))); paintNotes(); }, (e) => console.warn('ink', e.code)); }
@@ -2313,7 +2314,7 @@ const names = (set) => [...set].map((i) => parts[i].name);
 const keep = () => (ready ? { v: 1, hash: location.hash, ...past, side, cam: { ...cam }, hidden: names(hidden), ghost: names(ghost), picked: names(picked), isolated: isolated && names(isolated), alone, only, cut: { ...cut }, folded: !opened.has('section'), explode, joints: Object.fromEntries(joints.map((J, j) => [J.name, vals[j]])), mate: joints[acts]?.name, state: byHand ? null : states[stateAt]?.name, stateAt, scene, open: [...openRows], layers: [...layerOn], panel: !document.body.classList.contains('nopanel'), search: $('search').value } : {});
 const topOf = (k) => { const top = [0, 0, 0]; for (let j = 0; j < k.pos.length; j++) { const c = j & 3; if (c < 3 && k.pos[j] > top[c]) top[c] = k.pos[j]; } return top; };
 let told = false;
-async function library() { if (book.versions.length) return; try { const r = await bring('history.json'); if (r.ok) book = await r.json(); } catch { /* none are kept yet */ } if (ready) paintHistory(); }
+async function library() { if (LOOK) { $('b-history').hidden = true; return; } if (book.versions.length) return; try { const r = await bring('history.json'); if (r.ok) book = await r.json(); } catch { /* none are kept yet */ } if (ready) paintHistory(); }
 let stopped = 0;
 // ---------------------------------------------------------------- a design's own layer
 // This file is the base: it is the same in every viewer, and nobody changes it for one design. What only one design needs, such as

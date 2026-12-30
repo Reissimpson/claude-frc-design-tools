@@ -36,6 +36,8 @@ Claude can make [a viewer](skills/cad-viewer/SKILL.md) for each design: a web pa
 - Draw or write on a part, and send it to Claude. Claude fixes it and refreshes the page
 - Go back to earlier versions, and compare them
 
+There are two pages: an editor for you, and a viewer for sharing that has no notes, drawings or history.
+
 Just ask: "Make a viewer for this." It also takes a STEP file from Onshape or other CAD, without the joints. It's made from a design in 3D Builds, the CAD tool in Claude.
 
 **If downloads are blocked:** Claude's sandbox may not reach the manufacturers' sites. It then uses the drawings from this repository, or gives you links to click. To fix that, allow the hosts listed in [`AGENTS.md`](AGENTS.md) in your network settings.
