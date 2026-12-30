@@ -2,10 +2,5 @@ partdown 3
 // The whole robot. This file only puts the subassemblies together: no parts and no shared numbers of its own.
 assembly "ROBOT" {
   use drivebase = assembly("drivebase.asm")
-  use intake = assembly("intake.asm")
   joint drivebase_seat = fixed(world, drivebase.world, same_way: true)
-  joint intake_seat = fixed(world, intake.world, same_way: true)
-  pose intake_down = [intake.swing: 0 deg]
-  pose stowed = [intake.swing: 100 deg]
-  check no_collisions()
 }

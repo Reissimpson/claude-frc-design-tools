@@ -1,5 +1,5 @@
 {
- "about": "FRC parts, with links to each manufacturer's own CAD. Checked 2026-12-30. cad_kind: step or file downloads one file, zip holds CAD files, folder is a shared folder to open in a browser.",
+ "about": "FRC parts, with links to each manufacturer's own CAD. Checked 2026-12-30. cad_kind: step or file downloads one file, zip holds CAD files. A part without a cad_url has no file that we could find.",
  "parts": [
   {
    "id": "wcp-0940",
@@ -207,7 +207,8 @@
      "cad_checked": true,
      "page": "https://www.swervedrivespecialties.com/products/mk5n-swerve-module"
     }
-   ]
+   ],
+   "also": "swerve module"
   },
   {
    "id": "sds-mk5n-b",
@@ -223,7 +224,8 @@
      "cad_checked": true,
      "page": "https://www.swervedrivespecialties.com/products/mk5n-swerve-module"
     }
-   ]
+   ],
+   "also": "swerve module"
   },
   {
    "id": "ttb-1706n",
@@ -440,20 +442,6 @@
      "cad_checked": true
     }
    ]
-  },
-  {
-   "id": "maxspline-shaft-aluminum",
-   "name": "MAXSpline shaft, aluminum",
-   "category": "MAXSpline",
-   "group": "Shaft and ends",
-   "sources": []
-  },
-  {
-   "id": "maxspline-shaft-polycarbonate",
-   "name": "MAXSpline shaft, polycarbonate",
-   "category": "MAXSpline",
-   "group": "Shaft and ends",
-   "sources": []
   },
   {
    "id": "rev-21-2750",
@@ -861,13 +849,6 @@
    ]
   },
   {
-   "id": "20-dp-gear-any-tooth-count-maxspline",
-   "name": "20 DP gear, any tooth count, MAXSpline",
-   "category": "MAXSpline",
-   "group": "20 DP gears",
-   "sources": []
-  },
-  {
    "id": "rev-21-3016",
    "name": "20 DP gear, 44T, MAXSpline",
    "category": "MAXSpline",
@@ -928,15 +909,6 @@
    ]
   },
   {
-   "id": "20-dp-gear-any-tooth-count-1-2-in-hex",
-   "name": "20 DP gear, any tooth count, 1/2 in hex",
-   "category": "Gears",
-   "group": "20 DP, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/20-dp-gear-any-tooth-count-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_half_hex.part.txt"
-  },
-  {
    "id": "wcp-0700",
    "name": "20 DP gear, 18T, 1/2 in hex",
    "category": "Gears",
@@ -949,9 +921,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0700.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_half_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0703",
@@ -966,9 +936,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0703.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_half_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0709",
@@ -983,9 +951,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0709.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_half_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0188",
@@ -1000,18 +966,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0188.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_half_hex.part.txt"
-  },
-  {
-   "id": "20-dp-gear-any-tooth-count-3-8-in-hex",
-   "name": "20 DP gear, any tooth count, 3/8 in hex",
-   "category": "Gears",
-   "group": "20 DP, 3/8 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/20-dp-gear-any-tooth-count-3-8-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_three_eighths_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0681",
@@ -1026,9 +981,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0681.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_three_eighths_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0683",
@@ -1043,9 +996,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0683.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_three_eighths_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0693",
@@ -1060,9 +1011,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0693.step",
-   "drawn_source": "drawn-parts/partdown/gear_20dp_three_eighths_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-2141",
@@ -1078,69 +1027,6 @@
      "cad_checked": true
     }
    ]
-  },
-  {
-   "id": "htd-5-mm-pulley-18t-9-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 18T, 9 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 9 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-18t-9-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-24t-9-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 24T, 9 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 9 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-24t-9-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-36t-9-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 36T, 9 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 9 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-36t-9-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-any-tooth-count-1-2-in-hex",
-   "name": "HTD 5 mm pulley, any tooth count, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 15 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-any-tooth-count-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-18t-15-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 18T, 15 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 15 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-18t-15-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-24t-15-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 24T, 15 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 15 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-24t-15-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
-  },
-  {
-   "id": "htd-5-mm-pulley-36t-15-mm-wide-1-2-in-hex",
-   "name": "HTD 5 mm pulley, 36T, 15 mm wide, 1/2 in hex",
-   "category": "Pulleys & Belt Accessories",
-   "group": "HTD 15 mm, hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/htd-5-mm-pulley-36t-15-mm-wide-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/htd_pulley_half_hex.part.txt"
   },
   {
    "id": "240333",
@@ -1179,42 +1065,6 @@
    ]
   },
   {
-   "id": "25-sprocket-any-tooth-count-1-2-in-hex",
-   "name": "#25 sprocket, any tooth count, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#25, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/25-sprocket-any-tooth-count-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_25_half_hex.part.txt"
-  },
-  {
-   "id": "25-sprocket-16t-1-2-in-hex",
-   "name": "#25 sprocket, 16T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#25, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/25-sprocket-16t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_25_half_hex.part.txt"
-  },
-  {
-   "id": "25-sprocket-22t-1-2-in-hex",
-   "name": "#25 sprocket, 22T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#25, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/25-sprocket-22t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_25_half_hex.part.txt"
-  },
-  {
-   "id": "25-sprocket-32t-1-2-in-hex",
-   "name": "#25 sprocket, 32T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#25, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/25-sprocket-32t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_25_half_hex.part.txt"
-  },
-  {
    "id": "250161",
    "name": "#25 idler sprocket, 12T",
    "category": "Sprockets & Chain Accessories",
@@ -1225,42 +1075,6 @@
      "part_number": "250161"
     }
    ]
-  },
-  {
-   "id": "35-sprocket-any-tooth-count-1-2-in-hex",
-   "name": "#35 sprocket, any tooth count, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#35, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/35-sprocket-any-tooth-count-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_35_half_hex.part.txt"
-  },
-  {
-   "id": "35-sprocket-12t-1-2-in-hex",
-   "name": "#35 sprocket, 12T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#35, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/35-sprocket-12t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_35_half_hex.part.txt"
-  },
-  {
-   "id": "35-sprocket-18t-1-2-in-hex",
-   "name": "#35 sprocket, 18T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#35, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/35-sprocket-18t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_35_half_hex.part.txt"
-  },
-  {
-   "id": "35-sprocket-24t-1-2-in-hex",
-   "name": "#35 sprocket, 24T, 1/2 in hex",
-   "category": "Sprockets & Chain Accessories",
-   "group": "#35, 1/2 in hex",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/35-sprocket-24t-1-2-in-hex.step",
-   "drawn_source": "drawn-parts/partdown/sprocket_35_half_hex.part.txt"
   },
   {
    "id": "rev-21-2617",
@@ -1405,9 +1219,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1287.step",
-   "drawn_source": "drawn-parts/partdown/flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1293",
@@ -1436,9 +1248,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1293.step",
-   "drawn_source": "drawn-parts/partdown/flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1290",
@@ -1467,9 +1277,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1290.step",
-   "drawn_source": "drawn-parts/partdown/flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1296",
@@ -1498,9 +1306,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1296.step",
-   "drawn_source": "drawn-parts/partdown/flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-2204",
@@ -1529,9 +1335,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2204.step",
-   "drawn_source": "drawn-parts/partdown/star_flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-2088",
@@ -1560,9 +1364,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2088.step",
-   "drawn_source": "drawn-parts/partdown/star_flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1354",
@@ -1591,9 +1393,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1354.step",
-   "drawn_source": "drawn-parts/partdown/star_flex_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1811",
@@ -1622,9 +1422,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1811.step",
-   "drawn_source": "drawn-parts/partdown/star_flex_wheel.part.txt"
+   ]
   },
   {
    "id": "am-3462-green",
@@ -1668,9 +1466,7 @@
      "page": "https://andymark.com/products/compliant-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part. The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3462-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "am-3571-green",
@@ -1714,9 +1510,7 @@
      "page": "https://andymark.com/products/compliant-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3571-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "am-3949-green",
@@ -1760,9 +1554,7 @@
      "page": "https://andymark.com/products/compliant-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3949-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "am-3950-green",
@@ -1806,9 +1598,7 @@
      "page": "https://andymark.com/products/compliant-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3950-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "am-5709",
@@ -1824,9 +1614,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/compliant-stars"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5709.step",
-   "drawn_source": "drawn-parts/partdown/compliant_star.part.txt"
+   ]
   },
   {
    "id": "am-5740",
@@ -1842,9 +1630,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/compliant-stars"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5740.step",
-   "drawn_source": "drawn-parts/partdown/compliant_star.part.txt"
+   ]
   },
   {
    "id": "am-5123-green",
@@ -1897,9 +1683,7 @@
      "page": "https://andymark.com/products/compliant-stars",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part. The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5123-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_star.part.txt"
+   ]
   },
   {
    "id": "am-5124-green",
@@ -1952,9 +1736,7 @@
      "page": "https://andymark.com/products/compliant-stars",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5124-green.step",
-   "drawn_source": "drawn-parts/partdown/compliant_star.part.txt"
+   ]
   },
   {
    "id": "am-3155-green",
@@ -2007,9 +1789,7 @@
      "page": "https://andymark.com/products/stealth-and-sushi-wheels",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3155-green.step",
-   "drawn_source": "drawn-parts/partdown/stealth_wheel.part.txt"
+   ]
   },
   {
    "id": "am-3436-green",
@@ -2061,9 +1841,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/stealth-and-sushi-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3436-green.step",
-   "drawn_source": "drawn-parts/partdown/stealth_wheel.part.txt"
+   ]
   },
   {
    "id": "am-4716-green",
@@ -2116,9 +1894,7 @@
      "page": "https://andymark.com/products/stealth-and-sushi-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4716-green.step",
-   "drawn_source": "drawn-parts/partdown/stealth_wheel.part.txt"
+   ]
   },
   {
    "id": "am-4718-green",
@@ -2171,9 +1947,7 @@
      "page": "https://andymark.com/products/stealth-and-sushi-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part. The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4718-green.step",
-   "drawn_source": "drawn-parts/partdown/stealth_wheel.part.txt"
+   ]
   },
   {
    "id": "am-4541-green",
@@ -2226,9 +2000,7 @@
      "page": "https://andymark.com/products/stealth-and-sushi-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part. The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4541-green.step",
-   "drawn_source": "drawn-parts/partdown/sushi_roller.part.txt"
+   ]
   },
   {
    "id": "am-4590-green",
@@ -2281,9 +2053,7 @@
      "page": "https://andymark.com/products/stealth-and-sushi-wheels",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4590-green.step",
-   "drawn_source": "drawn-parts/partdown/sushi_roller.part.txt"
+   ]
   },
   {
    "id": "rev-21-2029",
@@ -2313,9 +2083,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2029.step",
-   "drawn_source": "drawn-parts/partdown/rev_compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2452",
@@ -2334,9 +2102,7 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-21-2456"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2452.step",
-   "drawn_source": "drawn-parts/partdown/rev_compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2453",
@@ -2355,9 +2121,7 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-21-2457"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2453.step",
-   "drawn_source": "drawn-parts/partdown/rev_compliant_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2048",
@@ -2387,9 +2151,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2048.step",
-   "drawn_source": "drawn-parts/partdown/rev_grip_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2044",
@@ -2419,9 +2181,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2044.step",
-   "drawn_source": "drawn-parts/partdown/rev_grip_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2432",
@@ -2441,9 +2201,7 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-21-2442"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2432.step",
-   "drawn_source": "drawn-parts/partdown/rev_grip_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2433",
@@ -2463,9 +2221,7 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-21-2443"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2433.step",
-   "drawn_source": "drawn-parts/partdown/rev_grip_wheel.part.txt"
+   ]
   },
   {
    "id": "rev-21-2704",
@@ -2495,9 +2251,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2704.step",
-   "drawn_source": "drawn-parts/partdown/rev_flap_wheel.part.txt"
+   ]
   },
   {
    "id": "sr-intakewheel-15-12",
@@ -2510,9 +2264,7 @@
      "part_number": "SR-INTAKEWHEEL-15-12",
      "page": "https://swyftrobotics.com/motion/swyft-intake-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-intakewheel-15-12.step",
-   "drawn_source": "drawn-parts/partdown/swyft_intake_wheel.part.txt"
+   ]
   },
   {
    "id": "sr-intakewheel-15-7mm",
@@ -2525,9 +2277,7 @@
      "part_number": "SR-INTAKEWHEEL-15-7MM",
      "page": "https://swyftrobotics.com/motion/swyft-intake-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-intakewheel-15-7mm.step",
-   "drawn_source": "drawn-parts/partdown/swyft_intake_wheel.part.txt"
+   ]
   },
   {
    "id": "sr-intakewheel-25-12",
@@ -2540,9 +2290,7 @@
      "part_number": "SR-INTAKEWHEEL-25-12",
      "page": "https://swyftrobotics.com/motion/swyft-intake-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-intakewheel-25-12.step",
-   "drawn_source": "drawn-parts/partdown/swyft_intake_wheel.part.txt"
+   ]
   },
   {
    "id": "sr-intakewheel-2.5in-0.5inhex-02",
@@ -2609,9 +2357,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0809.step",
-   "drawn_source": "drawn-parts/partdown/colson_hub.part.txt"
+   ]
   },
   {
    "id": "ttb-0336",
@@ -2624,9 +2370,7 @@
      "part_number": "TTB-0336",
      "page": "https://www.thethriftybot.com/products/3-flywheel-mass-disc-kit"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0336.step",
-   "drawn_source": "drawn-parts/partdown/flywheel_mass_disc.part.txt"
+   ]
   },
   {
    "id": "wcp-0808",
@@ -2641,9 +2385,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0808.step",
-   "drawn_source": "drawn-parts/partdown/colson_hub.part.txt"
+   ]
   },
   {
    "id": "sr-flywheel-72mm",
@@ -2656,9 +2398,7 @@
      "part_number": "SR-FLYWHEEL-72mm",
      "page": "https://swyftrobotics.com/motion/steel-flywheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-flywheel-72mm.step",
-   "drawn_source": "drawn-parts/partdown/swyft_flywheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1532",
@@ -2673,9 +2413,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1532.step",
-   "drawn_source": "drawn-parts/partdown/colson_wheel.part.txt"
+   ]
   },
   {
    "id": "sr-flywheel-96mm",
@@ -2688,9 +2426,7 @@
      "part_number": "SR-FLYWHEEL-96mm",
      "page": "https://swyftrobotics.com/motion/steel-flywheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-flywheel-96mm.step",
-   "drawn_source": "drawn-parts/partdown/swyft_flywheel.part.txt"
+   ]
   },
   {
    "id": "sr-flywheel-4in-2",
@@ -2703,9 +2439,7 @@
      "part_number": "SR-FLYWHEEL-4in",
      "page": "https://swyftrobotics.com/motion/steel-flywheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/sr-flywheel-4in-2.step",
-   "drawn_source": "drawn-parts/partdown/swyft_flywheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1533",
@@ -2720,9 +2454,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1533.step",
-   "drawn_source": "drawn-parts/partdown/colson_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1534",
@@ -2737,9 +2469,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1534.step",
-   "drawn_source": "drawn-parts/partdown/colson_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-1535",
@@ -2754,9 +2484,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1535.step",
-   "drawn_source": "drawn-parts/partdown/colson_wheel.part.txt"
+   ]
   },
   {
    "id": "ttb-0333",
@@ -2767,22 +2495,20 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0333",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1C8RjE5qMxxDMzjyNarN2K3zakeoOB4Sl",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-1-inch-solid-urethane-wheel-45a-durometer"
     },
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0371",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1C8RjE5qMxxDMzjyNarN2K3zakeoOB4Sl",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-1-inch-solid-urethane-wheel-60a-durometer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0333.step",
-   "drawn_source": "drawn-parts/partdown/solid_urethane_wheel.part.txt"
+   ]
   },
   {
    "id": "2476k31",
@@ -2795,9 +2521,7 @@
      "part_number": "2476K31",
      "page": "https://www.mcmaster.com/2476K31/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/2476k31.step",
-   "drawn_source": "drawn-parts/partdown/rubber_roller.part.txt"
+   ]
   },
   {
    "id": "2477k31",
@@ -2810,9 +2534,7 @@
      "part_number": "2477K31",
      "page": "https://www.mcmaster.com/2477K31/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/2477k31.step",
-   "drawn_source": "drawn-parts/partdown/rubber_roller.part.txt"
+   ]
   },
   {
    "id": "ttb-0032",
@@ -2836,9 +2558,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-hard-durometer-60a-2-inch-thrifty-squish-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0032.step",
-   "drawn_source": "drawn-parts/partdown/squish_wheel.part.txt"
+   ]
   },
   {
    "id": "ttb-0332",
@@ -2849,22 +2569,20 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0332",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Z08tPz7zAEOOWBGtOxraPUNHjZ7Xsonp",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-4-2-inch-solid-urethane-wheel-45a-durometer"
     },
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0369",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Z08tPz7zAEOOWBGtOxraPUNHjZ7Xsonp",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-4-2-inch-solid-urethane-wheel-60a-durometer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0332.step",
-   "drawn_source": "drawn-parts/partdown/solid_urethane_wheel.part.txt"
+   ]
   },
   {
    "id": "2476k32",
@@ -2877,9 +2595,7 @@
      "part_number": "2476K32",
      "page": "https://www.mcmaster.com/2476K32/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/2476k32.step",
-   "drawn_source": "drawn-parts/partdown/rubber_roller.part.txt"
+   ]
   },
   {
    "id": "2477k32",
@@ -2892,9 +2608,7 @@
      "part_number": "2477K32",
      "page": "https://www.mcmaster.com/2477K32/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/2477k32.step",
-   "drawn_source": "drawn-parts/partdown/rubber_roller.part.txt"
+   ]
   },
   {
    "id": "ttb-0066",
@@ -2918,9 +2632,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-4-60a-harder-durometer-3-inch-thrifty-squish-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0066.step",
-   "drawn_source": "drawn-parts/partdown/squish_wheel.part.txt"
+   ]
   },
   {
    "id": "ttb-0334",
@@ -2931,22 +2643,20 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0334",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Zzt_ccCjVj3aunPb5csGjL5UltDrCurd",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/3-inch-solid-urethane-wheel-45a-durometer"
     },
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0367",
-     "cad_url": "https://drive.google.com/drive/folders/1Z_PrbiPY6zMXz_KYeu4TVc0bCthKKZvB?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Zzt_ccCjVj3aunPb5csGjL5UltDrCurd",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/3-inch-solid-urethane-wheel-60a-durometer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0334.step",
-   "drawn_source": "drawn-parts/partdown/solid_urethane_wheel.part.txt"
+   ]
   },
   {
    "id": "ttb-0106",
@@ -2970,9 +2680,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/4-solid-urethane-wheel-1-2-hex-bore-60a-durometer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0106.step",
-   "drawn_source": "drawn-parts/partdown/solid_urethane_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-0517",
@@ -2994,9 +2702,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0517.step",
-   "drawn_source": "drawn-parts/partdown/solid_rubber_wheel.part.txt"
+   ]
   },
   {
    "id": "ttb-0057",
@@ -3020,9 +2726,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-4-60a-harder-durometer-4-inch-thrifty-squish-wheels"
     }
-   ],
-   "drawn_step": "drawn-parts/step/ttb-0057.step",
-   "drawn_source": "drawn-parts/partdown/squish_wheel.part.txt"
+   ]
   },
   {
    "id": "wcp-2818",
@@ -3052,9 +2756,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2057.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0784",
@@ -3074,9 +2776,7 @@
      "part_number": "TTB-0028",
      "page": "https://www.thethriftybot.com/products/qty-10-flanged-10-25mm-round-ball-bearings"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0784.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "am-4489",
@@ -3092,9 +2792,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/3-8-0-375-in-hex-id-7-8-0-875-in-od-sealed-flanged-bearing-fr62rs-hex"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4489.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-2058",
@@ -3116,9 +2814,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2058.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0785",
@@ -3145,9 +2841,7 @@
      "part_number": "TTB-0014",
      "page": "https://www.thethriftybot.com/products/qty-10-flanged-13-75mm-round-ball-bearings"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0785.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-0783",
@@ -3182,9 +2876,7 @@
      "part_number": "TTB-0001",
      "page": "https://www.thethriftybot.com/products/qty-10-flanged-1-2-inch-hex-ball-bearings"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0783.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "wcp-1507",
@@ -3207,9 +2899,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/3-8-0-375-in-hex-id-shielded-flanged-bearing-fr6zzl-hex"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1507.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_hex.part.txt"
+   ]
   },
   {
    "id": "am-5606",
@@ -3227,9 +2917,7 @@
      "part_number": "57155K571",
      "page": "https://www.mcmaster.com/57155K571/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5606.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "am-3377",
@@ -3245,9 +2933,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/6-mm-id-12-mm-od-shielded-flanged-bearing-f126zz"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3377.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-0072",
@@ -3262,9 +2948,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0072.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "am-5469",
@@ -3282,18 +2966,7 @@
      "part_number": "57155K575",
      "page": "https://www.mcmaster.com/57155K575/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5469.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
-  },
-  {
-   "id": "flanged-bearing-8-mm-x-14-mm-x-5-mm",
-   "name": "Flanged bearing, 8 mm x 14 mm x 5 mm",
-   "category": "Bearings & Bushings",
-   "group": "Flanged, round bore",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flanged-bearing-8-mm-x-14-mm-x-5-mm.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-0042",
@@ -3308,9 +2981,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0042.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-1508",
@@ -3330,9 +3001,7 @@
      "part_number": "57155K825",
      "page": "https://www.mcmaster.com/57155K825/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1508.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "rev-21-3199",
@@ -3347,9 +3016,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3199.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-0779",
@@ -3389,9 +3056,7 @@
      "page": "https://www.thethriftybot.com/products/qty-10-875-od-x-375-id-x-280-wide-flanged-round-bearing",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0779.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-2060",
@@ -3406,9 +3071,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2060.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-0781",
@@ -3447,9 +3110,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-1-125-od-x-50-id-x-313-wide-flanged-round-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0781.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "wcp-0780",
@@ -3472,9 +3133,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/3-8-0-375-in-round-id-shielded-flanged-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0780.step",
-   "drawn_source": "drawn-parts/partdown/bearing_flanged_round.part.txt"
+   ]
   },
   {
    "id": "am-3681",
@@ -3490,9 +3149,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/0-190-in-id-3-8-in-od-extended-race-bearing-r166zzee"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3681.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0774",
@@ -3515,9 +3172,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-375-od-x-25-id-x-125-wide-radial-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0774.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0498",
@@ -3532,9 +3187,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0498.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0773",
@@ -3562,9 +3215,7 @@
      "part_number": "60355K232",
      "page": "https://www.mcmaster.com/60355K232/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0773.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0775",
@@ -3587,9 +3238,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-50-od-x-25-id-x-188-wide-round-radial-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0775.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "am-4724",
@@ -3607,9 +3256,7 @@
      "part_number": "7804K108",
      "page": "https://www.mcmaster.com/7804K108/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4724.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0041",
@@ -3642,9 +3289,7 @@
      "part_number": "60355K151",
      "page": "https://www.mcmaster.com/60355K151/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0041.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "am-4454",
@@ -3660,9 +3305,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/6-mm-id-17-mm-od-shielded-bearing-606zz"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4454.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0777",
@@ -3677,9 +3320,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0777.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0776",
@@ -3716,9 +3357,7 @@
      "part_number": "60355K283",
      "page": "https://www.mcmaster.com/60355K283/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0776.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-0778",
@@ -3754,9 +3393,7 @@
      "part_number": "60355K291",
      "page": "https://www.mcmaster.com/60355K291/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0778.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "am-0209",
@@ -3780,9 +3417,7 @@
      "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-10-1-125-od-x-375-id-x-375-wide-radial-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-0209.step",
-   "drawn_source": "drawn-parts/partdown/bearing_radial.part.txt"
+   ]
   },
   {
    "id": "wcp-1868",
@@ -3797,9 +3432,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1868.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-1869",
@@ -3814,9 +3447,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1869.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-1870",
@@ -3831,9 +3462,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1870.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-0357",
@@ -3865,9 +3494,7 @@
      "part_number": "TTB-0114",
      "page": "https://www.thethriftybot.com/products/sealed-3-5-od-x-3-id-x-25-x-contact-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0357.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-0216",
@@ -3887,9 +3514,7 @@
      "part_number": "TTB-0091",
      "page": "https://www.thethriftybot.com/products/4-5-od-x-4-id-x-25-x-contact-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0216.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-0302",
@@ -3909,9 +3534,7 @@
      "part_number": "TTB-0328",
      "page": "https://www.thethriftybot.com/products/6-5-x-6-x-25-x-contact-bearing"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0302.step",
-   "drawn_source": "drawn-parts/partdown/bearing_x_contact.part.txt"
+   ]
   },
   {
    "id": "wcp-0906",
@@ -3941,9 +3564,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0244.step",
-   "drawn_source": "drawn-parts/partdown/linear_bearing.part.txt"
+   ]
   },
   {
    "id": "wcp-0245",
@@ -3959,9 +3580,7 @@
      "cad_checked": true,
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0245.step",
-   "drawn_source": "drawn-parts/partdown/linear_bearing.part.txt"
+   ]
   },
   {
    "id": "wcp-1910",
@@ -3976,9 +3595,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1910.step",
-   "drawn_source": "drawn-parts/partdown/linear_bearing.part.txt"
+   ]
   },
   {
    "id": "wcp-0246",
@@ -3993,9 +3610,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0246.step",
-   "drawn_source": "drawn-parts/partdown/linear_bearing.part.txt"
+   ]
   },
   {
    "id": "rev-21-2385",
@@ -4069,9 +3684,7 @@
      "part_number": "5906K614",
      "page": "https://www.mcmaster.com/5906K614/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k614.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "5906k561",
@@ -4084,9 +3697,7 @@
      "part_number": "5906K561",
      "page": "https://www.mcmaster.com/5906K561/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k561.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "5906k562",
@@ -4099,9 +3710,7 @@
      "part_number": "5906K562",
      "page": "https://www.mcmaster.com/5906K562/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k562.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "5906k563",
@@ -4114,9 +3723,7 @@
      "part_number": "5906K563",
      "page": "https://www.mcmaster.com/5906K563/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k563.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "5906k512",
@@ -4129,9 +3736,7 @@
      "part_number": "5906K512",
      "page": "https://www.mcmaster.com/5906K512/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k512.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "5906k564",
@@ -4144,9 +3749,7 @@
      "part_number": "5906K564",
      "page": "https://www.mcmaster.com/5906K564/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/5906k564.step",
-   "drawn_source": "drawn-parts/partdown/thrust_bushing.part.txt"
+   ]
   },
   {
    "id": "rev-21-2396",
@@ -4176,9 +3779,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0321.step",
-   "drawn_source": "drawn-parts/partdown/drill_bushing.part.txt"
+   ]
   },
   {
    "id": "wcp-0320",
@@ -4193,9 +3794,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0320.step",
-   "drawn_source": "drawn-parts/partdown/drill_bushing.part.txt"
+   ]
   },
   {
    "id": "wcp-0322",
@@ -4210,9 +3809,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0322.step",
-   "drawn_source": "drawn-parts/partdown/drill_bushing.part.txt"
+   ]
   },
   {
    "id": "wcp-0995",
@@ -4227,9 +3824,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0995.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-0997",
@@ -4244,9 +3839,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0997.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-0996",
@@ -4261,9 +3854,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0996.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-0999",
@@ -4278,9 +3869,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0999.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-0998",
@@ -4295,9 +3884,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0998.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-1000",
@@ -4312,9 +3899,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1000.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2468",
@@ -4329,9 +3914,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2468.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-1001",
@@ -4346,9 +3929,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1001.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2460",
@@ -4363,9 +3944,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2460.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-2458",
@@ -4380,9 +3959,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2458.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-2459",
@@ -4397,9 +3974,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2459.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-2461",
@@ -4414,9 +3989,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2461.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-2462",
@@ -4431,9 +4004,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2462.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-2463",
@@ -4448,9 +4019,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2463.step",
-   "drawn_source": "drawn-parts/partdown/bushing_hex_sleeve_1in.part.txt"
+   ]
   },
   {
    "id": "wcp-1004",
@@ -4465,9 +4034,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1004.step",
-   "drawn_source": "drawn-parts/partdown/bushing_bronze_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-1002",
@@ -4482,9 +4049,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1002.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2469",
@@ -4499,9 +4064,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2469.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2470",
@@ -4516,9 +4079,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2470.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2471",
@@ -4533,9 +4094,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2471.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2472",
@@ -4550,9 +4109,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2472.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "wcp-2473",
@@ -4567,9 +4124,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2473.step",
-   "drawn_source": "drawn-parts/partdown/bushing_plastic_flanged.part.txt"
+   ]
   },
   {
    "id": "am-5665",
@@ -5530,18 +5085,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2003.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_half.part.txt"
-  },
-  {
-   "id": "hex-shaft-3-8-in-spacer",
-   "name": "Hex shaft, 3/8 in spacer",
-   "category": "Spacers & Standoffs",
-   "group": "Hex spacers",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-shaft-3-8-in-spacer.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2004",
@@ -5556,9 +5100,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2004.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_half.part.txt"
+   ]
   },
   {
    "id": "rev-21-2005",
@@ -5573,18 +5115,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2005.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_half.part.txt"
-  },
-  {
-   "id": "hex-shaft-1-2-in-spacer",
-   "name": "Hex shaft, 1/2 in spacer",
-   "category": "Spacers & Standoffs",
-   "group": "Hex spacers",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-shaft-1-2-in-spacer.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_half.part.txt"
+   ]
   },
   {
    "id": "rev-21-2006",
@@ -5599,18 +5130,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2006.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_half.part.txt"
-  },
-  {
-   "id": "snap-on-hex-shaft-spacer",
-   "name": "Snap-on hex shaft spacer",
-   "category": "Spacers & Standoffs",
-   "group": "Hex spacers",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/snap-on-hex-shaft-spacer.step",
-   "drawn_source": "drawn-parts/partdown/spacer_snap_on.part.txt"
+   ]
   },
   {
    "id": "am-3948",
@@ -5627,9 +5147,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-2",
@@ -5646,9 +5164,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-2.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-3",
@@ -5665,9 +5181,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-3.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-4",
@@ -5684,9 +5198,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-4.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-5",
@@ -5703,9 +5215,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-5.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-6",
@@ -5722,9 +5232,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-6.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-7",
@@ -5741,9 +5249,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-7.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
+   ]
   },
   {
    "id": "am-3948-8",
@@ -5760,18 +5266,7 @@
      "page": "https://andymark.com/products/hex-spacers",
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3948-8.step",
-   "drawn_source": "drawn-parts/partdown/hex_spacer_20mm_od.part.txt"
-  },
-  {
-   "id": "round-spacer-10-any-length",
-   "name": "Round spacer, #10, any length",
-   "category": "Spacers & Standoffs",
-   "group": "#10 spacers",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/round-spacer-10-any-length.step",
-   "drawn_source": "drawn-parts/partdown/spacer_round.part.txt"
+   ]
   },
   {
    "id": "am-2919a",
@@ -5788,9 +5283,7 @@
      "page": "https://andymark.com/products/0-192-in-id-0-313-in-od-0-625-in-long-aluminum-spacer",
      "note": "AndyMark's file is for another variant (such as color or durometer) of this part"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2919a.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "am-1503",
@@ -5803,9 +5296,7 @@
      "part_number": "am-1503",
      "page": "https://andymark.com/products/0-192-in-id-0-313-in-od-1-500-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1503.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "am-1682",
@@ -5818,9 +5309,7 @@
      "part_number": "am-1682",
      "page": "https://andymark.com/products/0-192-in-id-0-313-in-od-0-688-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1682.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "am-1683",
@@ -5833,9 +5322,7 @@
      "part_number": "am-1683",
      "page": "https://andymark.com/products/0-192-in-id-0-313-in-od-1-000-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1683.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "rev-21-2089",
@@ -5858,9 +5345,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/0-192-in-id-0-375-in-od-0-750-in-long-nylon-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2089.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "rev-21-2095",
@@ -5875,9 +5360,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2095.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "am-1601",
@@ -5890,9 +5373,7 @@
      "part_number": "am-1601",
      "page": "https://andymark.com/products/0-192-in-id-0-375-in-od-1-313-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1601.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "rev-21-2085",
@@ -5912,9 +5393,7 @@
      "part_number": "am-1732",
      "page": "https://andymark.com/products/0-375-od-x-0-194-id-x-0-125-long-nylon-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2085.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "rev-21-2086",
@@ -5933,9 +5412,7 @@
      "manufacturer": "AndyMark",
      "part_number": "am-1700"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2086.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "rev-21-2087",
@@ -5950,9 +5427,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2087.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "rev-21-2088",
@@ -5975,9 +5450,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/0-194-in-id-0-375-in-od-0-500-in-long-nylon-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2088.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "am-1255",
@@ -5989,9 +5462,7 @@
      "manufacturer": "AndyMark",
      "part_number": "am-1255"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1255.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "rev-21-2090",
@@ -6014,9 +5485,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/0-194-in-id-0-375-in-od-1-000-in-long-nylon-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2090.step",
-   "drawn_source": "drawn-parts/partdown/spacer_nylon_10.part.txt"
+   ]
   },
   {
    "id": "am-4209",
@@ -6029,9 +5498,7 @@
      "part_number": "am-4209",
      "page": "https://andymark.com/products/0-192-in-id-0-375-in-od-0-250-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-4209.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "am-1731",
@@ -6044,9 +5511,7 @@
      "part_number": "am-1731",
      "page": "https://andymark.com/products/0-192-in-id-0-375-in-od-0-625-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1731.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "am-3876",
@@ -6059,9 +5524,7 @@
      "part_number": "am-3876",
      "page": "https://andymark.com/products/0-192-in-id-0-375-in-od-1-000-in-long-aluminum-spacer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-3876.step",
-   "drawn_source": "drawn-parts/partdown/spacer_aluminum_andymark.part.txt"
+   ]
   },
   {
    "id": "rev-21-2078",
@@ -6076,9 +5539,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2078.step",
-   "drawn_source": "drawn-parts/partdown/spacer_motor_shaft_8mm.part.txt"
+   ]
   },
   {
    "id": "wcp-1403",
@@ -6093,9 +5554,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1403.step",
-   "drawn_source": "drawn-parts/partdown/spacer_motor_shaft_8mm.part.txt"
+   ]
   },
   {
    "id": "wcp-1405",
@@ -6110,9 +5569,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1405.step",
-   "drawn_source": "drawn-parts/partdown/spacer_motor_shaft_8mm.part.txt"
+   ]
   },
   {
    "id": "wcp-1404",
@@ -6127,36 +5584,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1404.step",
-   "drawn_source": "drawn-parts/partdown/spacer_motor_shaft_8mm.part.txt"
-  },
-  {
-   "id": "custom-spacer",
-   "name": "Custom spacer",
-   "category": "Spacers & Standoffs",
-   "group": "#10 spacers",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/custom-spacer.step",
-   "drawn_source": "drawn-parts/partdown/spacer_custom.part.txt"
-  },
-  {
-   "id": "hex-standoff-3-8-in-10-32-any-length",
-   "name": "Hex standoff, 3/8 in, #10-32, any length",
-   "category": "Spacers & Standoffs",
-   "group": "Standoffs",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-standoff-3-8-in-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
-  },
-  {
-   "id": "hex-standoff-1-2-in-10-32-any-length",
-   "name": "Hex standoff, 1/2 in, #10-32, any length",
-   "category": "Spacers & Standoffs",
-   "group": "Standoffs",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-standoff-1-2-in-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/standoff_half.part.txt"
+   ]
   },
   {
    "id": "rev-21-2063",
@@ -6171,9 +5599,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2063.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2066",
@@ -6188,9 +5614,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2066.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2068",
@@ -6205,9 +5629,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2068.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2070",
@@ -6222,9 +5644,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2070.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2072",
@@ -6239,9 +5659,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2072.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2073",
@@ -6256,9 +5674,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2073.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2074",
@@ -6273,9 +5689,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2074.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2075",
@@ -6290,9 +5704,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2075.step",
-   "drawn_source": "drawn-parts/partdown/standoff_three_eighths.part.txt"
+   ]
   },
   {
    "id": "91780a181",
@@ -6305,9 +5717,7 @@
      "part_number": "91780A181",
      "page": "https://www.mcmaster.com/91780A181/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a181.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a410",
@@ -6320,9 +5730,7 @@
      "part_number": "91780A410",
      "page": "https://www.mcmaster.com/91780A410/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a410.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a182",
@@ -6335,9 +5743,7 @@
      "part_number": "91780A182",
      "page": "https://www.mcmaster.com/91780A182/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a182.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a414",
@@ -6350,9 +5756,7 @@
      "part_number": "91780A414",
      "page": "https://www.mcmaster.com/91780A414/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a414.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a183",
@@ -6365,9 +5769,7 @@
      "part_number": "91780A183",
      "page": "https://www.mcmaster.com/91780A183/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a183.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a418",
@@ -6380,9 +5782,7 @@
      "part_number": "91780A418",
      "page": "https://www.mcmaster.com/91780A418/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a418.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a152",
@@ -6395,9 +5795,7 @@
      "part_number": "91780A152",
      "page": "https://www.mcmaster.com/91780A152/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a152.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "91780a422",
@@ -6410,9 +5808,7 @@
      "part_number": "91780A422",
      "page": "https://www.mcmaster.com/91780A422/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/91780a422.step",
-   "drawn_source": "drawn-parts/partdown/standoff_quarter.part.txt"
+   ]
   },
   {
    "id": "wcp-0914",
@@ -6427,9 +5823,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0914.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_bored.part.txt"
+   ]
   },
   {
    "id": "wcp-2144",
@@ -6444,9 +5838,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2144.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_bored.part.txt"
+   ]
   },
   {
    "id": "wcp-0915",
@@ -6461,9 +5853,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0915.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_solid.part.txt"
+   ]
   },
   {
    "id": "wcp-2053",
@@ -6478,9 +5868,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2053.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_bored.part.txt"
+   ]
   },
   {
    "id": "wcp-0917",
@@ -6495,9 +5883,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0917.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_lite.part.txt"
+   ]
   },
   {
    "id": "wcp-0911",
@@ -6512,9 +5898,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0911.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_bored.part.txt"
+   ]
   },
   {
    "id": "wcp-0912",
@@ -6529,9 +5913,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0912.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_solid.part.txt"
+   ]
   },
   {
    "id": "wcp-2052",
@@ -6546,9 +5928,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2052.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_bored.part.txt"
+   ]
   },
   {
    "id": "wcp-1418",
@@ -6563,9 +5943,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1418.step",
-   "drawn_source": "drawn-parts/partdown/hex_shaft_lite.part.txt"
+   ]
   },
   {
    "id": "wcp-1379",
@@ -6595,9 +5973,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0910.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1142",
@@ -6612,9 +5988,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1142.step",
-   "drawn_source": "drawn-parts/partdown/hex_bore_tube_three_quarter.part.txt"
+   ]
   },
   {
    "id": "rev-21-2510",
@@ -6629,9 +6003,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2510.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-0913",
@@ -6646,36 +6018,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0913.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
-  },
-  {
-   "id": "hex-churro-lite-3-8-in",
-   "name": "Hex churro lite, 3/8 in",
-   "category": "Extrusions & Shafts",
-   "group": "Churro and angle",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-churro-lite-3-8-in.step",
-   "drawn_source": "drawn-parts/partdown/churro_three_eighths_in.part.txt"
-  },
-  {
-   "id": "hex-churro-1-2-in",
-   "name": "Hex churro, 1/2 in",
-   "category": "Extrusions & Shafts",
-   "group": "Churro and angle",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/hex-churro-1-2-in.step",
-   "drawn_source": "drawn-parts/partdown/churro_half_in.part.txt"
-  },
-  {
-   "id": "angle-1-x-1-pre-drilled",
-   "name": "Angle, 1 x 1, pre-drilled",
-   "category": "Extrusions & Shafts",
-   "group": "Churro and angle",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/angle-1-x-1-pre-drilled.step",
-   "drawn_source": "drawn-parts/partdown/angle_1x1.part.txt"
+   ]
   },
   {
    "id": "wcp-1269",
@@ -6690,9 +6033,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1269.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1270",
@@ -6707,9 +6048,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1270.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1271",
@@ -6724,9 +6063,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1271.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1272",
@@ -6741,9 +6078,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1272.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1273",
@@ -6758,9 +6093,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1273.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1274",
@@ -6775,9 +6108,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1274.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1275",
@@ -6792,9 +6123,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1275.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_aluminum.part.txt"
+   ]
   },
   {
    "id": "wcp-1276",
@@ -6809,9 +6138,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1276.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-1277",
@@ -6826,9 +6153,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1277.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-1278",
@@ -6843,9 +6168,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1278.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-1279",
@@ -6860,9 +6183,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1279.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-1280",
@@ -6877,9 +6198,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1280.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2228",
@@ -6894,9 +6213,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2228.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2229",
@@ -6911,9 +6228,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2229.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2230",
@@ -6928,9 +6243,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2230.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2231",
@@ -6945,9 +6258,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2231.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2232",
@@ -6962,9 +6273,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2232.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "wcp-2233",
@@ -6979,9 +6288,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2233.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_polycarbonate.part.txt"
+   ]
   },
   {
    "id": "am-5001",
@@ -6997,9 +6304,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/pre-drilled-box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-5001.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-2081",
@@ -7014,9 +6319,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2081.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "am-2580",
@@ -7032,9 +6335,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2580.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0934",
@@ -7057,9 +6358,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0934.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-1584",
@@ -7074,9 +6373,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1584.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-1022",
@@ -7099,9 +6396,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1022.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0924",
@@ -7124,9 +6419,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/pre-drilled-box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0924.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1586",
@@ -7141,9 +6434,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1586.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1023",
@@ -7166,9 +6457,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/pre-drilled-box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1023.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-0921",
@@ -7191,9 +6480,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0921.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-1426",
@@ -7208,9 +6495,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1426.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0922",
@@ -7233,9 +6518,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0922.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0895",
@@ -7258,9 +6541,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/pre-drilled-box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0895.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1428",
@@ -7275,9 +6556,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1428.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1025",
@@ -7300,9 +6579,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/pre-drilled-box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1025.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-0894",
@@ -7317,9 +6594,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0894.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled_edges.part.txt"
+   ]
   },
   {
    "id": "wcp-1427",
@@ -7334,9 +6609,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1427.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled_edges.part.txt"
+   ]
   },
   {
    "id": "wcp-1024",
@@ -7351,9 +6624,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1024.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled_edges.part.txt"
+   ]
   },
   {
    "id": "wcp-0936",
@@ -7376,9 +6647,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0936.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-1585",
@@ -7393,9 +6662,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1585.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0296",
@@ -7410,9 +6677,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0296.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0926",
@@ -7427,9 +6692,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0926.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1587",
@@ -7444,9 +6707,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1587.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-1250",
@@ -7461,9 +6722,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1250.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "wcp-0283",
@@ -7486,9 +6745,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/box-tube-extrusion"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0283.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0284",
@@ -7503,9 +6760,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0284.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-2578",
@@ -7520,9 +6775,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2578.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0937",
@@ -7537,9 +6790,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0937.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0471",
@@ -7554,9 +6805,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0471.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0938",
@@ -7571,9 +6820,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0938.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "wcp-0472",
@@ -7588,9 +6835,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0472.step",
-   "drawn_source": "drawn-parts/partdown/box_tube.part.txt"
+   ]
   },
   {
    "id": "rev-21-3289",
@@ -7605,9 +6850,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3289.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3540",
@@ -7622,9 +6865,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3540.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3543",
@@ -7639,9 +6880,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3543.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3552",
@@ -7656,9 +6895,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3552.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3555",
@@ -7673,9 +6910,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3555.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3586",
@@ -7690,9 +6925,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3586.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_drilled.part.txt"
+   ]
   },
   {
    "id": "rev-21-3560",
@@ -7827,9 +7060,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0288.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-0289",
@@ -7844,9 +7075,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0289.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-1819",
@@ -7861,9 +7090,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1819.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-1820",
@@ -7878,9 +7105,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1820.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-1821",
@@ -7895,9 +7120,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1821.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-0287",
@@ -7912,9 +7135,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0287.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-1253",
@@ -7929,9 +7150,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1253.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-1254",
@@ -7946,9 +7165,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1254.step",
-   "drawn_source": "drawn-parts/partdown/box_tube_carbon.part.txt"
+   ]
   },
   {
    "id": "wcp-2402",
@@ -7963,9 +7180,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2402.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-0571",
@@ -7987,9 +7202,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0571.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-1740",
@@ -8011,9 +7224,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-1740.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-2399",
@@ -8028,9 +7239,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2399.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-2400",
@@ -8045,9 +7254,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2400.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-2401",
@@ -8062,9 +7269,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2401.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-2403",
@@ -8079,9 +7284,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2403.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "wcp-2404",
@@ -8096,9 +7299,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2404.step",
-   "drawn_source": "drawn-parts/partdown/shaft_end_screw.part.txt"
+   ]
   },
   {
    "id": "rev-21-2805",
@@ -8116,51 +7317,6 @@
    ]
   },
   {
-   "id": "button-head-screw-10-32-any-length",
-   "name": "Button head screw, #10-32, any length",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/button-head-screw-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/screw_button_10_32.part.txt"
-  },
-  {
-   "id": "socket-head-screw-10-32-any-length",
-   "name": "Socket head screw, #10-32, any length",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/socket-head-screw-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_10_32.part.txt"
-  },
-  {
-   "id": "flat-head-screw-10-32-any-length",
-   "name": "Flat head screw, #10-32, any length",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flat-head-screw-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/screw_flat_10_32.part.txt"
-  },
-  {
-   "id": "socket-head-screw-4-40-sold-0-0938-to-4-in-long",
-   "name": "Socket head screw, #4-40, sold 0.0938 to 4 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/socket-head-screw-4-40-sold-0-0938-to-4-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket.part.txt"
-  },
-  {
-   "id": "button-head-screw-4-40-sold-0-125-to-2-in-long",
-   "name": "Button head screw, #4-40, sold 0.125 to 2 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/button-head-screw-4-40-sold-0-125-to-2-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_button.part.txt"
-  },
-  {
    "id": "rev-41-1360",
    "name": "Socket head screw, 16 mm",
    "category": "Fasteners",
@@ -8173,9 +7329,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1360.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1124",
@@ -8190,9 +7344,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1124.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1125",
@@ -8207,9 +7359,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1125.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1359",
@@ -8224,9 +7374,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1359.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1713",
@@ -8241,9 +7389,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1713.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1123",
@@ -8258,9 +7404,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1123.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "am-1706",
@@ -8276,9 +7420,7 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/m3-0-5-x-12-mm-socket-head-cap-screw-with-nylon-patch"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1706.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
+   ]
   },
   {
    "id": "rev-41-1715",
@@ -8293,81 +7435,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-41-1715.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket_m3.part.txt"
-  },
-  {
-   "id": "socket-head-screw-6-32-sold-0-0938-to-3-5-in-long",
-   "name": "Socket head screw, #6-32, sold 0.0938 to 3.5 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/socket-head-screw-6-32-sold-0-0938-to-3-5-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket.part.txt"
-  },
-  {
-   "id": "flat-head-screw-4-40-sold-0-125-to-1-5-in-long",
-   "name": "Flat head screw, #4-40, sold 0.125 to 1.5 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flat-head-screw-4-40-sold-0-125-to-1-5-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_flat.part.txt"
-  },
-  {
-   "id": "button-head-screw-6-32-sold-0-125-to-1-25-in-long",
-   "name": "Button head screw, #6-32, sold 0.125 to 1.25 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/button-head-screw-6-32-sold-0-125-to-1-25-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_button.part.txt"
-  },
-  {
-   "id": "socket-head-screw-8-32-sold-0-0938-to-5-in-long",
-   "name": "Socket head screw, #8-32, sold 0.0938 to 5 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/socket-head-screw-8-32-sold-0-0938-to-5-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket.part.txt"
-  },
-  {
-   "id": "flat-head-screw-6-32-sold-0-125-to-1-75-in-long",
-   "name": "Flat head screw, #6-32, sold 0.125 to 1.75 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flat-head-screw-6-32-sold-0-125-to-1-75-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_flat.part.txt"
-  },
-  {
-   "id": "button-head-screw-8-32-sold-0-125-to-3-in-long",
-   "name": "Button head screw, #8-32, sold 0.125 to 3 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/button-head-screw-8-32-sold-0-125-to-3-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_button.part.txt"
-  },
-  {
-   "id": "flat-head-screw-8-32-sold-0-1562-to-3-in-long",
-   "name": "Flat head screw, #8-32, sold 0.1562 to 3 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flat-head-screw-8-32-sold-0-1562-to-3-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_flat.part.txt"
-  },
-  {
-   "id": "socket-head-screw-1-4-20-sold-0-25-to-10-in-long",
-   "name": "Socket head screw, 1/4-20, sold 0.25 to 10 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/socket-head-screw-1-4-20-sold-0-25-to-10-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_socket.part.txt"
+   ]
   },
   {
    "id": "wcp-0524",
@@ -8382,9 +7450,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0524.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_quarter.part.txt"
+   ]
   },
   {
    "id": "wcp-2170",
@@ -8399,9 +7465,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2170.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_quarter.part.txt"
+   ]
   },
   {
    "id": "wcp-0474",
@@ -8416,9 +7480,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0474.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_quarter.part.txt"
+   ]
   },
   {
    "id": "wcp-0473",
@@ -8434,9 +7496,7 @@
      "cad_checked": true,
      "note": "The manufacturer has one file for several parts in this catalog, so check that its size is the one you need"
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0473.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_quarter.part.txt"
+   ]
   },
   {
    "id": "wcp-0473-2",
@@ -8470,24 +7530,6 @@
    ]
   },
   {
-   "id": "button-head-screw-1-4-20-sold-0-1875-to-4-in-long",
-   "name": "Button head screw, 1/4-20, sold 0.1875 to 4 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/button-head-screw-1-4-20-sold-0-1875-to-4-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_button.part.txt"
-  },
-  {
-   "id": "flat-head-screw-1-4-20-sold-0-25-to-6-in-long",
-   "name": "Flat head screw, 1/4-20, sold 0.25 to 6 in long",
-   "category": "Fasteners",
-   "group": "Screws",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/flat-head-screw-1-4-20-sold-0-25-to-6-in-long.step",
-   "drawn_source": "drawn-parts/partdown/screw_flat.part.txt"
-  },
-  {
    "id": "wcp-0106",
    "name": "Shoulder bolt, 5/16 in long, 5/16-18",
    "category": "Fasteners",
@@ -8500,9 +7542,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0106.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_three_eighths.part.txt"
+   ]
   },
   {
    "id": "wcp-0351",
@@ -8524,9 +7564,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0351.step",
-   "drawn_source": "drawn-parts/partdown/shoulder_bolt_three_eighths.part.txt"
+   ]
   },
   {
    "id": "wcp-0305",
@@ -8664,33 +7702,6 @@
    ]
   },
   {
-   "id": "nut-lock-nut-din-985",
-   "name": "Nut, lock nut, DIN 985",
-   "category": "Fasteners",
-   "group": "Nuts",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/nut-lock-nut-din-985.step",
-   "drawn_source": "drawn-parts/partdown/nut_m3.part.txt"
-  },
-  {
-   "id": "nut-hex-nut-iso-4032",
-   "name": "Nut, hex nut, ISO 4032",
-   "category": "Fasteners",
-   "group": "Nuts",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/nut-hex-nut-iso-4032.step",
-   "drawn_source": "drawn-parts/partdown/nut_m3.part.txt"
-  },
-  {
-   "id": "nut-thin-hex-nut-iso-4035",
-   "name": "Nut, thin hex nut, ISO 4035",
-   "category": "Fasteners",
-   "group": "Nuts",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/nut-thin-hex-nut-iso-4035.step",
-   "drawn_source": "drawn-parts/partdown/nut_m3.part.txt"
-  },
-  {
    "id": "90631a009",
    "name": "Nut, #8-32 nylock",
    "category": "Fasteners",
@@ -8701,9 +7712,7 @@
      "part_number": "90631A009",
      "page": "https://www.mcmaster.com/90631A009/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90631a009.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90633a009",
@@ -8716,9 +7725,7 @@
      "part_number": "90633A009",
      "page": "https://www.mcmaster.com/90633A009/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90633a009.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90631a411",
@@ -8731,9 +7738,7 @@
      "part_number": "90631A411",
      "page": "https://www.mcmaster.com/90631A411/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90631a411.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90633a411",
@@ -8746,9 +7751,7 @@
      "part_number": "90633A411",
      "page": "https://www.mcmaster.com/90633A411/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90633a411.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90480a195",
@@ -8761,9 +7764,7 @@
      "part_number": "90480A195",
      "page": "https://www.mcmaster.com/90480A195/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90480a195.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90640a129",
@@ -8776,9 +7777,7 @@
      "part_number": "90640A129",
      "page": "https://www.mcmaster.com/90640A129/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90640a129.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90566a029",
@@ -8791,9 +7790,7 @@
      "part_number": "90566A029",
      "page": "https://www.mcmaster.com/90566A029/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90566a029.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90494a029",
@@ -8806,9 +7803,7 @@
      "part_number": "90494A029",
      "page": "https://www.mcmaster.com/90494A029/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90494a029.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "94855a283",
@@ -8821,9 +7816,7 @@
      "part_number": "94855A283",
      "page": "https://www.mcmaster.com/94855A283/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/94855a283.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "90043a029",
@@ -8836,9 +7829,7 @@
      "part_number": "90043A029",
      "page": "https://www.mcmaster.com/90043A029/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90043a029.step",
-   "drawn_source": "drawn-parts/partdown/nut_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0445",
@@ -8853,9 +7844,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0445.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "wcp-0446",
@@ -8870,9 +7859,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0446.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "97447a230",
@@ -8885,9 +7872,7 @@
      "part_number": "97447A230",
      "page": "https://www.mcmaster.com/97447A230/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a230.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a240",
@@ -8900,9 +7885,7 @@
      "part_number": "97447A240",
      "page": "https://www.mcmaster.com/97447A240/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a240.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a175",
@@ -8915,9 +7898,7 @@
      "part_number": "97447A175",
      "page": "https://www.mcmaster.com/97447A175/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a175.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a176",
@@ -8930,9 +7911,7 @@
      "part_number": "97447A176",
      "page": "https://www.mcmaster.com/97447A176/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a176.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a177",
@@ -8945,9 +7924,7 @@
      "part_number": "97447A177",
      "page": "https://www.mcmaster.com/97447A177/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a177.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a178",
@@ -8960,9 +7937,7 @@
      "part_number": "97447A178",
      "page": "https://www.mcmaster.com/97447A178/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a178.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97447a179",
@@ -8975,9 +7950,7 @@
      "part_number": "97447A179",
      "page": "https://www.mcmaster.com/97447A179/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97447a179.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "97517a199",
@@ -8990,9 +7963,7 @@
      "part_number": "97517A199",
      "page": "https://www.mcmaster.com/97517A199/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/97517a199.step",
-   "drawn_source": "drawn-parts/partdown/rivet_countersunk.part.txt"
+   ]
   },
   {
    "id": "wcp-0449",
@@ -9007,9 +7978,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0449.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "wcp-0448",
@@ -9024,9 +7993,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0448.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "wcp-0450",
@@ -9041,9 +8008,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0450.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "wcp-0451",
@@ -9058,9 +8023,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0451.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "rev-29-2971",
@@ -9075,9 +8038,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-29-2971.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
+   ]
   },
   {
    "id": "rev-29-2972",
@@ -9092,27 +8053,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-29-2972.step",
-   "drawn_source": "drawn-parts/partdown/rivet_blind.part.txt"
-  },
-  {
-   "id": "zip-tie",
-   "name": "Zip tie",
-   "category": "Fasteners",
-   "group": "Ties and bands",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/zip-tie.step",
-   "drawn_source": "drawn-parts/partdown/zip_tie.part.txt"
-  },
-  {
-   "id": "rubber-band",
-   "name": "Rubber band",
-   "category": "Fasteners",
-   "group": "Ties and bands",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/rubber-band.step",
-   "drawn_source": "drawn-parts/partdown/rubber_band.part.txt"
+   ]
   },
   {
    "id": "wcp-0197",
@@ -9127,9 +8068,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0197.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0038",
@@ -9144,9 +8083,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0038.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0039",
@@ -9161,9 +8098,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0039.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0198",
@@ -9178,9 +8113,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0198.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "92141a011",
@@ -9198,9 +8131,7 @@
      "part_number": "96765A125",
      "page": "https://www.mcmaster.com/96765A125/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/92141a011.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "90377a123",
@@ -9213,9 +8144,7 @@
      "part_number": "90377A123",
      "page": "https://www.mcmaster.com/90377A123/"
     }
-   ],
-   "drawn_step": "drawn-parts/step/90377a123.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0523",
@@ -9230,9 +8159,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0523.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "am-1523",
@@ -9245,9 +8172,7 @@
      "part_number": "am-1523",
      "page": "https://andymark.com/products/10-x-0-75-in-fender-washer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1523.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "am-1575",
@@ -9260,9 +8185,7 @@
      "part_number": "am-1575",
      "page": "https://andymark.com/products/10-x-1-in-fender-washer"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-1575.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0570",
@@ -9277,9 +8200,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-0570.step",
-   "drawn_source": "drawn-parts/partdown/washer_inch.part.txt"
+   ]
   },
   {
    "id": "wcp-0228",
@@ -9561,9 +8482,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2860.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "rev-21-2861",
@@ -9578,9 +8497,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2861.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "rev-21-2862",
@@ -9595,9 +8512,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2862.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "rev-21-2866",
@@ -9612,9 +8527,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2866.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "rev-21-2870",
@@ -9629,9 +8542,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2870.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "rev-21-2874",
@@ -9646,9 +8557,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-2874.step",
-   "drawn_source": "drawn-parts/partdown/max_pattern_plate.part.txt"
+   ]
   },
   {
    "id": "am-5653",
@@ -9924,24 +8833,6 @@
    ]
   },
   {
-   "id": "crush-block-for-box-tube",
-   "name": "Crush block for box tube",
-   "category": "Structure",
-   "group": "Tube plugs",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/crush-block-for-box-tube.step",
-   "drawn_source": "drawn-parts/partdown/tube_crush_block.part.txt"
-  },
-  {
-   "id": "nut-strip-1-2-in-10-32-any-length",
-   "name": "Nut strip, 1/2 in, #10-32, any length",
-   "category": "Structure",
-   "group": "Nut strip",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/nut-strip-1-2-in-10-32-any-length.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip.part.txt"
-  },
-  {
    "id": "wcp-2147",
    "name": "Ballast block, 1 lb, for 2 x 1 tube",
    "category": "Structure",
@@ -10044,9 +8935,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3420.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-3422",
@@ -10061,9 +8950,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3422.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-3424",
@@ -10078,9 +8965,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3424.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-3426",
@@ -10095,9 +8980,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3426.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-3428",
@@ -10112,9 +8995,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3428.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-3430",
@@ -10129,9 +9010,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/rev-21-3430.step",
-   "drawn_source": "drawn-parts/partdown/nut_strip_three_eighths.part.txt"
+   ]
   },
   {
    "id": "rev-21-2567",
@@ -10191,9 +9070,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2380.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2381",
@@ -10208,9 +9085,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2381.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2379",
@@ -10225,9 +9100,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2379.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2385",
@@ -10242,9 +9115,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2385.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2383",
@@ -10259,9 +9130,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2383.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2382",
@@ -10276,9 +9145,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2382.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
+   ]
   },
   {
    "id": "wcp-2384",
@@ -10293,27 +9160,7 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ],
-   "drawn_step": "drawn-parts/step/wcp-2384.step",
-   "drawn_source": "drawn-parts/partdown/shear_pin.part.txt"
-  },
-  {
-   "id": "printed-grommet-for-wires",
-   "name": "Printed grommet for wires",
-   "category": "Structure",
-   "group": "Ratio plates",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/printed-grommet-for-wires.step",
-   "drawn_source": "drawn-parts/partdown/grommet_printed.part.txt"
-  },
-  {
-   "id": "round-tube-hole-jig",
-   "name": "Round tube hole jig",
-   "category": "Structure",
-   "group": "Ratio plates",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/round-tube-hole-jig.step",
-   "drawn_source": "drawn-parts/partdown/round_tube_hole_jig.part.txt"
+   ]
   },
   {
    "id": "wcp-2169",
@@ -10620,9 +9467,13 @@
    "sources": [
     {
      "manufacturer": "Limelight",
-     "part_number": "Systemcore"
+     "part_number": "Systemcore",
+     "cad_url": "https://downloads.limelightvision.io/cad/SYSTEMCORE_SIMPLIFIED_STEP.step",
+     "cad_kind": "step",
+     "cad_checked": true
     }
-   ]
+   ],
+   "also": "robot controller brain system core"
   },
   {
    "id": "ctre-canivore",
@@ -10649,8 +9500,16 @@
     {
      "manufacturer": "Vivid-Hosting",
      "part_number": "VH-109 V1.5"
+    },
+    {
+     "manufacturer": "West Coast Products",
+     "part_number": "WCP-1538",
+     "cad_url": "https://wcproducts.info/files/frc/cad/WCP-1538.STEP",
+     "cad_kind": "step",
+     "cad_checked": true
     }
-   ]
+   ],
+   "also": "wifi"
   },
   {
    "id": "ctre-candi",
@@ -10698,7 +9557,8 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/robot-signal-light"
     }
-   ]
+   ],
+   "also": "rsl robot signal light"
   },
   {
    "id": "rev-11-2158",
@@ -10728,7 +9588,8 @@
      "cad_kind": "step",
      "cad_checked": true
     }
-   ]
+   ],
+   "also": "pdh power hub"
   },
   {
    "id": "am-0282",
@@ -10744,7 +9605,8 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/surface-mount-120-amp-breaker-by-eaton-bussmann"
     }
-   ]
+   ],
+   "also": "battery switch"
   },
   {
    "id": "40-a-snap-action-breaker",
@@ -10820,7 +9682,8 @@
      "cad_checked": true,
      "page": "https://github.com/CrossTheRoadElec/Device-CADs"
     }
-   ]
+   ],
+   "also": "pdp 2 power hub"
   },
   {
    "id": "wcp-1492",
@@ -10963,7 +9826,10 @@
    "sources": [
     {
      "manufacturer": "Cross The Road Electronics",
-     "part_number": ""
+     "part_number": "WCP-1484",
+     "cad_url": "https://wcproducts.info/files/frc/cad/WCP-1484.STEP",
+     "cad_kind": "step",
+     "cad_checked": true
     }
    ]
   },
@@ -11355,9 +10221,13 @@
    "sources": [
     {
      "manufacturer": "The Thrifty Bot",
-     "part_number": "TTB-1706"
+     "part_number": "TTB-1706",
+     "cad_url": "https://drive.google.com/uc?export=download&id=1aJa-9GZdImhCBl-MWl_aI3_t1ayXOg2F",
+     "cad_kind": "step",
+     "cad_checked": true
     }
-   ]
+   ],
+   "also": "swerve module"
   },
   {
    "id": "ttb-0286",
@@ -11571,9 +10441,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0061",
-     "cad_url": "https://drive.google.com/drive/folders/1hbNu8berS7Py39skPNVbVYJsexjfReYQ?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1LYykX1GEmPw4RJYiLYA6zOcBnVM8kM-v",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-1-11-tooth-htd-8mm-keyed-motor-output-pulley"
     }
    ]
@@ -11587,9 +10457,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0062",
-     "cad_url": "https://drive.google.com/drive/folders/1hbNu8berS7Py39skPNVbVYJsexjfReYQ?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1KfWgEO_b6Tfc6ooJXHEjqH_EHttn1zTS",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/qty-1-11-tooth-htd-falcon-motor-output-pulley"
     }
    ]
@@ -11603,7 +10473,10 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0125",
-     "page": "https://www.thethriftybot.com/products/kraken-spline-pulleys"
+     "page": "https://www.thethriftybot.com/products/kraken-spline-pulleys",
+     "cad_url": "https://drive.google.com/uc?export=download&id=1225msoslGj32EYxoTw7EaOqKgL_nrXUw",
+     "cad_kind": "step",
+     "cad_checked": true
     }
    ]
   },
@@ -11680,9 +10553,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0250",
-     "cad_url": "https://drive.google.com/drive/folders/1Oj2knmaPaEor5V90SAAnc6vutR4uHDiz?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1pCWPGG2fbEQzJ4e4uivd1q0DlLW9bhgK",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-small-drive-sprockets"
     }
    ]
@@ -11708,9 +10581,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0251",
-     "cad_url": "https://drive.google.com/drive/folders/1Oj2knmaPaEor5V90SAAnc6vutR4uHDiz?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=173TyevBRPSlRSXQt5a36bsMQ8-Iyz_On",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-small-drive-sprockets"
     }
    ]
@@ -11748,9 +10621,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0252",
-     "cad_url": "https://drive.google.com/drive/folders/1Oj2knmaPaEor5V90SAAnc6vutR4uHDiz?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1piqJ8IBVqrtQzraXmXfMgT1-4lBJuKUq",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-small-drive-sprockets"
     }
    ]
@@ -11776,9 +10649,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0253",
-     "cad_url": "https://drive.google.com/drive/folders/1Oj2knmaPaEor5V90SAAnc6vutR4uHDiz?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1j_Mj01-KiYjXWUEWZjdXLMpEytk8Iv8k",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-small-drive-sprockets"
     }
    ]
@@ -11792,9 +10665,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0254",
-     "cad_url": "https://drive.google.com/drive/folders/1Oj2knmaPaEor5V90SAAnc6vutR4uHDiz?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1GiE0mEtPQHJhpIusLh9lYFgbspKb3K-u",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-small-drive-sprockets"
     }
    ]
@@ -11844,9 +10717,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0248",
-     "cad_url": "https://drive.google.com/drive/folders/1W-2uMjK0OdN9Z7E3vsNq4Hk8xI1wzYNE?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1E1QMJ0BHDM1rmFLXnkaglXV3OhtZq7jo",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-chain-billet-sprockets"
     }
    ]
@@ -11860,9 +10733,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0274",
-     "cad_url": "https://drive.google.com/drive/folders/1tTUhb4DeR6OXUFy9VS8XYytWBo1SZw4Y?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=18fmAxu6vgOEiuBRae47cBdVVwGcG0W9J",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-flat-plate-sprockets"
     }
    ]
@@ -11900,9 +10773,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0275",
-     "cad_url": "https://drive.google.com/drive/folders/1tTUhb4DeR6OXUFy9VS8XYytWBo1SZw4Y?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1ijRjr8hNLOeqFnpPzV0v3QyZ2T6Xt3Nw",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-flat-plate-sprockets"
     }
    ]
@@ -11928,9 +10801,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0249",
-     "cad_url": "https://drive.google.com/drive/folders/1W-2uMjK0OdN9Z7E3vsNq4Hk8xI1wzYNE?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1pEu7bojDs6N3TTSBgCn4EmUzUM3zEUYr",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-chain-billet-sprockets"
     }
    ]
@@ -11956,9 +10829,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0276",
-     "cad_url": "https://drive.google.com/drive/folders/1tTUhb4DeR6OXUFy9VS8XYytWBo1SZw4Y?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1kQx8cGj9nKHy9taXvGug5xX5xOIIqmUn",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-flat-plate-sprockets"
     }
    ]
@@ -11984,9 +10857,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0277",
-     "cad_url": "https://drive.google.com/drive/folders/1tTUhb4DeR6OXUFy9VS8XYytWBo1SZw4Y?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1RbNKseTCYLhg_FDuVkOCBPhDhnk5cD6P",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-flat-plate-sprockets"
     }
    ]
@@ -12000,9 +10873,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0285",
-     "cad_url": "https://drive.google.com/drive/folders/1W-2uMjK0OdN9Z7E3vsNq4Hk8xI1wzYNE?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=16KAR8ByYo8zsgTRYQo37U-0BBthZWqqc",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-chain-billet-sprockets"
     }
    ]
@@ -12016,9 +10889,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0278",
-     "cad_url": "https://drive.google.com/drive/folders/1tTUhb4DeR6OXUFy9VS8XYytWBo1SZw4Y?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Bo9VkrF_ONzA1CeQzMvMRxq91JlCUdam",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/25-flat-plate-sprockets"
     }
    ]
@@ -12032,9 +10905,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0255",
-     "cad_url": "https://drive.google.com/drive/folders/1XSRAGXRgMZsjoILt5e78SqiFOeEc_-qu?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=11_NUY9su6nNiowLhuv8uquQR8LB2l_Sl",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-small-sprockets"
     }
    ]
@@ -12048,9 +10921,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0256",
-     "cad_url": "https://drive.google.com/drive/folders/1XSRAGXRgMZsjoILt5e78SqiFOeEc_-qu?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1xeqI5RwcnXdzREYiScjgKWD4gFuWX8nr",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-small-sprockets"
     }
    ]
@@ -12064,9 +10937,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0257",
-     "cad_url": "https://drive.google.com/drive/folders/1XSRAGXRgMZsjoILt5e78SqiFOeEc_-qu?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1U8ToSQk5LE6NBP5_93QtZ_uIjqKtyywq",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-small-sprockets"
     }
    ]
@@ -12080,9 +10953,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0258",
-     "cad_url": "https://drive.google.com/drive/folders/1XSRAGXRgMZsjoILt5e78SqiFOeEc_-qu?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1QXG6WcWXE6N85jWHytvF7-KwaSC-Og3e",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-small-sprockets"
     }
    ]
@@ -12096,9 +10969,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0279",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Pz0itDB8LAiRRBctkJtXil3rPoZeYUk-",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12112,9 +10985,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0245",
-     "cad_url": "https://drive.google.com/drive/folders/1HAUirahk9vMJ_KsOE5CEyPlAMExAIeeX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1HbJzXpl2pRH1OF_zfmcR-c15y-2jew1E",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-chain-billet-sprockets"
     }
    ]
@@ -12128,9 +11001,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0280",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Gy43lgFQG5wYIGswRAadbfYaAh_31R3k",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12144,9 +11017,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0281",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1bZpaiKUOwA15A4QcwgnWmOanyny-p9iy",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12160,9 +11033,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0246",
-     "cad_url": "https://drive.google.com/drive/folders/1HAUirahk9vMJ_KsOE5CEyPlAMExAIeeX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=15LFvDeKJ2wh7VFYicvoaFVhVUVttQtMP",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-chain-billet-sprockets"
     }
    ]
@@ -12176,9 +11049,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0284",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1vEDTXKgq6gN7Dh7sQdDR0Ejhm73LSOF5",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12192,9 +11065,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0282",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1aXduERShSFEi6XEpiS1EwQwvcxw7nD_K",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12208,9 +11081,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0247",
-     "cad_url": "https://drive.google.com/drive/folders/1HAUirahk9vMJ_KsOE5CEyPlAMExAIeeX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=10TBY0hqKYEmJ5jmy8UB2Jo2YBhUWSwbE",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-chain-billet-sprockets"
     }
    ]
@@ -12224,9 +11097,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0283",
-     "cad_url": "https://drive.google.com/drive/folders/1_Mu1PhLaL5gXMEFRj6u0Fttvs9k2V3VH?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1cvCGAJG1kyOpdm5PBTATi9hs-j5IzXjp",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/35-flat-plate-sprockets"
     }
    ]
@@ -12436,9 +11309,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0266",
-     "cad_url": "https://drive.google.com/drive/folders/1PRH0mv8gu4S-obqiRvBi17pInsU9d6Bj?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1YpS-4NLvKaliL-_UtqEXWVTyV42Zarpz",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/flanged-bronze-bushings"
     }
    ]
@@ -12452,9 +11325,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0267",
-     "cad_url": "https://drive.google.com/drive/folders/1PRH0mv8gu4S-obqiRvBi17pInsU9d6Bj?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1eD0thCCl_n1uilj-XP6Bt_LMhJ--IaIU",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/flanged-bronze-bushings"
     }
    ]
@@ -12484,9 +11357,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0270",
-     "cad_url": "https://drive.google.com/drive/folders/1PRH0mv8gu4S-obqiRvBi17pInsU9d6Bj?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=10xHXcHNLzWK6FqQhqZF56McrWeNTDzDK",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/flanged-bronze-bushings"
     }
    ]
@@ -12500,9 +11373,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0268",
-     "cad_url": "https://drive.google.com/drive/folders/1PRH0mv8gu4S-obqiRvBi17pInsU9d6Bj?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1mxKBkydaMBD4-ylpwJR3C2Cp5c-MfkRo",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/flanged-bronze-bushings"
     }
    ]
@@ -12516,9 +11389,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0269",
-     "cad_url": "https://drive.google.com/drive/folders/1PRH0mv8gu4S-obqiRvBi17pInsU9d6Bj?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1JFiRjIAv2bqRr4ZAE29-DNVJr0wgcvR9",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/flanged-bronze-bushings"
     }
    ]
@@ -12981,9 +11854,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0273",
-     "cad_url": "https://drive.google.com/drive/folders/1Xsr3TDAVsgQ4yO-XY-3XFCDer9ACDDVX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Xa-s2iE_CvC1d0dBujPbPlus3JDnG-sl",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/no-10-hole-pattern-hex-hubs"
     }
    ]
@@ -12997,9 +11870,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0272",
-     "cad_url": "https://drive.google.com/drive/folders/1Xsr3TDAVsgQ4yO-XY-3XFCDer9ACDDVX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=19b2_n85jzBKCp1NZZk30RSOLNy-Gq5c9",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/no-10-hole-pattern-hex-hubs"
     }
    ]
@@ -13013,9 +11886,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0271",
-     "cad_url": "https://drive.google.com/drive/folders/1Xsr3TDAVsgQ4yO-XY-3XFCDer9ACDDVX?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1pa12nAkcymFMEmLyVziLwTlHbiVowe0y",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/no-10-hole-pattern-hex-hubs"
     }
    ]
@@ -14054,9 +12927,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0259",
-     "cad_url": "https://drive.google.com/drive/folders/1n43rpwP3ADLrRTYoXXt_TFepAiZGDJjN?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1dsyl3g3HPnAtpvw4aDGFIuA7nNSS41_d",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14070,9 +12943,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1n43rpwP3ADLrRTYoXXt_TFepAiZGDJjN?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1lS5cTmds07f9BiNJA45opziXxoO6PpDY",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14128,9 +13001,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1kpb0lSM0iFOgAnTp0LLOCz3J0YhdJlMH",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14144,9 +13017,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=16sSO48mnSmQ6Hp7VX51GTyIPSxxrFnrI",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14214,9 +13087,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0260",
-     "cad_url": "https://drive.google.com/drive/folders/1n43rpwP3ADLrRTYoXXt_TFepAiZGDJjN?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1_3GNhU8qirHd6Jt3xQnFSJKwufOlT7m1",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14230,9 +13103,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1G5DMo1ctLpqsHRnzEJRg05g57Ksxgvob",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14261,9 +13134,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1d8-eiey6QgTwTx7wDKEVCLarhSFV_xHR",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14277,9 +13150,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1z9qDsR9AsocFSIHuK8JHMRBpGzHb9ukg",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14347,9 +13220,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=10nzA_GEpOxCa-6B1t2fFPf4wI00LDs0P",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14363,9 +13236,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1-fSImgJMTzQMwh2_lhny9zuo82b4z3e7",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14406,9 +13279,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0261",
-     "cad_url": "https://drive.google.com/drive/folders/1n43rpwP3ADLrRTYoXXt_TFepAiZGDJjN?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1lb_OgB2Yk96n8-SykGdK38iw36FewS86",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14437,9 +13310,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1_M43gnw34pCNsvt-xzYTnUTlcwG9tCo_?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1fS00lA7CAqGKmCZpUW8GuaJJWvL0dhoA",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-multi-tube-plugs"
     }
    ]
@@ -14689,9 +13562,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0263",
-     "cad_url": "https://drive.google.com/drive/folders/1zKKl3-I1OV8L_TaLXswp7Du4iet5PAwc?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1DIerASEr7ybC0eU-QGUqdZx-_Dg0pXSx",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/thrifty-joint-blocks"
     }
    ]
@@ -14705,9 +13578,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0264",
-     "cad_url": "https://drive.google.com/drive/folders/1zKKl3-I1OV8L_TaLXswp7Du4iet5PAwc?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1qp0epbOn3eDJOTunA8CmaqfnZOqKyz5r",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/thrifty-joint-blocks"
     }
    ]
@@ -15562,9 +14435,7 @@
      "part_number": "am-2034_05",
      "page": "https://andymark.com/products/double-acting-3-4-in-bore-air-cylinders-different-lengths"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2034-05.step",
-   "drawn_source": "drawn-parts/partdown/air_cylinder_three_quarter_bore.part.txt"
+   ]
   },
   {
    "id": "am-2034-2",
@@ -15577,9 +14448,7 @@
      "part_number": "am-2034_2",
      "page": "https://andymark.com/products/double-acting-3-4-in-bore-air-cylinders-different-lengths"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2034-2.step",
-   "drawn_source": "drawn-parts/partdown/air_cylinder_three_quarter_bore.part.txt"
+   ]
   },
   {
    "id": "am-2034-4",
@@ -15592,9 +14461,7 @@
      "part_number": "am-2034_4",
      "page": "https://andymark.com/products/double-acting-3-4-in-bore-air-cylinders-different-lengths"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2034-4.step",
-   "drawn_source": "drawn-parts/partdown/air_cylinder_three_quarter_bore.part.txt"
+   ]
   },
   {
    "id": "am-2034-6",
@@ -15607,9 +14474,7 @@
      "part_number": "am-2034_6",
      "page": "https://andymark.com/products/double-acting-3-4-in-bore-air-cylinders-different-lengths"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2034-6.step",
-   "drawn_source": "drawn-parts/partdown/air_cylinder_three_quarter_bore.part.txt"
+   ]
   },
   {
    "id": "am-2034-7",
@@ -15622,9 +14487,7 @@
      "part_number": "am-2034_7",
      "page": "https://andymark.com/products/double-acting-3-4-in-bore-air-cylinders-different-lengths"
     }
-   ],
-   "drawn_step": "drawn-parts/step/am-2034-7.step",
-   "drawn_source": "drawn-parts/partdown/air_cylinder_three_quarter_bore.part.txt"
+   ]
   },
   {
    "id": "rev-11-1200",
@@ -15729,7 +14592,8 @@
      "cad_checked": true,
      "page": "https://andymark.com/products/ampd-andymark-power-distribution"
     }
-   ]
+   ],
+   "also": "ampd power hub"
   },
   {
    "id": "14-806777",
@@ -15761,7 +14625,8 @@
      "cad_checked": true,
      "page": "https://github.com/CrossTheRoadElec/Device-CADs"
     }
-   ]
+   ],
+   "also": "pdp power hub"
   },
   {
    "id": "sr-can-41",
@@ -17740,9 +16605,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-0063",
-     "cad_url": "https://drive.google.com/drive/folders/1ahEFDso3LtyO88q598Eo7pr7DVBvbk-L?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1afHYuhy7g8XwmYmcipVbi54Yi_JkmIlC",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://www.thethriftybot.com/products/3-swerve-aluminum-billet-wheel"
     }
    ]
@@ -17944,7 +16809,7 @@
   },
   {
    "id": "rev-21-3005",
-   "name": "MAXSwerve module, 3 in Its wheel hub is left out, because the CAD reader cannot read that one piece of the manufacturer's file",
+   "name": "MAXSwerve module, 3 in",
    "category": "Swerve",
    "group": "REV",
    "sources": [
@@ -17959,7 +16824,8 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-20-3003"
     }
-   ]
+   ],
+   "also": "swerve module"
   },
   {
    "id": "rev-21-2110",
@@ -21253,9 +20119,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-S-015",
-     "cad_url": "https://drive.google.com/drive/folders/1Bo4-sJcz-oXDtnWAAhx61oJOoXwAe6ou?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=1Cwvx5X4qz3K29qVstqNCBD6Bxe96i83W",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/15t-45t-bevel-gear-pair-set-1-25-module"
     }
    ]
@@ -21314,9 +20180,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "TTB-S-016",
-     "cad_url": "https://drive.google.com/drive/folders/1Bo4-sJcz-oXDtnWAAhx61oJOoXwAe6ou?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=16wdHf2kOOhycT6UTIVOn11EM7JHCDMfG",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/15t-45t-bevel-gear-pair-set-1-25-module"
     }
    ]
@@ -23270,9 +22136,9 @@
     {
      "manufacturer": "The Thrifty Bot",
      "part_number": "",
-     "cad_url": "https://drive.google.com/drive/folders/1J4WqhSLfIULLtzq9aZi6ZGNaLbMHUs0I?usp=sharing",
-     "cad_kind": "folder",
-     "cad_checked": false,
+     "cad_url": "https://drive.google.com/uc?export=download&id=11HgWdY2tLMhQSULWQVmRbduxEmlBMCgo",
+     "cad_kind": "step",
+     "cad_checked": true,
      "page": "https://thethriftybot.com/products/thrifty-elevator-stage-kit"
     }
    ]
@@ -23311,45 +22177,7 @@
      "manufacturer": "Molex",
      "part_number": "50-57-9403"
     }
-   ],
-   "drawn_step": "drawn-parts/step/50-57-9403.step",
-   "drawn_source": "drawn-parts/partdown/molex_sl_3.part.txt"
-  },
-  {
-   "id": "molex-sl-header-2-circuits-upright-shrouded",
-   "name": "Molex SL header, 2 circuits, upright, shrouded",
-   "category": "Connectors & Wiring",
-   "group": "CAN and signal",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/molex-sl-header-2-circuits-upright-shrouded.step",
-   "drawn_source": "drawn-parts/partdown/molex_sl_header_2.part.txt"
-  },
-  {
-   "id": "molex-sl-header-4-circuits-upright-shrouded",
-   "name": "Molex SL header, 4 circuits, upright, shrouded",
-   "category": "Connectors & Wiring",
-   "group": "CAN and signal",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/molex-sl-header-4-circuits-upright-shrouded.step",
-   "drawn_source": "drawn-parts/partdown/molex_sl_header_4.part.txt"
-  },
-  {
-   "id": "0-1-in-crimp-plug-female-3-way-pwm-and-can",
-   "name": "0.1 in crimp plug, female, 3 way, PWM and CAN",
-   "category": "Connectors & Wiring",
-   "group": "CAN and signal",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/0-1-in-crimp-plug-female-3-way-pwm-and-can.step",
-   "drawn_source": "drawn-parts/partdown/pwm_socket.part.txt"
-  },
-  {
-   "id": "0-1-in-crimp-plug-male-3-way-pwm-and-can",
-   "name": "0.1 in crimp plug, male, 3 way, PWM and CAN",
-   "category": "Connectors & Wiring",
-   "group": "CAN and signal",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/0-1-in-crimp-plug-male-3-way-pwm-and-can.step",
-   "drawn_source": "drawn-parts/partdown/pwm_pins.part.txt"
+   ]
   },
   {
    "id": "phr-4",
@@ -23361,9 +22189,7 @@
      "manufacturer": "JST",
      "part_number": "PHR-4"
     }
-   ],
-   "drawn_step": "drawn-parts/step/phr-4.step",
-   "drawn_source": "drawn-parts/partdown/jst_ph_4.part.txt"
+   ]
   },
   {
    "id": "phr-6",
@@ -23375,9 +22201,7 @@
      "manufacturer": "JST",
      "part_number": "PHR-6"
     }
-   ],
-   "drawn_step": "drawn-parts/step/phr-6.step",
-   "drawn_source": "drawn-parts/partdown/jst_ph_6.part.txt"
+   ]
   },
   {
    "id": "isdf-05-d-m",
@@ -23389,9 +22213,7 @@
      "manufacturer": "Samtec",
      "part_number": "ISDF-05-D-M"
     }
-   ],
-   "drawn_step": "drawn-parts/step/isdf-05-d-m.step",
-   "drawn_source": "drawn-parts/partdown/spark_data_plug.part.txt"
+   ]
   },
   {
    "id": "43025-0400",
@@ -23418,51 +22240,6 @@
    ]
   },
   {
-   "id": "ethernet-plug-rj45-with-a-strain-boot",
-   "name": "Ethernet plug, RJ45, with a strain boot",
-   "category": "Connectors & Wiring",
-   "group": "Ethernet and USB",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ethernet-plug-rj45-with-a-strain-boot.step",
-   "drawn_source": "drawn-parts/partdown/rj45_plug.part.txt"
-  },
-  {
-   "id": "usb-a-plug",
-   "name": "USB-A plug",
-   "category": "Connectors & Wiring",
-   "group": "Ethernet and USB",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/usb-a-plug.step",
-   "drawn_source": "drawn-parts/partdown/usb_a_plug.part.txt"
-  },
-  {
-   "id": "usb-c-plug",
-   "name": "USB-C plug",
-   "category": "Connectors & Wiring",
-   "group": "Ethernet and USB",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/usb-c-plug.step",
-   "drawn_source": "drawn-parts/partdown/usb_c_plug.part.txt"
-  },
-  {
-   "id": "usb-b-plug",
-   "name": "USB-B plug",
-   "category": "Connectors & Wiring",
-   "group": "Ethernet and USB",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/usb-b-plug.step",
-   "drawn_source": "drawn-parts/partdown/usb_b_plug.part.txt"
-  },
-  {
-   "id": "barrel-plug-5-5-x-2-1-mm",
-   "name": "Barrel plug, 5.5 x 2.1 mm",
-   "category": "Connectors & Wiring",
-   "group": "Ethernet and USB",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/barrel-plug-5-5-x-2-1-mm.step",
-   "drawn_source": "drawn-parts/partdown/barrel_plug.part.txt"
-  },
-  {
    "id": "1327",
    "name": "Anderson Powerpole pair, PP15 to PP45, red and black",
    "category": "Connectors & Wiring",
@@ -23476,9 +22253,7 @@
      "manufacturer": "Anderson Power",
      "part_number": "1327G6"
     }
-   ],
-   "drawn_step": "drawn-parts/step/1327.step",
-   "drawn_source": "drawn-parts/partdown/powerpole_pair.part.txt"
+   ]
   },
   {
    "id": "1327-2",
@@ -23490,9 +22265,7 @@
      "manufacturer": "Anderson Power",
      "part_number": "1327"
     }
-   ],
-   "drawn_step": "drawn-parts/step/1327-2.step",
-   "drawn_source": "drawn-parts/partdown/powerpole_red.part.txt"
+   ]
   },
   {
    "id": "1327g6",
@@ -23504,9 +22277,7 @@
      "manufacturer": "Anderson Power",
      "part_number": "1327G6"
     }
-   ],
-   "drawn_step": "drawn-parts/step/1327g6.step",
-   "drawn_source": "drawn-parts/partdown/powerpole_black.part.txt"
+   ]
   },
   {
    "id": "992g1",
@@ -23518,36 +22289,7 @@
      "manufacturer": "Anderson Power",
      "part_number": "992G1"
     }
-   ],
-   "drawn_step": "drawn-parts/step/992g1.step",
-   "drawn_source": "drawn-parts/partdown/sb50.part.txt"
-  },
-  {
-   "id": "ring-terminal-red-sleeve-22-to-18-awg-any-stud",
-   "name": "Ring terminal, red sleeve, 22 to 18 AWG, any stud",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ring-terminal-red-sleeve-22-to-18-awg-any-stud.step",
-   "drawn_source": "drawn-parts/partdown/ring_terminal_red.part.txt"
-  },
-  {
-   "id": "ring-terminal-blue-sleeve-16-to-14-awg-any-stud",
-   "name": "Ring terminal, blue sleeve, 16 to 14 AWG, any stud",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ring-terminal-blue-sleeve-16-to-14-awg-any-stud.step",
-   "drawn_source": "drawn-parts/partdown/ring_terminal_blue.part.txt"
-  },
-  {
-   "id": "ring-terminal-yellow-sleeve-12-to-10-awg-any-stud",
-   "name": "Ring terminal, yellow sleeve, 12 to 10 AWG, any stud",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ring-terminal-yellow-sleeve-12-to-10-awg-any-stud.step",
-   "drawn_source": "drawn-parts/partdown/ring_terminal_yellow.part.txt"
+   ]
   },
   {
    "id": "yazv6ctc14fx",
@@ -23562,114 +22304,6 @@
    ]
   },
   {
-   "id": "ferrule-22-awg-insulated-10-mm-long",
-   "name": "Ferrule, 22 AWG, insulated, 10 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-22-awg-insulated-10-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_22awg.part.txt"
-  },
-  {
-   "id": "ferrule-20-awg-insulated-12-mm-long",
-   "name": "Ferrule, 20 AWG, insulated, 12 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-20-awg-insulated-12-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_20awg.part.txt"
-  },
-  {
-   "id": "ferrule-18-awg-insulated-12-mm-long",
-   "name": "Ferrule, 18 AWG, insulated, 12 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-18-awg-insulated-12-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_18awg.part.txt"
-  },
-  {
-   "id": "ferrule-16-awg-insulated-12-mm-long",
-   "name": "Ferrule, 16 AWG, insulated, 12 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-16-awg-insulated-12-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_16awg.part.txt"
-  },
-  {
-   "id": "ferrule-14-awg-insulated-13-mm-long",
-   "name": "Ferrule, 14 AWG, insulated, 13 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-14-awg-insulated-13-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_14awg.part.txt"
-  },
-  {
-   "id": "ferrule-12-awg-insulated-16-mm-long",
-   "name": "Ferrule, 12 AWG, insulated, 16 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-12-awg-insulated-16-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_12awg.part.txt"
-  },
-  {
-   "id": "ferrule-10-awg-insulated-20-mm-long",
-   "name": "Ferrule, 10 AWG, insulated, 20 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-10-awg-insulated-20-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_10awg.part.txt"
-  },
-  {
-   "id": "ferrule-6-awg-insulated-22-mm-long",
-   "name": "Ferrule, 6 AWG, insulated, 22 mm long",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/ferrule-6-awg-insulated-22-mm-long.step",
-   "drawn_source": "drawn-parts/partdown/ferrule_6awg.part.txt"
-  },
-  {
-   "id": "butt-splice-red-22-to-18-awg",
-   "name": "Butt splice, red, 22 to 18 AWG",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/butt-splice-red-22-to-18-awg.step",
-   "drawn_source": "drawn-parts/partdown/butt_splice_red.part.txt"
-  },
-  {
-   "id": "butt-splice-blue-16-to-14-awg",
-   "name": "Butt splice, blue, 16 to 14 AWG",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/butt-splice-blue-16-to-14-awg.step",
-   "drawn_source": "drawn-parts/partdown/butt_splice_blue.part.txt"
-  },
-  {
-   "id": "butt-splice-yellow-12-to-10-awg",
-   "name": "Butt splice, yellow, 12 to 10 AWG",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/butt-splice-yellow-12-to-10-awg.step",
-   "drawn_source": "drawn-parts/partdown/butt_splice_yellow.part.txt"
-  },
-  {
-   "id": "quick-disconnect-250-in-female-insulated-16-to-14-awg",
-   "name": "Quick disconnect, .250 in, female, insulated, 16 to 14 AWG",
-   "category": "Connectors & Wiring",
-   "group": "Terminals and splices",
-   "sources": [],
-   "drawn_step": "drawn-parts/step/quick-disconnect-250-in-female-insulated-16-to-14-awg.step",
-   "drawn_source": "drawn-parts/partdown/quick_disconnect_blue.part.txt"
-  },
-  {
    "id": "221-412",
    "name": "WAGO lever splice, 2 wires",
    "category": "Connectors & Wiring",
@@ -23679,9 +22313,7 @@
      "manufacturer": "WAGO",
      "part_number": "221-412"
     }
-   ],
-   "drawn_step": "drawn-parts/step/221-412.step",
-   "drawn_source": "drawn-parts/partdown/wago_221_412.part.txt"
+   ]
   },
   {
    "id": "221-413",
@@ -23693,9 +22325,7 @@
      "manufacturer": "WAGO",
      "part_number": "221-413"
     }
-   ],
-   "drawn_step": "drawn-parts/step/221-413.step",
-   "drawn_source": "drawn-parts/partdown/wago_221_413.part.txt"
+   ]
   },
   {
    "id": "221-415",
@@ -23707,9 +22337,7 @@
      "manufacturer": "WAGO",
      "part_number": "221-415"
     }
-   ],
-   "drawn_step": "drawn-parts/step/221-415.step",
-   "drawn_source": "drawn-parts/partdown/wago_221_415.part.txt"
+   ]
   },
   {
    "id": "221-2411",
@@ -23725,9 +22353,52 @@
      "manufacturer": "REV Robotics",
      "part_number": "REV-15-2491"
     }
-   ],
-   "drawn_step": "drawn-parts/step/221-2411.step",
-   "drawn_source": "drawn-parts/partdown/wago_221_2411.part.txt"
+   ]
+  },
+  {
+   "id": "limelight-3",
+   "name": "Limelight 3",
+   "category": "Sensors & Cameras",
+   "group": "Cameras",
+   "sources": [
+    {
+     "manufacturer": "Limelight",
+     "part_number": "Limelight 3",
+     "cad_url": "https://downloads.limelightvision.io/cad/LIMELIGHT3CAD_STEP.stp",
+     "cad_kind": "step",
+     "cad_checked": true
+    }
+   ]
+  },
+  {
+   "id": "wcp-1903",
+   "name": "Kraken X60 Powerpole adapter board",
+   "category": "Connectors & Wiring",
+   "group": "Boards and spacers",
+   "sources": [
+    {
+     "manufacturer": "West Coast Products",
+     "part_number": "WCP-1903",
+     "cad_url": "https://wcproducts.info/files/frc/cad/WCP-1903.STEP",
+     "cad_kind": "step",
+     "cad_checked": true
+    }
+   ]
+  },
+  {
+   "id": "wcp-1904",
+   "name": "Kraken X44 Powerpole adapter board",
+   "category": "Connectors & Wiring",
+   "group": "Boards and spacers",
+   "sources": [
+    {
+     "manufacturer": "West Coast Products",
+     "part_number": "WCP-1904",
+     "cad_url": "https://wcproducts.info/files/frc/cad/WCP-1904.STEP",
+     "cad_kind": "step",
+     "cad_checked": true
+    }
+   ]
   }
  ]
 }

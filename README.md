@@ -14,16 +14,19 @@ Tools for designing FRC robots with Claude or another AI agent. The parts librar
 
 > Design an over-the-bumper intake for this year's game piece, on a 27 x 27 in swerve robot. Show me a first version in 3D.
 
-Claude picks a layout, gets the CAD for the real parts and builds a first version. Then tell it what's wrong, and go again.
+**3. Look at the sketch.** Claude first draws the robot in 2D, from the side and from above, and waits for you. Say what to change. When you say yes, it builds the robot in 3D.
 
-**For a whole robot**, Claude follows [this workflow](skills/robot-workflow/SKILL.md):
+For a whole robot, pick the strongest model and high effort. With less, Claude tends to stop early.
 
-1. Rules, and a 2D side view for the motion
-2. One layout file with every shared number
-3. A subassembly for each mechanism, built and checked alone
-4. Merge, and check for clashes in every position
-5. Wires
-6. Rounds of corrections, each one logged
+What it does then, by [this workflow](skills/robot-workflow/SKILL.md):
+
+1. A swerve drivetrain at your frame size, from the manufacturers' own CAD: modules, motors, tube with the hole grid
+2. A subassembly for each mechanism, round real motors, gears, bearings and wheels
+3. Electronics, placed for this robot
+4. Power and CAN wires, from plug to plug
+5. A belly pan with pockets, cut round all of that
+6. A check for clashes, and for anything that is still missing
+7. Rounds of corrections, each one logged
 
 ## The viewer
 
@@ -38,14 +41,14 @@ Claude can make [a viewer](skills/cad-viewer/SKILL.md) for each design: a web pa
 
 Just ask: "Make a viewer for this." It also takes a STEP file from Onshape or other CAD, without the joints. It's made from a design in 3D Builds, the CAD tool in Claude.
 
-**If downloads are blocked:** Claude's sandbox may not reach the manufacturers' sites. It then uses the drawings from this repository, or gives you links to click. To fix that, allow the hosts listed in [`AGENTS.md`](AGENTS.md) in your network settings.
+**If downloads are blocked:** Claude's sandbox may not reach the manufacturers' sites. Allow the hosts listed in [`AGENTS.md`](AGENTS.md) in your network settings. Without them there are no real parts, only links to click.
 
 ## What's in it
 
 | Folder | What it is |
 |---|---|
-| [`skills`](skills) | Eight skills: a quick start, a workflow for a whole robot, a CAD viewer, the parts tool, a robot rulebook, design style, printed threads and wiring |
-| [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts as a spreadsheet, and 426 parts drawn by Claude as STEP files |
+| [`skills`](skills) | Eight skills: a quick start, a workflow for a whole robot, a CAD viewer, the parts tool, a robot rulebook, design style, printed threads and wiring. With tools for the sketch, drivetrain, belly pan and wires |
+| [`frc-parts-library`](frc-parts-library) | A catalog of 1,442 FRC parts as a spreadsheet, 1,181 of them with the manufacturer's own CAD |
 | [`design-log`](design-log) | An empty log for your own corrections, which the skills read |
 
 ## Get a part's CAD without AI
@@ -64,7 +67,7 @@ The files land in a folder named `cad`. No Python? Open [`catalog.csv`](frc-part
 ## Good to know
 
 - **Manufacturers' files are not in this repository.** The catalog links to them, and the tool downloads them from the manufacturer. Each manufacturer's own terms apply to its files.
-- **Parts drawn by Claude are not the manufacturers' files.** They follow listed dimensions and measurements. Check one against the real part before you cut anything that depends on it.
+- **Shapes and sizes in those files are never changed.** The tool turns other formats into STEP, adds colors where a file has none, and notes where the mounting points are.
 - Lines marked *(unconfirmed)* in the skills are guesses. Nothing made with the wiring method has been built yet.
 - Check every size and limit against the current game manual.
 - This is a personal project. It isn't affiliated with or endorsed by Anthropic, FIRST, Onshape or any manufacturer named here. Product names belong to their owners.

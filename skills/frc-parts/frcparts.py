@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Search the FRC parts catalog and download CAD from each manufacturer's own site.
+"""Search the FRC parts catalog, download CAD from each manufacturer's own site, and get it ready to place.
 
 Needs Python 3.8 or later and nothing else.
 
+  python frcparts.py add WCP-0940 REV-11-1850 --into robot/project
+                                                put real parts into a 3D Builds design, colored and with mounting points
+  python frcparts.py add @drivebase @electronics --into robot/project
+                                                swerve, motors, tube; controller, power hub, radio, breaker, battery
   python frcparts.py search kraken x60          find parts by words
   python frcparts.py search bearing --brand rev --category bearings
   python frcparts.py show WCP-0940              everything known about one part
@@ -28,11 +32,17 @@ import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LIBRARY = HERE.parent.parent / "frc-parts-library"
-REPO = "https://github.com/Reissimpson/claude-frc-design-tools"
+sys.path.insert(0, str(HERE))
 AGENT = "Mozilla/5.0 (compatible; frc-parts-library/1.0)"
 CAD_ENDINGS = (".step", ".stp", ".x_t", ".x_b", ".sldprt", ".sldasm", ".igs", ".iges", ".stl", ".3mf")
 MAX_BYTES = 400 * 1024 * 1024
+
+
+# Parts that nearly every robot has. `add @drivebase` puts all of a group into the design at once.
+GROUPS = {
+    "@drivebase": ["sds-mk5n-a", "sds-mk5n-b", "WCP-0940", "WCP-0941", "WCP-1025", "WCP-1903", "WCP-1904"],
+    "@electronics": ["systemcore", "REV-11-1850", "vh-109-v1.5", "am-0282", "WCP-1492", "am-3583", "ctre-pigeon-2-0"],
+}
 
 
 def load():
@@ -69,7 +79,7 @@ def same_number(parts, key, chosen):
 
 
 def matches(p, args):
-    text = " ".join([p["id"], p["name"], p["category"], p["group"]]
+    text = " ".join([p["id"], p["name"], p["category"], p["group"], p.get("also", "")]
                     + [s["manufacturer"] + " " + s.get("part_number", "") for s in p["sources"]]).lower()
     if getattr(args, "brand", None):
         want = norm(args.brand)
@@ -86,17 +96,12 @@ def matches(p, args):
 
 
 def cad_of(p):
-    out = []
-    if any(s.get("cad_url") for s in p["sources"]):
-        out.append("official")
-    if p.get("drawn_step"):
-        out.append("drawn")
-    return out
+    """The sources that have a file to download."""
+    return [s for s in p["sources"] if s.get("cad_url") and s.get("cad_kind") != "folder"]
 
 
 def line(p):
-    cad = {"official": "manufacturer's CAD", "drawn": "our drawing"}
-    have = ", ".join(cad[c] for c in cad_of(p)) or "no CAD link"
+    have = "manufacturer's CAD" if cad_of(p) else "no file to download"
     return f"{p['id']:<34} {p['name']}  [{have}]"
 
 
@@ -151,14 +156,14 @@ def safe(name):
     return re.sub(r"[^\w.\- ]+", "_", name).strip(" .") or "part"
 
 
-def save(p, out, prefer, key=""):
+def save(p, out, key=""):
     """Download one part. Returns a dict that says what happened.
 
     A part can have equal numbers from several manufacturers. The number that was asked for comes first.
     """
-    res = {"id": p["id"], "name": p["name"], "files": [], "from": None, "note": None}
+    res = {"id": p["id"], "name": p["name"], "files": [], "from": None, "note": None, "url": None}
     notes = []
-    order = [s for s in p["sources"] if s.get("cad_url")] if prefer != "drawn" else []
+    order = [s for s in p["sources"] if s.get("cad_url")]
     order.sort(key=lambda s: norm(s.get("part_number", "")) != norm(key))
     asked = [s["manufacturer"] for s in p["sources"] if key and norm(s.get("part_number", "")) == norm(key)]
     for s in order:
@@ -171,7 +176,7 @@ def save(p, out, prefer, key=""):
         stem = safe(number if number and own else p["id"])
         old = [f for f in out.glob(glob_safe(stem) + ".*") if f.suffix.lower() in CAD_ENDINGS] if out.exists() else []
         if old:
-            res.update(files=[str(f) for f in old], **{"from": s["manufacturer"]}, note="already here")
+            res.update(files=[str(f) for f in old], **{"from": s["manufacturer"]}, note="already here", url=s["cad_url"])
             return res
         try:
             data = fetch(s["cad_url"])
@@ -193,37 +198,22 @@ def save(p, out, prefer, key=""):
             f.write_bytes(data)
             res["files"] = [str(f)]
         res["from"] = s["manufacturer"]
+        res["url"] = s["cad_url"]
         if asked and s["manufacturer"] not in asked:
             notes.append(f"This is {s['manufacturer']}'s equal part, {number}")
         res["note"] = "; ".join(notes + [s["note"]] if s.get("note") else notes) or None
         return res
-    if p.get("drawn_step") and prefer != "official":
-        try:
-            data = drawing(p["drawn_step"])
-        except Exception as e:
-            res["note"] = "; ".join(notes + [f"Our drawing didn't download ({e}). Get it with: git clone --depth 1 {REPO}"])
-            return res
-        out.mkdir(parents=True, exist_ok=True)
-        f = out / (Path(p["drawn_step"]).stem + " (drawn).step")
-        f.write_bytes(data)
-        res.update(files=[str(f)], **{"from": "our drawing"},
-                   note="; ".join(notes + ["Drawn to listed dimensions. It is not the manufacturer's file."]))
-        return res
     pages = [s["page"] for s in p["sources"] if s.get("page")]
+    for s in p["sources"]:  # a file that the user put there by hand
+        stem = safe(s.get("part_number") or p["id"])
+        own = [f for f in out.glob(glob_safe(stem) + ".*") if f.suffix.lower() in CAD_ENDINGS] if out.exists() else []
+        if own:
+            res.update(files=[str(f) for f in own], **{"from": s["manufacturer"]}, note="from the file you put there")
+            return res
     if not notes:
         notes.append("No CAD link in the catalog." + (" Try the product page: " + pages[0] if pages else ""))
     res["note"] = "; ".join(notes)
     return res
-
-
-def drawing(path):
-    """Our own drawing: from the full repository if it is here, else from GitHub."""
-    if (LIBRARY / path).exists():
-        return (LIBRARY / path).read_bytes()
-    data = ask(f"https://raw.githubusercontent.com/{REPO.split('.com/')[1]}/main/frc-parts-library/{path}")[0]
-    if ending(data) is None:
-        raise ValueError("not a CAD file")
-    return data
 
 
 def glob_safe(s):
@@ -273,8 +263,6 @@ def cmd_show(args, parts):
         for k, label in (("cad_url", "CAD"), ("page", "page"), ("note", "note")):
             if s.get(k):
                 print(f"    {label:<5} {s[k]}")
-    if p.get("drawn_step"):
-        print(f"  our drawing  {p['drawn_step']}  (adjustable source: {p['drawn_source']})")
     return 0
 
 
@@ -288,10 +276,9 @@ def cmd_get(args, parts):
         else:
             bad += 1
             results.append({"id": key, "files": [], "from": None, "note": "not in the catalog"})
-    prefer = "drawn" if args.drawn else "official" if args.official_only else "any"
     out = Path(args.out)
     with concurrent.futures.ThreadPoolExecutor(3) as pool:
-        for r in pool.map(lambda t: save(t[0], out, prefer, t[1]), todo):
+        for r in pool.map(lambda t: save(t[0], out, t[1]), todo):
             if others[r["id"]]:
                 also = "The same part number also covers: " + ", ".join(others[r["id"]])
                 r["note"] = "; ".join(filter(None, [r["note"], also]))
@@ -308,6 +295,92 @@ def cmd_get(args, parts):
             if r["note"]:
                 print(f"    {r['note']}")
     return 1 if bad else 0
+
+
+def cmd_add(args, parts):
+    """Put parts into a 3D Builds design: the manufacturer's file, colored, with named mounting points."""
+    import ready
+    into = Path(args.into)
+    cad = Path(args.cad) if args.cad else into.resolve().parent / "cad"
+    fits, todo, results = ready.fits(), [], []
+    for key in dict.fromkeys(k for part in args.parts for k in GROUPS.get(part.lower(), [part])):
+        p = find(parts, key)
+        if p:
+            todo.append((p, key))
+        else:
+            results.append({"id": key, "ready": False, "note": "not in the catalog"})
+
+    def one(t):
+        p, key = t
+        r = save(p, cad / "original", key)
+        res = {"id": p["id"], "name": p["name"], "ready": False, "from": r["from"], "note": r["note"]}
+        good = [f for f in r["files"] if Path(f).suffix.lower() in (".step", ".stp", ".x_t")]
+        if not good:
+            if r["files"]:
+                res["note"] = "Only a kind of file that can't be opened here: " + ", ".join(r["files"])
+            return res
+        path = Path(max(good, key=lambda f: Path(f).stat().st_size))
+        fit = fits.get(r["url"])
+        source = next(s for s in p["sources"] if s.get("cad_url") == r["url"] and s["manufacturer"] == r["from"])
+        number = source.get("part_number") or p["id"]
+        # Sizes that share one number keep their own ids.
+        name = ready.slug(number if norm(number) == norm(p["id"]) or not same_number(parts, number, p) else p["id"])
+        text, colors, notes = ready.step_text(path, fit)
+        step = cad / (name + ".step")
+        step.write_text(text, encoding="latin-1", newline="\n")
+        into.mkdir(parents=True, exist_ok=True)
+        title = p["name"] + (f" ({number})" if source.get("part_number") else "")
+        if fit and fit.get("stock"):
+            color = (fit.get("paint") or {}).get("color") or ready.METAL
+            text, more = ready.stock(title, number, r["from"], step.name, fit["stock"], color)
+            use = into / (name + ".part.txt")
+            res.update(use=f'part("{name}.part", length: 300 mm)', **more)
+        else:
+            text = ready.assembly(title, r["from"], step.name, fit, colors)
+            use = into / (name + ".asm.txt")
+            res["use"] = f'assembly("{name}.asm")'
+            res["mounts"] = ready.told(fit)
+            if fit:
+                res["size_mm"] = [round(b - a, 2) for a, b in zip(*fit["box"])]
+                res["box_mm"] = fit["box"]
+                a = fit.get("axis") or {}
+                res.update({k + "_mm": a[k] for k in ("od", "bores", "hex_bore", "hex") if a.get(k)})
+                n = 0
+                for h in fit.get("holes") or []:
+                    res.setdefault("holes", {})["%g mm" % h["d"]] = f"hole_{n + 1} to hole_{n + len(h['at'])}"
+                    n += len(h["at"])
+        use.write_text(text, encoding="utf-8", newline="\n")
+        res.update(ready=True, step=str(step), file=str(use), colors=colors,
+                   note="; ".join(filter(None, [r["note"] if r["note"] != "already here" else None] + notes)) or None)
+        if not fit:
+            res["note"] = "; ".join(filter(None, [res["note"], "Not measured yet, so it has no named mounting points"]))
+        return res
+
+    def safe_one(t):
+        try:
+            return one(t)
+        except Exception as e:
+            return {"id": t[0]["id"], "name": t[0]["name"], "ready": False, "note": f"{type(e).__name__}: {e}"}
+    with concurrent.futures.ThreadPoolExecutor(3) as pool:
+        results += pool.map(safe_one, todo)
+    steps = [str(Path(r["step"]).resolve()) for r in results if r["ready"]]
+    missing = [r["id"] for r in results if not r["ready"]]
+    if args.json:
+        print(json.dumps({"parts": results, "import_these": steps, "missing": missing}, indent=1, ensure_ascii=False))
+    else:
+        for r in results:
+            print(f"{r['id']}: {r['use'] if r['ready'] else 'NOT READY'}")
+            for k in ("size_mm", "stock_mm", "od_mm", "bores_mm", "hex_bore_mm", "mounts", "holes", "note"):
+                if r.get(k):
+                    v = r[k]
+                    print(f"    {k}: " + ("; ".join(f"{a} = {b}" for a, b in v.items()) if isinstance(v, dict) else str(v)))
+        if steps:
+            print("\nNow run imports.add on the design folder with:\n" + json.dumps({"files": steps}))
+            print('If the design already has an older file of the same name, import that one again with '
+                  '"replaces": {"file": "NAME.step", "as": "revision"}')
+        if missing:
+            print("\nNo file for: " + ", ".join(missing))
+    return 1 if missing else 0
 
 
 def cmd_list(args, parts):
@@ -374,8 +447,11 @@ def main():
     s = sub.add_parser("get", help="download CAD")
     s.add_argument("parts", nargs="+", help="part numbers or ids")
     s.add_argument("-o", "--out", default="cad", help="folder (default: cad)")
-    s.add_argument("--drawn", action="store_true", help="use our own drawing, even if the manufacturer has a file")
-    s.add_argument("--official-only", action="store_true", help="never fall back to our own drawing")
+    s.add_argument("--json", action="store_true")
+    s = sub.add_parser("add", help="put parts into a 3D Builds design, colored and ready to place")
+    s.add_argument("parts", nargs="+", help="part numbers or ids, or a group: " + ", ".join(GROUPS))
+    s.add_argument("--into", required=True, help="the design's folder, the one with main.asm.txt")
+    s.add_argument("--cad", help="folder for the STEP files (default: cad, beside the design's folder)")
     s.add_argument("--json", action="store_true")
     s = sub.add_parser("list", help="categories")
     s.add_argument("--groups", action="store_true")

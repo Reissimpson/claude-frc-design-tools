@@ -41,31 +41,19 @@ A quick rough sketch at the start is fine. It is a guess to react to, and doesn'
 
 ### Official CAD for bought parts
 
-The 3D tool doesn't fetch vendor models by itself, so bring the files in before drawing around them.
-
-**Use the real STEP file** for any bought part whose holes, footprint or outline other parts depend on: swerve modules, motors, planetary gearboxes, power distribution, controller, radio, cameras, sensors, battery and game pieces.
+Every bought part in the model is the manufacturer's own file, never a redraw: swerve modules, motors, gearboxes, electronics, battery, tube, shaft, bearings, gears, pulleys, wheels, gussets and screws. Bring them in before drawing around them.
 
 Look in this order:
-1. A shared parts library, if there is one (see below).
+1. The `frc-parts` skill. `frcparts.py add` downloads the manufacturer's file, gives it colors if it has none, and names its mounting points.
 2. A file the user has attached.
-3. FRCDesignLib in Onshape. Ask the user to insert the parts and export them as STEP.
-4. The manufacturer's product page.
+3. The manufacturer's product page, or FRCDesignLib in Onshape. Ask the user for the file.
 
 - Ask for every missing file in one list at this step, not one at a time.
-- Prefer the simplified version where there is one, and reuse a single file for every copy.
+- Tube and shaft come from `frcparts.py add` as the manufacturer's stock, cut to any length. Belts and chain are still yours to draw, and so are plates, spacers and printed parts.
 - Read hole patterns and faces from the imported file, not from memory.
-- **Use adjustable parts** for box, round and carbon fiber tube, hex and MAXSpline shaft, standoffs, spacers, bearings, screws, gears, sprockets, pulleys and wheels. Set the length, size or tooth count for each use. Where there is none, draw one from published sizes, with the part number on it. Belts and chain are still yours to draw.
-- If the user says to go ahead without a file, draw a stand-in, name it `STAND-IN - part name`, and list it as an open item.
-
-### If a parts library is at hand
-
-These tools have one: a catalog of about 1,500 parts and a download tool. Load the `frc-parts` skill to use it.
-
-- Look there first, so that no file is fetched twice. Keep every manufacturer's file that gets fetched in your own project's folder. Don't add manufacturers' files to a public library: link to them.
-- **Don't change a library while building a robot.** If a part is missing, get it, use it, and offer to add it.
-- Copy only what the robot uses.
-- **Know what a model leaves out.** The Thrifty Narrow file has no screws, bearings or inner gears, and a plain tread at its real 4 in size. An adjustable pulley has no lightening pockets, so take its weight from the vendor.
-- **Connectors** need light models with a point where the wire enters: Powerpole boards for the Kraken X60 and X44, Powerpole and SB50 plugs, CAN, PWM and encoder plugs, ring terminals, ferrules, splices, Ethernet and USB. Say which ones have typical sizes and not the manufacturer's.
+- Use one file for every copy, and only the parts that the robot uses.
+- **Know what a file leaves out.** Many carry no weight, screws or inner gears. Take the weight from the product page.
+- If the user says to go ahead without a file, put a plain box or cylinder of the listed size there, name it `STAND-IN - part name`, and list it as an open item. Don't dress it up as the real part.
 
 **Swerve mounting, measured from the models.** The bolts are #10-32, 0.5 in from the plate's outer edge, with one at the corner.
 

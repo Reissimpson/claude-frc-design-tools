@@ -1,27 +1,22 @@
 partdown 3
 // The one place for what the subassemblies share. It has no solid, so it adds no part and no weight.
-// Everything is drawn where it sits on the robot. X is width, +Y is the intake side, Z is height above the carpet.
-// Points are [Y, Z] in mm. Every number here is an example: replace it with this robot's.
+// Everything is drawn where it sits on the robot. X is width, +Y is the front, Z is height above the carpet.
+// Points are [Y, Z] in mm. Take the numbers from the sketch that the user approved. These are for a 27 x 27 in frame.
 part "LAYOUT - shared by every subassembly" {
-  // Limits. Look them up in this season's manual, with the rule number
-  let frame_half = 342.9 mm    // half of a 27 in frame
-  let reach_limit = 304.8 mm   // 12 in past the frame, provisional
-  let start_height = 1066.8 mm // 42 in, provisional
+  // Limits. Look them up in the season's manual, with the rule number
+  let frame_half_x = 342.9 mm
+  let frame_half_y = 342.9 mm
+  let reach_limit = 304.8 mm   // provisional
+  let start_height = 1066.8 mm // provisional
 
-  // Space of each subassembly: [low, high] in Z. Nothing else goes in it
-  let drivebase_z = [40 mm, 160 mm]
-  let intake_z = [90 mm, 420 mm]
-
-  // Frame
-  let rail_wide = 25.4 mm
-  let rail_tall = 50.8 mm
-  let rail_bottom = 50 mm
+  // The drivetrain from chassis.py
+  let rail_bottom = 44.45 mm
+  let rail_top = 95.25 mm
+  let rail_inside_x = 317.5 mm
+  let rail_inside_y = 317.5 mm
+  let pan_top = 44.45 mm       // pan under the rails. On top of them it is 98.425 mm
 
   let plate = 6.35 mm          // 1/4 in
 
-  // Intake: pivot, roller when down, travel up to folded
-  let intake_pivot = [250 mm, 230 mm]
-  let intake_roller = [560 mm, 130 mm]
-  let intake_plate_x = 290 mm
-  let intake_travel = 100 deg
+  // Each mechanism: its pivots, rollers, travel, and the space that is its own
 }
