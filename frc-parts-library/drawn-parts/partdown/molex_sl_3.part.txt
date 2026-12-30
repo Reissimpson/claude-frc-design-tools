@@ -6,7 +6,7 @@ part "Molex SL plug, 3 circuits, female, 2.54 mm (50-57-9403)" {
   // GAUGE: 22 to 24 AWG with terminal 16-02-0103 or 16-02-0086. Kraken and CTRE CAN is 22 AWG, yellow (high) and green (low).
   // Used for CAN on the Kraken Powerpole boards, and for Systemcore's I/O, I2C and signal light ports.
   // Drawn to the same section as Molex's own 2 and 4 circuit files.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "Molex 50-57-9403"
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)

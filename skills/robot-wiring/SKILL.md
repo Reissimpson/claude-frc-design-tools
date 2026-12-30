@@ -65,12 +65,12 @@ Check breaker sizes against that season's manual. If a bend is too tight, move t
 
 **Swerve corners (MK5n)**
 - Motor power runs under the pan, comes up through a lined opening at 45 degrees, runs along the top, over the pan's edge in a guard, and down into the plug. CAN stays under the pan.
-- Modules come in two hands, and the motors of the second hand are not a mirror image. Fit the maker's motor file to each one.
+- Modules come in two hands, and the motors of the second hand are not a mirror image. Fit the manufacturer's motor file to each one.
 - Kraken X60 board: in the model, WCP-1903 runs about 1 mm into the frame rail at two of the four drive motors, and WCP-1380 about 0.4 mm. Have the user check that corner on real parts before choosing.
 
 **Plus and minus**
 - Red goes to plus at both ends of every cable. Set each port's direction, and let `cross.py` stop on a swapped pair.
-- REV hub, checked against REV's own CAD and product photos: seen from the front with the battery input at the bottom, the right column (0 to 9) is red above black, the left column (10 to 19) black above red, and 20 to 23 red then black. For any other device take the order from the maker's photo.
+- REV hub, checked against REV's own CAD and product photos: seen from the front with the battery input at the bottom, the right column (0 to 9) is red above black, the left column (10 to 19) black above red, and 20 to 23 red then black. For any other device take the order from the manufacturer's photo.
 
 **Moving joints**
 - At a pivot, the cable runs along the pivot's own axis through a hollow tube, with a clamp on each side, so that it twists and doesn't stretch. Where the axis is taken, use a loop of extra flexible wire between two ties, one on each side of the joint, through slots in the plates that are there. Its length stays the same at every angle.

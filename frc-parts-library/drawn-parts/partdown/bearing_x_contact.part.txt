@@ -1,6 +1,6 @@
 partdown 2
 part "X-contact bearing, 1 to 10 in bore" {
-  // Made to the sizes listed for WCP's X-contact bearings, 14 of them checked against WCP's files, and ThriftyBot's. It is not the maker's own file.
+  // Made to the sizes listed for WCP's X-contact bearings, 14 of them checked against WCP's files, and ThriftyBot's. It is not the manufacturer's own file.
   bought
   designation "X-contact bearing, {bore:inch} x {od:inch} x {width:inch} in"
   material "bearing steel" (density: 0.0078 g/mm3)

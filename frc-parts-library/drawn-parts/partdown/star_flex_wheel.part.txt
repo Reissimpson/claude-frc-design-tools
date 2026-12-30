@@ -1,6 +1,6 @@
 partdown 2
 part "WCP star flex wheel" {
-  // Made to official dimensions, measured from WCP-2204, 2088, 1811, 1354, 0338, 1356 and 0406. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-2204, 2088, 1811, 1354, 0338, 1356 and 0406. It is not the manufacturer's own file.
   bought
   param size: count = 1 in 0..4 "Size: 0 = 3 in 6 teeth solid hex, 1 = 5 in 9 teeth solid hex, 2 = 5 in 2 teeth solid hex, 3 = 5 in 9 teeth stretch hex, 4 = 5 in 9 teeth stretch round"
   param durometer: count = 1 in 0..2 "Durometer: 0 = 30A, 1 = 45A, 2 = 60A"

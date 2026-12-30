@@ -1,6 +1,6 @@
 partdown 2
 part "Bronze thrust bushing" {
-  // Made to the sizes listed for McMaster's thrust bushings. It is not the maker's own file.
+  // Made to the sizes listed for McMaster's thrust bushings. It is not the manufacturer's own file.
   bought
   designation "Bronze thrust bushing, {bore:inch} x {od:inch} x {length:inch} in"
   material "SAE 841 bronze" (density: 0.0067 g/mm3)

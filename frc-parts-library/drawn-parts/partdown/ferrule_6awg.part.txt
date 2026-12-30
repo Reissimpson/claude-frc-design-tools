@@ -3,9 +3,9 @@ part "Ferrule, 6 AWG, insulated, 22 mm long" {
   // WIRE: wire_1 enters the collar. mate is the collar face that stops at the port, so join it to a push-in port.
   // GAUGE: 6 AWG (16 mm2). Its pin is 12 mm long.
   // WIDEST ACROSS THE WIRE: 8.8 mm.
-  // Sizes from Altech's table of UL ferrules. Collar colors differ between makers.
+  // Sizes from Altech's table of UL ferrules. Collar colors differ between manufacturers.
   // Used in: the main power input of a power distribution board, where it takes a ferrule.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Tinned copper with a plastic collar" (density: 0.0045 g/mm3)
   color "#2e8b57"

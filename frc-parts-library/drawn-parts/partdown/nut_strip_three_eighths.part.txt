@@ -1,6 +1,6 @@
 partdown 2
 part "Nut strip, 3/8 in, #10-32, any length" {
-  // Made to official dimensions, measured from REV-21-3420 and REV-21-3430. It is not the maker's own file.
+  // Made to official dimensions, measured from REV-21-3420 and REV-21-3430. It is not the manufacturer's own file.
   bought
   designation "Nut strip 3/8 x 3/8 in, #10-32 every 1/2 in, {holes} holes a side"
   material "6061-T6"

@@ -6,7 +6,7 @@ part "Anderson Powerpole, one red housing, PP15 to PP45 (1327)" {
   // GAUGE: 20 to 10 AWG, insulation up to 4.45 mm. Kraken power leads are 10 AWG.
   // SIZES: Anderson drawing 1-9597S1: 24.6 long, 7.9 square, 41.2 plugged together. The shape was measured from WCP's own file of its Kraken board, WCP-1380 Rev4.
   // Plugged in, each housing goes 8 mm into the other. The hood is on +Z.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "Anderson 1327 housing with contact 261G2, 1331 or 1332"
   material "Connector housing with silver plated copper contact" (density: 0.0035 g/mm3)

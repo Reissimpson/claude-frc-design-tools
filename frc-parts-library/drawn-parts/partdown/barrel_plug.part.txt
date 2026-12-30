@@ -4,7 +4,7 @@ part "Barrel plug, 5.5 x 2.1 mm" {
   // WIDEST ACROSS THE CABLE: 10 mm.
   // Used for: older radios and network switches.
   // rough: boots differ between cables.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Plastic boot with a brass barrel" (density: 0.002 g/mm3)
   color "#1a1b1e"

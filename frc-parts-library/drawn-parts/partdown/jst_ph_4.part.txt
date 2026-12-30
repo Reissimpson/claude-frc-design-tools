@@ -5,7 +5,7 @@ part "JST PH plug, 4 circuits, 2 mm (PHR-4)" {
   // WIDEST ACROSS THE WIRES: 9.8 x 4.5 mm.
   // Used for: SPARK MAX and SPARK Flex CAN: high, low, high, low by REV's cable REV-11-1880.
   // Sizes from JST's PH drawing and a PHR-4 model.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "JST PHR-4"
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)

@@ -1,6 +1,6 @@
 partdown 2
 part "Washer, #4 to 1-1/8 in" {
-  // Made to official dimensions, measured from WCP-0038, 0039, 0197, 0198, 0523 and 0570, and to McMaster's and AndyMark's listed sizes. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0038, 0039, 0197, 0198, 0523 and 0570, and to McMaster's and AndyMark's listed sizes. It is not the manufacturer's own file.
   bought
   designation "Washer, {bore:inch} in ID x {od:inch} in OD x {length:inch} in"
   material "Steel 1018"

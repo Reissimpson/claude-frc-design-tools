@@ -1,6 +1,6 @@
 partdown 2
 part "20 DP gear, any tooth count, 1/2 in hex" {
-  // Made to official dimensions, measured from WCP-0700 to WCP-0730. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0700 to WCP-0730. It is not the manufacturer's own file.
   bought
   designation "WCP 20 DP aluminum gear, 1/2 in hex, {teeth} teeth"
   material "7075-T6"

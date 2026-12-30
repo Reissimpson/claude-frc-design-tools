@@ -3,8 +3,8 @@ part "Butt splice, blue, 16 to 14 AWG" {
   // WIRES: wire_1 at one end, wire_2 at the other.
   // GAUGE: 16 to 14 AWG.
   // WIDEST ACROSS THE WIRE: 5.0 mm.
-  // rough: typical sizes, not one maker's drawing.
-  // It is not the maker's own file.
+  // rough: typical sizes, not one manufacturer's drawing.
+  // It is not the manufacturer's own file.
   bought
   material "Tinned copper in a nylon sleeve" (density: 0.0028 g/mm3)
   color "#1f5fbf"

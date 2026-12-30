@@ -1,6 +1,6 @@
 partdown 2
 part "Thrifty solid urethane wheel, 1/2 in hex" {
-  // Made to official dimensions, measured from The Thrifty Bot's drawings of TTB-0333, 0332, 0334 and 0106. It is not the maker's own file.
+  // Made to official dimensions, measured from The Thrifty Bot's drawings of TTB-0333, 0332, 0334 and 0106. It is not the manufacturer's own file.
   bought
   param size: count = 3 in 0..3 "Size: 0 = 1 x 1 in, 1 = 2 x 1 in, 2 = 3 x 1 in, 3 = 4 x 1.5 in"
   param durometer: count = 0 in 0..1 "Durometer: 0 = 45A, 1 = 60A"

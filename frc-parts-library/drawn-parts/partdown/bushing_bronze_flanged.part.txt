@@ -1,6 +1,6 @@
 partdown 2
 part "Bronze flanged bushing" {
-  // Made to official dimensions, measured from WCP-0995 to 1000 and WCP-1004. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0995 to 1000 and WCP-1004. It is not the manufacturer's own file.
   bought
   designation "Bronze flanged bushing, {bore:inch} x {od:inch} x {length:inch} in"
   material "SAE 841 bronze" (density: 0.0067 g/mm3)

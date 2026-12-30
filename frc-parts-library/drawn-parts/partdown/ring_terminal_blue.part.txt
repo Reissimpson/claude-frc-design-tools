@@ -6,7 +6,7 @@ part "Ring terminal, blue sleeve, 16 to 14 AWG, any stud" {
   // A Kraken without its Powerpole board uses #6 for power (10 AWG) and #4 for CAN (22 AWG).
   // WIDEST ACROSS THE WIRE: 5.9 mm at the sleeve.
   // rough: the sizes lie between the red and the yellow one, which are measured.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Tinned copper terminal in a vinyl sleeve" (density: 0.0045 g/mm3)
   color "#1f5fbf"

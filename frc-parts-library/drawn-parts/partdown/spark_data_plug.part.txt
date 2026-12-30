@@ -3,8 +3,8 @@ part "Data port plug, 10 way, 1.27 mm (Samtec ISDF-05-D-M)" {
   // WIRES: ten 28 to 30 AWG wires. wire_1 is the centre of the bundle.
   // WIDEST ACROSS THE WIRES: 10.0 x 6.3 mm.
   // Used for: the SPARK MAX and SPARK Flex data port.
-  // rough: only the width and the height are the maker's. The length and the latch are guesses.
-  // It is not the maker's own file.
+  // rough: only the width and the height are the manufacturer's. The length and the latch are guesses.
+  // It is not the manufacturer's own file.
   bought
   designation "Samtec ISDF-05-D-M"
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)

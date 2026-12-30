@@ -1,6 +1,6 @@
 partdown 2
 part "Shaft end screw, #10-32" {
-  // Made to official dimensions, measured from WCP-0571, 1740, 2397 to 2399 and REV-21-2805 and 3738. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0571, 1740, 2397 to 2399 and REV-21-2805 and 3738. It is not the manufacturer's own file.
   bought
   designation "Shaft end screw, #10-32 x {length:inch} in, {head_d:inch} in head"
   material "alloy steel" (density: 0.00785 g/mm3)

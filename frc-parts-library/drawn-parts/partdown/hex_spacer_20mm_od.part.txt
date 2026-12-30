@@ -1,6 +1,6 @@
 partdown 2
 part "Hex shaft spacer, 20 mm OD, polycarbonate" {
-  // Made to official dimensions, measured from the am-3947 and am-3948 spacers. It is not the maker's own file.
+  // Made to official dimensions, measured from the am-3947 and am-3948 spacers. It is not the manufacturer's own file.
   bought
   designation "Hex shaft spacer, {across:inch} in hex x {length:inch} in, 20 mm OD"
   material "Polycarbonate" (density: 0.0012 g/mm3)

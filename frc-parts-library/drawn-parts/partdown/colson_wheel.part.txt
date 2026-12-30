@@ -1,6 +1,6 @@
 partdown 2
 part "Colson Performa wheel" {
-  // Made to official dimensions, measured from WCP-1532, 1533, 1534, 1535 and 1536. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-1532, 1533, 1534, 1535 and 1536. It is not the manufacturer's own file.
   bought
   param size: count = 1 in 0..4 "Size: 0 = 3 x 7/8 in, 1 = 4 x 1.5 in, 2 = 4 x 2 in, 3 = 5 x 1.5 in, 4 = 6 x 1.5 in"
   let number = [1532, 1533, 1534, 1535, 1536][size]

@@ -1,6 +1,6 @@
 partdown 2
 part "Colson wheel hub" {
-  // Made to official dimensions, measured from WCP-0809 and WCP-0808. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0809 and WCP-0808. It is not the manufacturer's own file.
   bought
   param type: count = 0 in 0..1 "Type: 0 = live, 1/2 in hex, 1 = dead, 7/8 in bearings"
   let last = [9, 8][type]

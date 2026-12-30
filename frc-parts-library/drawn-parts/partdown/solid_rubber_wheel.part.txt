@@ -1,6 +1,6 @@
 partdown 2
 part "WCP solid rubber wheel, 4 x 1.5 in, 1/2 in hex" {
-  // Made to official dimensions, measured from WCP-0517 and WCP-0518. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0517 and WCP-0518. It is not the manufacturer's own file.
   bought
   param durometer: count = 0 in 0..1 "Durometer: 0 = 45A, 1 = 60A"
   let number = 517 + durometer

@@ -1,6 +1,6 @@
 partdown 2
 part "Motor shaft spacer, 8 mm" {
-  // Made to official dimensions, measured from WCP-1403 to 1405 and REV-21-2078. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-1403 to 1405 and REV-21-2078. It is not the manufacturer's own file.
   bought
   designation "Motor shaft spacer, 8 mm x {od:inch} in OD x {length:inch} in"
   material "6061-T6"

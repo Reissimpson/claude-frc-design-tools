@@ -6,7 +6,7 @@ part "Anderson SB50 battery plug, red (992G1)" {
   // GAUGE: 16 to 6 AWG by Anderson. An FRC battery and its main breaker use 6 AWG.
   // SIZES: Anderson drawing 111923S1 rev 6: 48.0 long, 36.5 wide, 15.9 thick, 81.3 plugged together, two 3.7 mm holes 19.1 apart. The rest of the shape is scaled from that drawing's pictures, to about 0.5 mm.
   // Red only plugs into red: the key in the middle is the red one. Plugged in, each half goes 14.7 mm into the other, turned over about X. The hood is on +Z.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "Anderson SB50 housing 992G1 with two contacts"
   material "Connector housing with silver plated copper contacts" (density: 0.0016 g/mm3)

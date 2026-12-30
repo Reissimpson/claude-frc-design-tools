@@ -1,6 +1,6 @@
 partdown 2
 part "Socket head screw, M3" {
-  // Made to official dimensions, measured from am-1706 and REV's M3 screws. It is not the maker's own file.
+  // Made to official dimensions, measured from am-1706 and REV's M3 screws. It is not the manufacturer's own file.
   bought
   designation "Socket head cap screw, M3 x {length} mm"
   material "alloy steel" (density: 0.00785 g/mm3)

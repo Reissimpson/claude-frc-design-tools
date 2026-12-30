@@ -1,6 +1,6 @@
 partdown 2
 part "Thrifty squish wheel" {
-  // Made to official dimensions, measured from The Thrifty Bot's drawings of TTB-0032, TTB-0066 and TTB-0057. It is not the maker's own file.
+  // Made to official dimensions, measured from The Thrifty Bot's drawings of TTB-0032, TTB-0066 and TTB-0057. It is not the manufacturer's own file.
   bought
   param size: count = 1 in 0..2 "Size: 0 = 2 x 1/2 in, 1 = 3 x 1 in, 2 = 4 x 1 in"
   param durometer: count = 0 in 0..1 "Durometer: 0 = 30A, 1 = 60A"

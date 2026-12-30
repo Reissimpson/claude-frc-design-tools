@@ -1,6 +1,6 @@
 partdown 2
 part "Thrifty 3 in flywheel mass disc" {
-  // Made to official dimensions, measured from The Thrifty Bot's drawing of TTB-0336. It is not the maker's own file.
+  // Made to official dimensions, measured from The Thrifty Bot's drawing of TTB-0336. It is not the manufacturer's own file.
   bought
   designation "TTB-0336"
   material "Steel" (density: 0.00785 g/mm3)

@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Search the FRC parts catalog and download CAD from each maker's own site.
+"""Search the FRC parts catalog and download CAD from each manufacturer's own site.
 
 Needs Python 3.8 or later and nothing else.
 
   python frcparts.py search kraken x60          find parts by words
-  python frcparts.py search bearing --maker rev --category bearings
+  python frcparts.py search bearing --brand rev --category bearings
   python frcparts.py show WCP-0940              everything known about one part
   python frcparts.py get WCP-0940 REV-21-1650   download CAD into ./cad
   python frcparts.py list                       categories and how many parts each has
-  python frcparts.py check --maker andymark     test download links
+  python frcparts.py check --brand andymark     test download links
 
 Add --json to search, show, get and list for output that a program or an AI agent can read.
 """
@@ -47,7 +47,7 @@ def numbers(part):
 
 
 def find(parts, key):
-    """One part by its id or by any maker's part number."""
+    """One part by its id or by any manufacturer's part number."""
     k = norm(key)
     for p in parts:
         if norm(p["id"]) == k:
@@ -68,13 +68,13 @@ def same_number(parts, key, chosen):
 
 def matches(p, args):
     text = " ".join([p["id"], p["name"], p["category"], p["group"]]
-                    + [s["maker"] + " " + s.get("part_number", "") for s in p["sources"]]).lower()
-    if getattr(args, "maker", None):
-        want = norm(args.maker)
+                    + [s["manufacturer"] + " " + s.get("part_number", "") for s in p["sources"]]).lower()
+    if getattr(args, "brand", None):
+        want = norm(args.brand)
         short = {"wcp": "westcoastproducts", "rev": "revrobotics", "am": "andymark", "ttb": "thethriftybot",
                  "thriftybot": "thethriftybot", "ctre": "crosstheroadelectronics", "ctr": "crosstheroadelectronics",
                  "sds": "swervedrivespecialties", "swyft": "swyftrobotics"}.get(want, want)
-        if not any(short in norm(s["maker"]) for s in p["sources"]):
+        if not any(short in norm(s["manufacturer"]) for s in p["sources"]):
             return False
     if getattr(args, "category", None) and norm(args.category) not in norm(p["category"]):
         return False
@@ -86,14 +86,14 @@ def matches(p, args):
 def cad_of(p):
     out = []
     if any(s.get("cad_url") for s in p["sources"]):
-        out.append("maker")
+        out.append("official")
     if p.get("drawn_step"):
         out.append("drawn")
     return out
 
 
 def line(p):
-    cad = {"maker": "maker's CAD", "drawn": "our drawing"}
+    cad = {"official": "manufacturer's CAD", "drawn": "our drawing"}
     have = ", ".join(cad[c] for c in cad_of(p)) or "no CAD link"
     return f"{p['id']:<34} {p['name']}  [{have}]"
 
@@ -152,16 +152,16 @@ def safe(name):
 def save(p, out, prefer, key=""):
     """Download one part. Returns a dict that says what happened.
 
-    A part can have equal numbers from several makers. The number that was asked for comes first.
+    A part can have equal numbers from several manufacturers. The number that was asked for comes first.
     """
     res = {"id": p["id"], "name": p["name"], "files": [], "from": None, "note": None}
     notes = []
     order = [s for s in p["sources"] if s.get("cad_url")] if prefer != "drawn" else []
     order.sort(key=lambda s: norm(s.get("part_number", "")) != norm(key))
-    asked = [s["maker"] for s in p["sources"] if key and norm(s.get("part_number", "")) == norm(key)]
+    asked = [s["manufacturer"] for s in p["sources"] if key and norm(s.get("part_number", "")) == norm(key)]
     for s in order:
         if s["cad_kind"] == "folder":
-            notes.append(f"{s['maker']} keeps this in a shared folder. Open it in a browser: {s['cad_url']}")
+            notes.append(f"{s['manufacturer']} keeps this in a shared folder. Open it in a browser: {s['cad_url']}")
             continue
         number = s.get("part_number", "")
         # Several sizes can share one part number. Those are saved under their own ids.
@@ -169,38 +169,38 @@ def save(p, out, prefer, key=""):
         stem = safe(number if number and own else p["id"])
         old = [f for f in out.glob(glob_safe(stem) + ".*") if f.suffix.lower() in CAD_ENDINGS] if out.exists() else []
         if old:
-            res.update(files=[str(f) for f in old], **{"from": s["maker"]}, note="already here")
+            res.update(files=[str(f) for f in old], **{"from": s["manufacturer"]}, note="already here")
             return res
         try:
             data = fetch(s["cad_url"])
         except Exception as e:
-            notes.append(f"{s['maker']}: {e}")
+            notes.append(f"{s['manufacturer']}: {e}")
             continue
         end = ending(data)
         if end is None:
-            notes.append(f"{s['maker']}'s link did not give a CAD file: {s['cad_url']}")
+            notes.append(f"{s['manufacturer']}'s link did not give a CAD file: {s['cad_url']}")
             continue
         out.mkdir(parents=True, exist_ok=True)
         if end == ".zip":
             res["files"] = unzip(data, out, stem)
             if not res["files"]:
-                notes.append(f"{s['maker']}'s zip has no CAD file in it: {s['cad_url']}")
+                notes.append(f"{s['manufacturer']}'s zip has no CAD file in it: {s['cad_url']}")
                 continue
         else:
             f = out / (stem + end)
             f.write_bytes(data)
             res["files"] = [str(f)]
-        res["from"] = s["maker"]
-        if asked and s["maker"] not in asked:
-            notes.append(f"This is {s['maker']}'s equal part, {number}")
+        res["from"] = s["manufacturer"]
+        if asked and s["manufacturer"] not in asked:
+            notes.append(f"This is {s['manufacturer']}'s equal part, {number}")
         res["note"] = "; ".join(notes + [s["note"]] if s.get("note") else notes) or None
         return res
-    if p.get("drawn_step") and prefer != "maker":
+    if p.get("drawn_step") and prefer != "official":
         out.mkdir(parents=True, exist_ok=True)
         f = out / (Path(p["drawn_step"]).stem + " (drawn).step")
         shutil.copyfile(HERE / p["drawn_step"], f)
         res.update(files=[str(f)], **{"from": "our drawing"},
-                   note="; ".join(notes + ["Drawn to listed dimensions. It is not the maker's file."]))
+                   note="; ".join(notes + ["Drawn to listed dimensions. It is not the manufacturer's file."]))
         return res
     pages = [s["page"] for s in p["sources"] if s.get("page")]
     if not notes:
@@ -252,7 +252,7 @@ def cmd_show(args, parts):
         return 0
     print(f"{p['name']}\n  id        {p['id']}\n  category  {p['category']}, {p['group']}")
     for s in p["sources"]:
-        print(f"  {s['maker']} {s.get('part_number', '')}".rstrip())
+        print(f"  {s['manufacturer']} {s.get('part_number', '')}".rstrip())
         for k, label in (("cad_url", "CAD"), ("page", "page"), ("note", "note")):
             if s.get(k):
                 print(f"    {label:<5} {s[k]}")
@@ -271,7 +271,7 @@ def cmd_get(args, parts):
         else:
             bad += 1
             results.append({"id": key, "files": [], "from": None, "note": "not in the catalog"})
-    prefer = "drawn" if args.drawn else "maker" if args.maker_only else "any"
+    prefer = "drawn" if args.drawn else "official" if args.official_only else "any"
     out = Path(args.out)
     with concurrent.futures.ThreadPoolExecutor(3) as pool:
         for r in pool.map(lambda t: save(t[0], out, prefer, t[1]), todo):
@@ -310,16 +310,16 @@ def cmd_list(args, parts):
 
 
 def cmd_check(args, parts):
-    """Ask for the start of each file, a few at a time, so no maker's site is loaded heavily."""
+    """Ask for the start of each file, a few at a time, so no manufacturer's site is loaded heavily."""
     seen, todo = set(), []
     for p in parts:
         if not matches(p, args):
             continue
         for s in p["sources"]:
             u = s.get("cad_url")
-            if u and u not in seen and s["cad_kind"] != "folder" and (not args.maker or matches({**p, "sources": [s]}, args)):
+            if u and u not in seen and s["cad_kind"] != "folder" and (not args.brand or matches({**p, "sources": [s]}, args)):
                 seen.add(u)
-                todo.append((s["maker"], s.get("part_number") or p["id"], u))
+                todo.append((s["manufacturer"], s.get("part_number") or p["id"], u))
 
     def one(t):
         try:
@@ -343,7 +343,7 @@ def main():
     def filters(s, words=True):
         if words:
             s.add_argument("words", nargs="*", help="words that must all appear")
-        s.add_argument("--maker", help="such as wcp, rev, andymark, thriftybot, ctre, sds, swyft")
+        s.add_argument("--brand", help="such as wcp, rev, andymark, thriftybot, ctre, sds, swyft")
         s.add_argument("--category", help="part of a category's name, such as gears")
 
     s = sub.add_parser("search", help="find parts by words")
@@ -357,8 +357,8 @@ def main():
     s = sub.add_parser("get", help="download CAD")
     s.add_argument("parts", nargs="+", help="part numbers or ids")
     s.add_argument("-o", "--out", default="cad", help="folder (default: cad)")
-    s.add_argument("--drawn", action="store_true", help="use our own drawing, even if the maker has a file")
-    s.add_argument("--maker-only", action="store_true", help="never fall back to our own drawing")
+    s.add_argument("--drawn", action="store_true", help="use our own drawing, even if the manufacturer has a file")
+    s.add_argument("--official-only", action="store_true", help="never fall back to our own drawing")
     s.add_argument("--json", action="store_true")
     s = sub.add_parser("list", help="categories")
     s.add_argument("--groups", action="store_true")

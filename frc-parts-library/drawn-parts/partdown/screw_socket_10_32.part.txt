@@ -1,6 +1,6 @@
 partdown 2
 part "Socket head screw, #10-32, any length" {
-  // Made to official dimensions, measured from WCP-0266. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0266. It is not the manufacturer's own file.
   bought
   designation "Socket head cap screw #10-32 x {length:inch} in"
   material "alloy steel" (density: 0.00785 g/mm3)

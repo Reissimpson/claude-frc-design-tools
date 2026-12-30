@@ -1,6 +1,6 @@
 partdown 2
 part "Swyft compliant intake wheel" {
-  // Made to official dimensions, measured from the eight SR-INTAKEWHEEL files. It is not the maker's own file.
+  // Made to official dimensions, measured from the eight SR-INTAKEWHEEL files. It is not the manufacturer's own file.
   bought
   param size: count = 2 in 0..3 "Size: 0 = 1.5 in, 1 = 2.5 in, 2 = 3.5 in, 3 = 4.5 in"
   param bore: count = 0 in 0..1 "Bore: 0 = 1/2 in hex, 1 = 7 mm hex"

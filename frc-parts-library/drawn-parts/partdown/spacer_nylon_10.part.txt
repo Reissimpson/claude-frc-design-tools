@@ -1,6 +1,6 @@
 partdown 2
 part "Nylon spacer, #10" {
-  // Made to official dimensions, measured from REV-21-2085 to 2095 and am-1700. It is not the maker's own file.
+  // Made to official dimensions, measured from REV-21-2085 to 2095 and am-1700. It is not the manufacturer's own file.
   bought
   designation "Nylon spacer, #10 x {od:inch} in OD x {length:inch} in"
   material "Nylon 6/6" (density: 0.00114 g/mm3)

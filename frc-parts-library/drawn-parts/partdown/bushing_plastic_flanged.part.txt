@@ -1,6 +1,6 @@
 partdown 2
 part "Plastic flanged bushing" {
-  // Made to official dimensions, measured from WCP-1001, 1002 and 2468 to 2474 and REV-21-3900, 3902 and 3903. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-1001, 1002 and 2468 to 2474 and REV-21-3900, 3902 and 3903. It is not the manufacturer's own file.
   bought
   designation "Plastic flanged bushing, {bore:inch} x {od:inch} x {length:inch} in"
   material "Acetal" (density: 0.00141 g/mm3)

@@ -1,6 +1,6 @@
 partdown 2
 part "Hex shaft, 1/2 in spacer" {
-  // Made to official dimensions, measured from WCP-0786 to WCP-0792. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0786 to WCP-0792. It is not the manufacturer's own file.
   bought
   designation "WCP 1/2 in hex plastic spacer, {length:inch} in"
   material "Acetal" (density: 0.00141 g/mm3)

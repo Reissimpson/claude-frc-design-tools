@@ -1,6 +1,6 @@
 partdown 2
 part "Blind rivet, 3/16 or 5/32 in, aluminum" {
-  // Made to official dimensions, measured from WCP-0445 to 0451 and REV-29-2971 and 2972. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0445 to 0451 and REV-29-2971 and 2972. It is not the manufacturer's own file.
   bought
   designation "Aluminum blind rivet, {shank_d:inch} in x {shank:inch} in shank"
   material "Aluminum 5052" (density: 0.00268 g/mm3)

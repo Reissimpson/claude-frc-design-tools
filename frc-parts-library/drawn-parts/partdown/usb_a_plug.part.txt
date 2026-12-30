@@ -5,7 +5,7 @@ part "USB-A plug" {
   // mate is the front of the boot, which stops at the face of the socket.
   // Used for: Systemcore and roboRIO USB ports, cameras, CANivore.
   // The metal shell is the USB standard size. rough: boots differ, up to 16 x 8 mm.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Plastic boot with a steel shell" (density: 0.0016 g/mm3)
   color "#1a1b1e"

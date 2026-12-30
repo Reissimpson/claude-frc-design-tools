@@ -1,6 +1,6 @@
 partdown 2
 part "Drill bushing, press fit" {
-  // Made to official dimensions, measured from WCP-0320, 0321 and 0322. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0320, 0321 and 0322. It is not the manufacturer's own file.
   bought
   designation "Press fit drill bushing, {bore:inch} in"
   material "alloy steel" (density: 0.00785 g/mm3)

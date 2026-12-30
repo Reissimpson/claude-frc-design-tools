@@ -1,6 +1,6 @@
 partdown 2
 part "Angle, 1 x 1, pre-drilled" {
-  // Made to official dimensions, measured from AndyMark am-5526. It is not the maker's own file.
+  // Made to official dimensions, measured from AndyMark am-5526. It is not the manufacturer's own file.
   bought
   designation "AndyMark am-5526, cut to {length:inch} in"
   material "6061-T6"

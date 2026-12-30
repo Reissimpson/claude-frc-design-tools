@@ -3,9 +3,9 @@ part "Ferrule, 12 AWG, insulated, 16 mm long" {
   // WIRE: wire_1 enters the collar. mate is the collar face that stops at the port, so join it to a push-in port.
   // GAUGE: 12 AWG (4 mm2). Its pin is 8 mm long.
   // WIDEST ACROSS THE WIRE: 4.8 mm.
-  // Sizes from Altech's table of UL ferrules. Collar colors differ between makers.
+  // Sizes from Altech's table of UL ferrules. Collar colors differ between manufacturers.
   // Used in: Weidmuller ports on Systemcore, roboRIO and CAN devices, and WAGO style ports on the power distribution.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Tinned copper with a plastic collar" (density: 0.0045 g/mm3)
   color "#8b8f96"

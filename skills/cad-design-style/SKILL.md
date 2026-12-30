@@ -21,7 +21,7 @@ Use these for any choice that no rule covers. Claude drew them out of the correc
 2. **It reads as one shape.** One outline, one pattern, one color for one material, one cover, one bumper. Nothing looks added on.
 3. **Material follows the load.** Make it thick at bearings, main joints and where a hit lands, and take it away everywhere else. A part can be too weak and too bulky at once: move the material, don't add more all over.
 4. **Moving parts are tucked in.** Motors sit against what they drive, as low as they will go. Belts, gears and pulleys run inside the plates.
-5. **Real parts for a real shop.** Everything can be bought, printed or cut on the shop's machines, and looks like the maker's own part. Real things aren't perfect, so leave room for them.
+5. **Real parts for a real shop.** Everything can be bought, printed or cut on the shop's machines, and looks like the manufacturer's own part. Real things aren't perfect, so leave room for them.
 6. **Hands come first.** Anything that gets swapped, plugged in or tightened is reached with everything else in place.
 7. **Picture it doing its job.** Ask what the mechanism is for, what has to touch first, how the thing it holds will turn or swing, and where it ends up. Then place the parts.
 8. **Start from something proven, then make it more compact.** Find a product or a good team's robot that already does the job. Build around affordable, standard parts, so that the design doesn't change with them. Changing a bought part for good is fine.
@@ -54,7 +54,7 @@ Use these for any choice that no rule covers. Claude drew them out of the correc
 
 These solutions came out well. Reuse them, and leave them alone when changing something else.
 - Full-length fins, and T-nuts loaded from the front behind flush caps.
-- A lift on the maker's belt-in-tube blocks.
+- A lift on the manufacturer's belt-in-tube blocks.
 - Curved ramps printed in sections and carried on hex shafts.
 - Wires that end in real plugs and run in shared straight lanes.
 - A viewer with Onshape's look and controls.
@@ -73,7 +73,7 @@ These solutions came out well. Reuse them, and leave them alone when changing so
 - Show few holes. Cover or cap the ones that have to be there.
 - Robots look like real FRC robots.
 - Draw a plate as circles around only the geometry it needs, joined by straight lines from tangent to tangent, so it is one shape that never necks down. Never a hand-drawn polygon. End it at the last thing it holds.
-- All aluminum has the same color. Polycarbonate is shown see-through, in dark gray at 25% opacity. Standoffs are black. Bought parts have the maker's real colors.
+- All aluminum has the same color. Polycarbonate is shown see-through, in dark gray at 25% opacity. Standoffs are black. Bought parts have the manufacturer's real colors.
 - Add no words, logos or graphics that nobody asked for. When they are asked for, put them straight on a part that is already there.
 
 ## Strength
@@ -106,7 +106,7 @@ These solutions came out well. Reuse them, and leave them alone when changing so
 
 - Before the first line, write down the size limit, what it has to do, and the proven design it starts from. State a guess and carry on.
 - Take pivots, lengths and positions from the user's 2D sketch as exact. Design the physical parts with fresh thought.
-- Download the maker's own CAD for bought parts, and take weights and colors from the maker too. Keep each file in a shared parts library, if there is one.
+- Download the manufacturer's own CAD for bought parts, and take weights and colors from the manufacturer too. Keep each file in a shared parts library, if there is one.
 - Choose parts for the design, not for what is in stock.
 - Read the voltage and size off the actual part before designing around it.
 - For every part, ask what holds it in place. For every motor, trace what it turns.
@@ -128,7 +128,7 @@ These are the faults that had to be corrected most, several of them two or three
 1. **Fixed everywhere.** For each correction, list every other place the same thing occurs in the design and fix them all. Tell the user about other current designs that have it too. Say how many there were.
 2. **A new mechanism is thought through first.** Before drawing one, write down where the load comes from and in which direction, the smallest part that takes it, its material, how much play it needs, and how it comes off.
 3. **Nothing is loose.** For each part, name what holds it in every direction, what stops its travel, and what tensions or springs it. Close gaps with spacers. Rollers and belts really touch.
-4. **It looks like the real part.** Compare each bought part with the maker's own CAD or picture, screw heads and colors included. Use off-the-shelf parts where they exist. No blocky stand-ins, unless named as one.
+4. **It looks like the real part.** Compare each bought part with the manufacturer's own CAD or picture, screw heads and colors included. Use off-the-shelf parts where they exist. No blocky stand-ins, unless named as one.
 5. **Fewest parts, tucked in.** Count the plates, gear sets, motors, spacers and printed holders, and remove any without a reason. All belts, gears and motors sit inside the plates.
 6. **The load has a path.** Follow each load from where it enters to the frame. Every rib ends on a loaded point or another rib. A crossbar that carries load stands on edge. A motor has at least three bolts, two of them on opposite sides of its center.
 7. **It does its job.** Step the real-size game piece, cable, cage or tool through every position. Check what touches first, where it ends up, and that every driven part is driven on both sides. Draw ropes, chains and the ground where they matter. Run clash checks with every standoff and screw in, stowed and through the full travel.
@@ -140,4 +140,4 @@ These are the faults that had to be corrected most, several of them two or three
 
 ## Keep it growing
 
-When the user corrects a design, in the same turn write a row for the log: date, build, what was wrong, the rule it gives, and the number of the check that should have caught it. If you can't write to the log, give the user the row and say that it still has to be added. When a solution is praised, note it for the log's list of what works. When a rule shows up twice, or a correction shows a habit that isn't here, propose a change to this file, with a stricter check. A change is reviewed before it counts for everyone, so one person's taste doesn't become everybody's rule.
+When the user corrects a design, in the same turn write a row for the log: date, build, what was wrong, the rule it gives, and the number of the check that should have caught it. If you can't write to the log, give the user the row and say that it still has to be added. When a solution is praised, note it for the log's list of what works. When a rule shows up twice, or a correction shows a habit that isn't here, propose a change to this file, with a stricter check. The user decides whether it goes in.

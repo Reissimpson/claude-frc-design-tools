@@ -1,6 +1,6 @@
 partdown 2
 part "Box tube, carbon fiber" {
-  // Made to official dimensions, measured from the vendors' files. It is not the maker's own file.
+  // Made to official dimensions, measured from the vendors' files. It is not the manufacturer's own file.
   // Set the sizes to one that is sold:
   //   Carbon fiber tube, 1 x 1 in, 1 mm wall (WCP-1253)
   //   Carbon fiber tube, 2 x 1 in, 1 mm wall (WCP-1254)

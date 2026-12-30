@@ -49,7 +49,7 @@ Look in this order:
 1. A shared parts library, if there is one (see below).
 2. A file the user has attached.
 3. FRCDesignLib in Onshape. Ask the user to insert the parts and export them as STEP.
-4. The maker's product page.
+4. The manufacturer's product page.
 
 - Ask for every missing file in one list at this step, not one at a time.
 - Prefer the simplified version where there is one, and reuse a single file for every copy.
@@ -61,11 +61,11 @@ Look in this order:
 
 This repository has one, `frc-parts-library/`: a catalog of about 1,500 parts and a download tool. `python frcparts.py search kraken`, then `python frcparts.py get WCP-0940`.
 
-- Look there first, so that no file is fetched twice. Keep every maker's file that gets fetched in your own project's folder. Don't add makers' files to a public library: link to them.
+- Look there first, so that no file is fetched twice. Keep every manufacturer's file that gets fetched in your own project's folder. Don't add manufacturers' files to a public library: link to them.
 - **Don't change a library while building a robot.** If a part is missing, get it, use it, and offer to add it.
 - Copy only what the robot uses.
 - **Know what a model leaves out.** The Thrifty Narrow file has no screws, bearings or inner gears, and a plain tread at its real 4 in size. An adjustable pulley has no lightening pockets, so take its weight from the vendor.
-- **Connectors** need light models with a point where the wire enters: Powerpole boards for the Kraken X60 and X44, Powerpole and SB50 plugs, CAN, PWM and encoder plugs, ring terminals, ferrules, splices, Ethernet and USB. Say which ones have typical sizes and not the maker's.
+- **Connectors** need light models with a point where the wire enters: Powerpole boards for the Kraken X60 and X44, Powerpole and SB50 plugs, CAN, PWM and encoder plugs, ring terminals, ferrules, splices, Ethernet and USB. Say which ones have typical sizes and not the manufacturer's.
 
 **Swerve mounting, measured from the models.** The bolts are #10-32, 0.5 in from the plate's outer edge, with one at the corner.
 
@@ -263,7 +263,7 @@ Reserve space for all of this at the layout step. It is the most common thing le
 
 Report each as pass, fail or not checked, with the figure. Never call an unchecked item a pass.
 
-1. **Size and reach against each rule, with the margin.** Aim for 1/4 in inside on size and 3 to 5 lb under on weight. Give the weight without bumpers and battery and with the wiring in, and use each maker's published weight. Exactly on the limit is a fail: plates, screw heads and bumper mounts add up on the real robot.
+1. **Size and reach against each rule, with the margin.** Aim for 1/4 in inside on size and 3 to 5 lb under on weight. Give the weight without bumpers and battery and with the wiring in, and use each manufacturer's published weight. Exactly on the limit is a fail: plates, screw heads and bumper mounts add up on the real robot.
 2. Reach measured through the whole swing. A pivoting intake often reaches furthest partway down.
 3. Every joint through full travel, alone and combined, with nothing overlapping. Include standoffs, spacers and any part the clash check couldn't read, and check stowed mechanisms against each other. Step a lift by 1/4 in where parts pass, and a climb every 4 degrees with the rope and chain drawn.
 4. Clearance to field elements with bumpers on and game pieces loaded.
@@ -300,7 +300,7 @@ Don't integrate so tightly that one change forces a rebuild. Mechanisms should s
 
 Then in a few lines: what fails or is on thin margin, which guesses need the user's answer, and the next step.
 
-**Where to buy.** Check the maker first, then the others for stock.
+**Where to buy.** Check the manufacturer first, then the others for stock.
 
 | Vendor | First choice for |
 |---|---|

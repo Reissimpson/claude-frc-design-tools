@@ -1,6 +1,6 @@
 partdown 2
 part "Swyft steel flywheel" {
-  // Made to official dimensions, measured from SR-FLYWHEEL-4in, 96mm and 72mm. It is not the maker's own file.
+  // Made to official dimensions, measured from SR-FLYWHEEL-4in, 96mm and 72mm. It is not the manufacturer's own file.
   bought
   param size: count = 0 in 0..2 "Size: 0 = 4 in, 1/2 in hex, 1 = 96 mm, 14 mm bore, 2 = 72 mm, 14 mm bore"
   let od = [101.6, 96, 72][size]

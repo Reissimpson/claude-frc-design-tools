@@ -1,6 +1,6 @@
 partdown 2
 part "Hex standoff, 3/8 in, #10-32, any length" {
-  // Made to official dimensions, measured from WCP-0317. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0317. It is not the manufacturer's own file.
   bought
   designation "WCP 3/8 in hex standoff, #10-32, {length:inch} in"
   material "6061-T6"

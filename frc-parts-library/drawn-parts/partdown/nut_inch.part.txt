@@ -1,6 +1,6 @@
 partdown 2
 part "Nut, #4-40 to 1/4-20" {
-  // Made to the sizes listed for McMaster's nuts. It is not the maker's own file.
+  // Made to the sizes listed for McMaster's nuts. It is not the manufacturer's own file.
   bought
   designation "Nut, {across:inch} in across flats, {height:inch} in high"
   material "Steel 1018"

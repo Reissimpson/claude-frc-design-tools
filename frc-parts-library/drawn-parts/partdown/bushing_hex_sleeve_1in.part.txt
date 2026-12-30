@@ -1,6 +1,6 @@
 partdown 2
 part "Plastic bushing, 1 in hex outside" {
-  // Made to official dimensions, measured from WCP-2458 to 2463. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-2458 to 2463. It is not the manufacturer's own file.
   bought
   designation "Plastic bushing, 1 in hex x {bore:inch} in bore"
   material "Acetal" (density: 0.00141 g/mm3)

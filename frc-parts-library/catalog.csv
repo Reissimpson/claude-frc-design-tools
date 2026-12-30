@@ -1,4 +1,4 @@
-id,name,category,group,maker,part_number,cad_url,cad_kind,page,drawn_step
+id,name,category,group,manufacturer,part_number,cad_url,cad_kind,page,drawn_step
 wcp-0940,Kraken X60,Motors & Servos,Motors,West Coast Products,WCP-0940,https://wcproducts.info/files/frc/cad/WCP-0940.STEP,step,,
 wcp-0941,Kraken X44,Motors & Servos,Motors,West Coast Products,WCP-0941,https://wcproducts.info/files/frc/cad/WCP-0941.STEP,step,,
 neo-vortex-motor-with-spark-flex-8-mm-keyed-shaft,"NEO Vortex motor with SPARK Flex, 8 mm keyed shaft",Motors & Servos,Motors,REV Robotics,,,,,
@@ -1253,8 +1253,8 @@ wcp-1702,"Swerve X2i, tube mount",Swerve,WCP,West Coast Products,WCP-1702,,,http
 wcp-1703,"Swerve X2t, tube mount, left",Swerve,WCP,West Coast Products,WCP-1703,,,https://wcproducts.com/search?q=WCP-1703,
 mk4-falcon-500-motors,"MK4, Falcon 500 motors",Swerve,SDS,Swerve Drive Specialties,,https://drive.google.com/uc?export=download&id=1WH39sfvdfidPGHTftWFUg3L4ETJHuPg6,file,https://www.swervedrivespecialties.com/products/mk4-swerve-module,
 mk4i-falcon-500-motors,"MK4i, Falcon 500 motors",Swerve,SDS,Swerve Drive Specialties,,https://drive.google.com/uc?export=download&id=1eGYM7yJUDfxm2IZKrVTDFTRBZzmvMR4u,file,https://www.swervedrivespecialties.com/products/mk4i-swerve-module,
-rev-21-3005,"MAXSwerve module, 3 in Its wheel hub is left out, because the CAD reader cannot read that one piece of the maker's file",Swerve,REV,REV Robotics,REV-21-3005,https://www.revrobotics.com/content/cad/REV-21-3005.STEP,step,,
-rev-21-3005,"MAXSwerve module, 3 in Its wheel hub is left out, because the CAD reader cannot read that one piece of the maker's file",Swerve,REV,REV Robotics,REV-20-3003,,,,
+rev-21-3005,"MAXSwerve module, 3 in Its wheel hub is left out, because the CAD reader cannot read that one piece of the manufacturer's file",Swerve,REV,REV Robotics,REV-21-3005,https://www.revrobotics.com/content/cad/REV-21-3005.STEP,step,,
+rev-21-3005,"MAXSwerve module, 3 in Its wheel hub is left out, because the CAD reader cannot read that one piece of the manufacturer's file",Swerve,REV,REV Robotics,REV-20-3003,,,,
 rev-21-2110,"MAXPlanetary input coupler, 1/2 in hex",Gearboxes,MAXPlanetary,REV Robotics,REV-21-2110,https://www.revrobotics.com/content/cad/REV-21-2110.STEP,step,,
 rev-21-2108,"MAXPlanetary input coupler, 8 mm keyed",Gearboxes,MAXPlanetary,REV Robotics,REV-21-2108,https://www.revrobotics.com/content/cad/REV-21-2108.STEP,step,,
 rev-21-2117,MAXPlanetary 550 input kit,Gearboxes,MAXPlanetary,REV Robotics,REV-21-2117,https://www.revrobotics.com/content/cad/REV-21-2117.STEP,step,,

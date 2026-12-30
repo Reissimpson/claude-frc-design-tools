@@ -3,7 +3,7 @@ part "Molex SL header, 4 circuits, upright, shrouded (70551 style)" {
   // For the socket side of a molex_sl plug on a circuit board. The board side is y = 0 and the plug comes in from +Y.
   // mate is where the plug's own mate frame ends up when it is latched.
   // Drawn to the section of the header on WCP's Kraken board.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "Molex SL shrouded header, 4 circuits"
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)

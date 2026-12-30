@@ -4,7 +4,7 @@ Tools for designing FRC robots with Claude or another AI agent. They work withou
 
 | Folder | What it is |
 |---|---|
-| [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts with links to each maker's own CAD, a tool that downloads them, and 426 parts drawn by Claude as STEP files |
+| [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts with links to each manufacturer's own CAD, a tool that downloads them, and 426 parts drawn by Claude as STEP files |
 | [`skills`](skills) | Four skills that teach Claude how to design robots, printed parts, threads and wiring |
 | [`design-log`](design-log) | An empty log for your own corrections, which the skills read |
 
@@ -27,7 +27,7 @@ Give the agent this repository. [`AGENTS.md`](AGENTS.md) tells it how to find an
 
 > Clone https://github.com/Reissimpson/claude-frc-design-tools, read AGENTS.md, then get the CAD for an SDS MK5n and a Kraken X60.
 
-The agent needs internet access to the makers' sites. If its sandbox blocks them, allow the hosts listed in `AGENTS.md`.
+The agent needs internet access to the manufacturers' sites. If its sandbox blocks them, allow the hosts listed in `AGENTS.md`.
 
 ## Add the skills to Claude
 
@@ -36,11 +36,11 @@ The agent needs internet access to the makers' sites. If its sandbox blocks them
 
 ## Good to know
 
-- **Makers' files are not in this repository.** The catalog links to them, and the tool downloads them from the maker. Each maker's own terms apply to its files.
-- **Parts drawn by Claude are not the makers' files.** They follow listed dimensions and measurements. Check one against the real part before you cut anything that depends on it.
+- **Manufacturers' files are not in this repository.** The catalog links to them, and the tool downloads them from the manufacturer. Each manufacturer's own terms apply to its files.
+- **Parts drawn by Claude are not the manufacturers' files.** They follow listed dimensions and measurements. Check one against the real part before you cut anything that depends on it.
 - Lines marked *(unconfirmed)* in the skills are guesses. Nothing made with the wiring method has been built yet.
 - Check every size and limit against the current game manual.
-- This is a personal project. It isn't affiliated with or endorsed by Anthropic, FIRST or any maker named here. Product names belong to their owners.
+- This is a personal project. It isn't affiliated with or endorsed by Anthropic, FIRST or any manufacturer named here. Product names belong to their owners.
 
 ## Help improve it
 
@@ -48,4 +48,4 @@ Found a dead link, a missing part or a wrong size? Open an issue, or send a pull
 
 ## License
 
-[MIT](LICENSE) for everything in this repository. It doesn't cover the makers' files that the catalog links to.
+[MIT](LICENSE) for everything in this repository. It doesn't cover the manufacturers' files that the catalog links to.

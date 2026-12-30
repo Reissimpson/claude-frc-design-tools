@@ -1,6 +1,6 @@
 partdown 2
 part "Hex churro, 1/2 in" {
-  // Made to official dimensions, measured from AndyMark am-3101. It is not the maker's own file.
+  // Made to official dimensions, measured from AndyMark am-3101. It is not the manufacturer's own file.
   bought
   designation "AndyMark am-3101, cut to {length:inch} in"
   material "6061-T6"

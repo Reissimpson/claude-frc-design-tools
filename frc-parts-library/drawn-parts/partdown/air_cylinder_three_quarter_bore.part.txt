@@ -1,6 +1,6 @@
 partdown 2
 part "Air cylinder, 3/4 in bore, double acting" {
-  // Made to official dimensions, measured from the am-2034 cylinders with 1/2 and 7 in stroke. It is not the maker's own file.
+  // Made to official dimensions, measured from the am-2034 cylinders with 1/2 and 7 in stroke. It is not the manufacturer's own file.
   bought
   designation "Air cylinder, 3/4 in bore x {stroke:inch} in stroke, 1/8 NPT"
   material "Stainless steel 304" (density: 0.008 g/mm3)

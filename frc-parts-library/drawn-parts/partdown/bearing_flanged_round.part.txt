@@ -1,6 +1,6 @@
 partdown 2
 part "Flanged bearing, round bore" {
-  // Made to the sizes listed for the vendors' flanged bearings (as tabled by FRCDesignApp, flanges from REV's drawings and WCP's files). It is not the maker's own file.
+  // Made to the sizes listed for the vendors' flanged bearings (as tabled by FRCDesignApp, flanges from REV's drawings and WCP's files). It is not the manufacturer's own file.
   bought
   designation "Flanged bearing, {bore:inch} x {od:inch} x {width:inch} in"
   material "bearing steel" (density: 0.0078 g/mm3)

@@ -5,8 +5,8 @@ part "0.1 in crimp plug, male, 3 way, PWM and CAN (REV and CTRE cables)" {
   // GAUGE: 22 to 28 AWG.
   // PWM order: signal (white), power (red), ground (black).
   // CAN on older CTRE devices: high (yellow), empty, low (green).
-  // rough: the common 14 mm long crimp housing. Makers differ by about 0.5 mm.
-  // It is not the maker's own file.
+  // rough: the common 14 mm long crimp housing. Manufacturers differ by about 0.5 mm.
+  // It is not the manufacturer's own file.
   bought
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)
   color "#1a1b1e"

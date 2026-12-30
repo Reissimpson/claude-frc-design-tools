@@ -3,8 +3,8 @@ part "Quick disconnect, .250 in, female, insulated, 16 to 14 AWG" {
   // WIRE: wire_1 enters the sleeve. mate is the open end for a 6.35 x 0.8 mm tab.
   // GAUGE: 16 to 14 AWG. For compressors, switches and small motors.
   // WIDEST ACROSS THE WIRE: 9.2 x 5.6 mm.
-  // rough: typical sizes, not one maker's drawing.
-  // It is not the maker's own file.
+  // rough: typical sizes, not one manufacturer's drawing.
+  // It is not the manufacturer's own file.
   bought
   material "Tinned brass in a nylon sleeve" (density: 0.003 g/mm3)
   color "#1f5fbf"

@@ -1,6 +1,6 @@
 partdown 2
 part "Shoulder bolt, 3/8 in, 5/16 in thread" {
-  // Made to official dimensions, measured from WCP-0106 and WCP-0351. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0106 and WCP-0351. It is not the manufacturer's own file.
   bought
   designation "Shoulder bolt, 3/8 x {shoulder:inch} in, 5/16 in thread"
   material "alloy steel" (density: 0.00785 g/mm3)

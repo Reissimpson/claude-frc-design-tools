@@ -4,24 +4,24 @@
 
 | CAD you can get | Parts |
 |---|---|
-| The maker's own file, downloaded from the maker | 1,116 |
-| The maker's file, in a shared folder that you open in a browser | 57 |
+| The manufacturer's own file, downloaded from the manufacturer | 1,116 |
+| The manufacturer's file, in a shared folder that you open in a browser | 57 |
 | Only our drawing | 153 |
 | No file: name, part number and sometimes a product page | 192 |
 
-426 parts have a drawing by Claude, 273 of them next to a maker's file.
+426 parts have a drawing by Claude, 273 of them next to a manufacturer's file.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
 | `python frcparts.py search spacer 1/2 hex` | Find parts. Every word must match |
-| `python frcparts.py search --maker rev --category gears --has-cad` | Filter by maker and category |
+| `python frcparts.py search --brand rev --category gears --has-cad` | Filter by manufacturer and category |
 | `python frcparts.py show WCP-0940` | Links and notes for one part |
 | `python frcparts.py get WCP-0940 am-0028 -o cad` | Download CAD |
 | `python frcparts.py get WCP-0700 --drawn` | Take our drawing instead |
 | `python frcparts.py list --groups` | Everything it covers |
-| `python frcparts.py check --maker andymark` | Test the links |
+| `python frcparts.py check --brand andymark` | Test the links |
 
 Put `#` in quotes, as in `search "#25" sprocket`, or your shell drops it.
 
@@ -36,7 +36,7 @@ Put `#` in quotes, as in `search "#25" sprocket`, or your shell drops it.
 
 ## Where the links go
 
-| Maker | Part numbers | With a download | In a shared folder |
+| Manufacturer | Part numbers | With a download | In a shared folder |
 |---|---|---|---|
 | West Coast Products | 605 | 587 | |
 | REV Robotics | 319 | 292 | |
@@ -53,8 +53,8 @@ Put `#` in quotes, as in `search "#25" sprocket`, or your shell drops it.
 
 ## Our drawings
 
-- They follow makers' listed dimensions, and measurements of makers' parts. They are not the makers' files.
-- They are simplified: screws have no threads, for example. Take weights from the maker.
+- They follow manufacturers' listed dimensions, and measurements of manufacturers' parts. They are not the manufacturers' files.
+- They are simplified: screws have no threads, for example. Take weights from the manufacturer.
 - All 426 STEP files open as valid solids in OpenCASCADE, the kernel that FreeCAD uses. None was compared with a part in hand.
 - The groups, and some of the listed sizes, follow [FRCDesignLib](https://frcdesign.org), a great Onshape library. If you use Onshape, start there.
 
@@ -70,7 +70,7 @@ Edit `catalog.json`, then open a pull request. A part looks like this:
  "group": "Motors",
  "sources": [
   {
-   "maker": "West Coast Products",
+   "manufacturer": "West Coast Products",
    "part_number": "WCP-0940",
    "cad_url": "https://wcproducts.info/files/frc/cad/WCP-0940.STEP",
    "cad_kind": "step",
@@ -80,6 +80,6 @@ Edit `catalog.json`, then open a pull request. A part looks like this:
 }
 ```
 
-- Link to the maker's own site. Don't add a maker's file.
+- Link to the manufacturer's own site. Don't add a manufacturer's file.
 - `cad_kind` is `step` or `file` for one file, `zip`, or `folder`.
 - Run `python frcparts.py get <id>` before you send it.

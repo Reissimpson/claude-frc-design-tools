@@ -1,6 +1,6 @@
 partdown 2
 part "Shoulder bolt, 1/4 in, #10-32 thread" {
-  // Made to official dimensions, measured from WCP-0473, 0474 and 0524. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0473, 0474 and 0524. It is not the manufacturer's own file.
   bought
   designation "Shoulder bolt, 1/4 x {shoulder:inch} in, #10-32"
   material "alloy steel" (density: 0.00785 g/mm3)

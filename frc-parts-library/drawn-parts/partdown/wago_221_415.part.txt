@@ -4,7 +4,7 @@ part "WAGO lever splice, 5 wires (221-415)" {
   // GAUGE: 24 to 12 AWG, stripped 11 mm. Rated 32 A or less by the wire.
   // WIDEST ACROSS THE WIRES: 29.9 x 8.3 mm. The levers swing up toward +Z, so leave 15 mm above them.
   // Sizes from WAGO's data sheets, with the side shape measured on a 221-415 model.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "WAGO 221-415"
   material "Clear splice housing with copper bar" (density: 0.0012 g/mm3)

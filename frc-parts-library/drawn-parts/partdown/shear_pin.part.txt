@@ -1,6 +1,6 @@
 partdown 2
 part "Shear pin for 3D prints" {
-  // Made to official dimensions, measured from WCP-2379 to 2385. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-2379 to 2385. It is not the manufacturer's own file.
   bought
   designation "Shear pin, {dia} mm x {length:inch} in"
   material "Steel 1018"

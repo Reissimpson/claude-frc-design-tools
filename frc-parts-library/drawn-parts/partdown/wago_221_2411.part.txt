@@ -4,7 +4,7 @@ part "WAGO inline lever splice, 2 wires (221-2411, REV-15-2491)" {
   // GAUGE: 24 to 12 AWG, stripped 11 mm.
   // WIDEST ACROSS THE WIRE: 8.1 x 8.9 mm. The levers swing up toward +Z.
   // Outside sizes from REV's page for REV-15-2491. rough: the shape inside those sizes is simplified.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "WAGO 221-2411"
   material "Clear splice housing with copper bar" (density: 0.0012 g/mm3)

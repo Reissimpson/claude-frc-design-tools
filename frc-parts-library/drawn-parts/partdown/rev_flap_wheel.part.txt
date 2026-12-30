@@ -1,6 +1,6 @@
 partdown 2
 part "REV ION flap wheel, 1/2 in hex" {
-  // Made to official dimensions, measured from REV-21-2704, 2705 and 2706. It is not the maker's own file.
+  // Made to official dimensions, measured from REV-21-2704, 2705 and 2706. It is not the manufacturer's own file.
   bought
   param durometer: count = 1 in 0..2 "Durometer: 0 = 30A, 1 = 40A, 2 = 60A"
   param cut_to: length = 101.6 in 50.8..101.6 "Cut to this diameter: marked every 1/4 in from 2 in"

@@ -1,6 +1,6 @@
 partdown 2
 part "Nut, M3" {
-  // Made to the sizes listed for the DIN 985, ISO 4032 and ISO 4035 standards. It is not the maker's own file.
+  // Made to the sizes listed for the DIN 985, ISO 4032 and ISO 4035 standards. It is not the manufacturer's own file.
   bought
   designation "M3 nut, {height} mm high"
   material "Steel 1018"

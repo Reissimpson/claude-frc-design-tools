@@ -1,6 +1,6 @@
 partdown 2
 part "#35 sprocket, any tooth count, 1/2 in hex" {
-  // Made to official dimensions, measured from WCP-0973 to WCP-0979. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0973 to WCP-0979. It is not the manufacturer's own file.
   bought
   designation "WCP #35 double hub sprocket, 1/2 in hex, {teeth} teeth"
   material "6061-T6"

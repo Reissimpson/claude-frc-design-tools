@@ -1,6 +1,6 @@
 partdown 2
 part "WCP straight flex wheel" {
-  // Made to official dimensions, measured from WCP-1073, 1281, 1284, 1287, 1290, 1293, 1296, 1299, 1302, 1358, 1361 and 2327. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-1073, 1281, 1284, 1287, 1290, 1293, 1296, 1299, 1302, 1358, 1361 and 2327. It is not the manufacturer's own file.
   bought
   param size: count = 4 in 0..11 "Size in inches: 0 = 1-5/8 x 1/2 solid hex, 1 = 1-5/8 x 1 solid hex, 2 = 2 x 1/2 solid hex, 3 = 2 x 1 solid hex, 4 = 3 x 1 solid hex, 5 = 3 x 1 six spoke solid hex, 6 = 4 x 1 solid hex, 7 = 1-5/8 x 1/2 stretch hex, 8 = 2 x 1/2 stretch hex, 9 = 3 x 1 stretch round, 10 = 3 x 1 straight spoke stretch round, 11 = 4 x 1 stretch round"
   param durometer: count = 1 in 0..2 "Durometer: 0 = 30A, 1 = 45A, 2 = 60A"

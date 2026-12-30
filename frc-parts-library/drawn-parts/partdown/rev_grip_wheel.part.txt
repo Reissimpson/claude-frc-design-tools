@@ -1,6 +1,6 @@
 partdown 2
 part "REV ION grip wheel" {
-  // Made to official dimensions, measured from REV-21-2043, 2047, 2432, 2433, 2444, 2445 and 2446. It is not the maker's own file.
+  // Made to official dimensions, measured from REV-21-2043, 2047, 2432, 2433, 2444, 2445 and 2446. It is not the manufacturer's own file.
   bought
   param size: count = 4 in 0..6 "Size: 0 = 1 in, 1/2 in hex, 1 = 2 in, 1/2 in hex, 2 = 2 in, MAXSpline, 3 = 3 in, MAXSpline, 4 = 4 in, MAXSpline, 5 = 5 in, MAXSpline, 6 = 6 in, MAXSpline"
   param durometer: count = 2 in 0..2 "Durometer: 4 to 6 in come only in 60A: 0 = 30A, 1 = 45A, 2 = 60A"

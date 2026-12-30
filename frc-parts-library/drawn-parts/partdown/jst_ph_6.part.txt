@@ -5,7 +5,7 @@ part "JST PH plug, 6 circuits, 2 mm (PHR-6)" {
   // WIDEST ACROSS THE WIRES: 13.8 x 4.5 mm.
   // Used for: SPARK MAX encoder port.
   // Sizes from JST's PH drawing and a PHR-4 model.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   designation "JST PHR-6"
   material "Nylon connector housing with tin plated contacts" (density: 0.0018 g/mm3)

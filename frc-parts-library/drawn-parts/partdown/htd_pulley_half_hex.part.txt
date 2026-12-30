@@ -1,6 +1,6 @@
 partdown 2
 part "HTD 5 mm pulley, any tooth count, 1/2 in hex" {
-  // Made to official dimensions, measured from WCP-0562 to WCP-0565 and WCP-0990 to WCP-0994. It is not the maker's own file.
+  // Made to official dimensions, measured from WCP-0562 to WCP-0565 and WCP-0990 to WCP-0994. It is not the manufacturer's own file.
   bought
   designation "WCP HTD 5 mm pulley, 1/2 in hex, {teeth} teeth"
   material "6061-T6"

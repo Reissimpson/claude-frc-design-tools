@@ -1,6 +1,6 @@
 partdown 2
 part "Standoff, 1/4 in, #10-32, any length" {
-  // Made to the sizes listed for McMaster's 1/4 in standoffs. It is not the maker's own file.
+  // Made to the sizes listed for McMaster's 1/4 in standoffs. It is not the manufacturer's own file.
   bought
   designation "Standoff, 1/4 in, #10-32 x {length:inch} in"
   material "6061-T6"

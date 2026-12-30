@@ -4,7 +4,7 @@ part "Ethernet plug, RJ45, with a strain boot" {
   // WIDEST ACROSS THE CABLE: 12.6 x 10.2 mm. Leave 15 mm past the boot before the first bend.
   // mate is where the face of the jack meets the plug. The front 11 mm goes into the jack.
   // The plug is the standard 11.7 mm wide (IEC 60603-7). rough: boots differ between cables.
-  // It is not the maker's own file.
+  // It is not the manufacturer's own file.
   bought
   material "Plastic plug and rubber boot" (density: 0.0012 g/mm3)
   color "#2b2d31"

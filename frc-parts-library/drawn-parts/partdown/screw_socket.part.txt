@@ -1,6 +1,6 @@
 partdown 2
 part "Socket head screw, #4-40, #6-32, #8-32 or 1/4-20" {
-  // Made to the sizes listed for McMaster's, AndyMark's and WCP's screws (as tabled by FRCDesignApp, with ASME B18.3 keys). It is not the maker's own file.
+  // Made to the sizes listed for McMaster's, AndyMark's and WCP's screws (as tabled by FRCDesignApp, with ASME B18.3 keys). It is not the manufacturer's own file.
   bought
   designation "Socket head cap screw, {thread:inch} in thread x {length:inch} in"
   material "alloy steel" (density: 0.00785 g/mm3)

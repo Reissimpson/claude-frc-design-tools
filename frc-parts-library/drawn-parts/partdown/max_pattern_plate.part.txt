@@ -1,6 +1,6 @@
 partdown 2
 part "MAX Pattern plate, 1 to 15 positions" {
-  // Made to official dimensions, measured from REV-21-2860, 2861 and 2862. It is not the maker's own file.
+  // Made to official dimensions, measured from REV-21-2860, 2861 and 2862. It is not the manufacturer's own file.
   bought
   designation "MAX Pattern plate, {positions} positions, {length:inch} x 2 x 0.118 in"
   material "6061-T6"
