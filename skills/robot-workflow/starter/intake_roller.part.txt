@@ -1,0 +1,10 @@
+partdown 3
+part "STAND-IN - intake roller" {
+  use layout = part("layout.part")
+  material "6061-T6"
+  sketch tube_plan on yz(-layout.intake_plate_x) {
+    outline = circle(d: 50.8 mm, center: layout.intake_roller) - circle(d: 44.4 mm, center: layout.intake_roller)
+  }
+  tube = extrude(tube_plan, 2 * layout.intake_plate_x)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

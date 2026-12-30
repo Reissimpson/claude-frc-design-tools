@@ -1,0 +1,16 @@
+partdown 3
+// Pivot plates, arms and roller. It builds alone, and bolts to the frame's side rails.
+assembly "INTAKE" {
+  use layout = part("layout.part")
+  use mount = part("intake_mount.part", inner_x: layout.frame_half)
+  use mount_left = part("intake_mount.part", inner_x: -layout.frame_half - layout.plate)
+  use arm = part("intake_arm.part", inner_x: layout.intake_plate_x)
+  use arm_left = part("intake_arm.part", inner_x: -layout.intake_plate_x - layout.plate)
+  use roller = part("intake_roller.part")
+  joint mount_seat = fixed(world, mount.seat, same_way: true)
+  joint mount_left_seat = fixed(world, mount_left.seat, same_way: true)
+  // Down is 0, folded is the full travel
+  joint swing = revolute(mount.pivot, arm.pivot, same_way: true, limit: 0..layout.intake_travel, at: 0 deg)
+  joint roller_seat = fixed(arm.seat, roller.seat, same_way: true)
+  joint arm_left_seat = fixed(arm.seat, arm_left.seat, same_way: true)
+}

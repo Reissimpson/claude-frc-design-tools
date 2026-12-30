@@ -1,0 +1,12 @@
+partdown 3
+part "25POLY - INTAKE 02, arm" {
+  use layout = part("layout.part")
+  param inner_x = 290 mm in -400..400 mm "Face nearest the left, from the robot's middle"
+  material "Polycarbonate"
+  sketch arm_plan on yz(inner_x) {
+    outline = slot(from: layout.intake_pivot, to: layout.intake_roller, width: 50 mm)
+  }
+  arm = extrude(arm_plan, layout.plate)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame pivot = place(origin: [layout.frame_half, layout.intake_pivot[0], layout.intake_pivot[1]], z: [1, 0, 0], x: [0, 1, 0])
+}

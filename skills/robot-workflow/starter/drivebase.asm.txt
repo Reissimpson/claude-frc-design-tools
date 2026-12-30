@@ -1,0 +1,19 @@
+partdown 3
+// Frame, swerve, bumpers, belly pan and electronics go here. So far it has only the frame. It builds alone.
+assembly "DRIVEBASE" {
+  use layout = part("layout.part")
+  let z = layout.rail_bottom + layout.rail_tall / 2
+  let side = layout.frame_half - layout.rail_wide / 2
+  use rail_right = part("rail.part", length: 2 * layout.frame_half)
+  use rail_left = part("rail.part", length: 2 * layout.frame_half)
+  use rail_front = part("rail.part", length: 2 * (layout.frame_half - layout.rail_wide))
+  use rail_back = part("rail.part", length: 2 * (layout.frame_half - layout.rail_wide))
+  frame right = place(origin: [side, 0, z], z: [0, 0, 1], x: [1, 0, 0])
+  frame left = place(origin: [-side, 0, z], z: [0, 0, 1], x: [1, 0, 0])
+  frame front = place(origin: [0, side, z], z: [0, 0, 1], x: [0, 1, 0])
+  frame back = place(origin: [0, -side, z], z: [0, 0, 1], x: [0, 1, 0])
+  joint rail_right_seat = fixed(right, rail_right.middle, same_way: true)
+  joint rail_left_seat = fixed(left, rail_left.middle, same_way: true)
+  joint rail_front_seat = fixed(front, rail_front.middle, same_way: true)
+  joint rail_back_seat = fixed(back, rail_back.middle, same_way: true)
+}

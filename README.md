@@ -16,13 +16,22 @@ Tools for designing FRC robots with Claude or another AI agent. The parts librar
 
 Claude picks a layout, gets the CAD for the real parts and builds a first version. Then tell it what's wrong, and go again.
 
+**For a whole robot**, Claude follows [this workflow](skills/robot-workflow/SKILL.md):
+
+1. Rules, and a 2D side view for the motion
+2. One layout file with every shared number
+3. A subassembly for each mechanism, built and checked alone
+4. Merge, and check for clashes in every position
+5. Wires
+6. Rounds of corrections, each one logged
+
 **If downloads are blocked:** Claude's sandbox may not reach the manufacturers' sites. It then uses the drawings from this repository, or gives you links to click. To fix that, allow the hosts listed in [`AGENTS.md`](AGENTS.md) in your network settings.
 
 ## What's in it
 
 | Folder | What it is |
 |---|---|
-| [`skills`](skills) | Six skills: a quick start, the parts tool, a robot rulebook, design style, printed threads and wiring |
+| [`skills`](skills) | Seven skills: a quick start, a workflow for a whole robot, the parts tool, a robot rulebook, design style, printed threads and wiring |
 | [`frc-parts-library`](frc-parts-library) | A catalog of about 1,500 FRC parts as a spreadsheet, and 426 parts drawn by Claude as STEP files |
 | [`design-log`](design-log) | An empty log for your own corrections, which the skills read |
 

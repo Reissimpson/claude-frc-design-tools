@@ -1,0 +1,12 @@
+partdown 3
+part "TUBE - CHASSIS 01, 2x1 rail" {
+  use layout = part("layout.part")
+  param length = 685.8 mm in 100..900 mm "Length"
+  let wall = 3.175 mm
+  material "6061-T6"
+  sketch tube_plan on xz {
+    outline = rect(layout.rail_wide, layout.rail_tall) - rect(layout.rail_wide - 2 * wall, layout.rail_tall - 2 * wall)
+  }
+  tube = extrude(tube_plan, length, both: true)
+  frame middle = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
