@@ -46,6 +46,8 @@ def step_text(path, fit):
     elif (fit or {}).get("recolor"):
         text = step_paint.recolor(text, fit["recolor"])
         colors = "the manufacturer's, but we swapped the file's placeholder color"
+    if colors.startswith("the manufacturer's"):
+        text = step_paint.spread(text)
     if (fit or {}).get("note"):
         notes.append(fit["note"])
     return text, colors, notes

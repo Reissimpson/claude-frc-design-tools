@@ -54,6 +54,32 @@ def recolor(text, swap):
     return COLOR.sub(new, text)
 
 
+REPRESENTATION = re.compile(r"\w*SHAPE_REPRESENTATION\b")
+ON_WHOLE = re.compile(r"#(\d+)\s*=\s*\w*SHAPE_REPRESENTATION\s*\(")
+ON_ANY = re.compile(r"STYLED_ITEM\s*\(\s*'[^']*'\s*,\s*\([^)]*\)\s*,\s*#(\d+)")
+
+
+def spread(text):
+    """Some files color the whole part at once, on its shape representation, and many tools skip that and show it grey.
+    This gives the same color to each body in it that has none of its own. Colors on single faces stay."""
+    if not {m[1] for m in ON_WHOLE.finditer(text)} & {m[1] for m in ON_ANY.finditer(text)}:
+        return text
+    _, ents = split(text)
+    styled = [(n, refs(e)) for n, e in ents.items() if e.startswith("STYLED_ITEM")]
+    own = {r[-1] for _, r in styled if r}
+    bodies = set(solids(ents)) - own
+    new, top = [], max(ents) + 1
+    for _, r in styled:
+        if len(r) > 1 and REPRESENTATION.match(ents.get(r[-1], "")):
+            for b in [b for b in refs(ents[r[-1]]) if b in bodies]:
+                bodies.discard(b)
+                new.append("#%d=STYLED_ITEM('color',(%s),#%d);" % (top + len(new), ",".join("#%d" % s for s in r[:-1]), b))
+    if not new:
+        return text
+    end = text.rindex("ENDSEC;")
+    return text[:end] + "\n".join(new) + "\n" + text[end:]
+
+
 def paint(text, color="#c9cdd2", bodies=None, faces=None):
     """Color a STEP file. `color` is for the whole part. `bodies` and `faces` are {color: [entity numbers]}."""
     head, ents = split(text)
