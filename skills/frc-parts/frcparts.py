@@ -10,7 +10,7 @@ Needs Python 3.8 or later and nothing else.
   python frcparts.py search kraken x60          find parts by words
   python frcparts.py search bearing --brand rev --category bearings
   python frcparts.py show WCP-0940              everything known about one part
-  python frcparts.py get WCP-0940 REV-21-1650   download CAD into ./cad
+  python frcparts.py get WCP-0940 REV-21-1650   download CAD into ./cad, colored, for any CAD tool
   python frcparts.py list                       categories and how many parts each has
   python frcparts.py check --brand andymark     test download links
 
@@ -266,7 +266,30 @@ def cmd_show(args, parts):
     return 0
 
 
+def with_colors(r, fits):
+    """Give a file that was just downloaded its colors, in place. Shapes stay as they are."""
+    import ready
+    files, notes = [], []
+    for f in map(Path, r["files"]):
+        files.append(str(f))
+        if f.suffix.lower() not in (".step", ".stp", ".x_t"):
+            continue
+        fit = fits.get(r["url"])
+        if fit and len(r["files"]) > 1 and f.stat().st_size != fit["bytes"]:
+            fit = None  # another file from the same zip
+        text, colors, more = ready.step_text(f, fit, r["name"], r["from"])
+        if f.suffix.lower() == ".x_t":
+            f = f.with_suffix(".step")
+            files.append(str(f))
+        f.write_text(text, encoding="latin-1", newline="\n")
+        notes += ["Colors: " + colors] + more
+    r.update(files=files, note="; ".join(filter(None, [r["note"]] + notes)) or None)
+    return r
+
+
 def cmd_get(args, parts):
+    import ready
+    fits = ready.fits()
     results, bad, todo, others = [], 0, [], {}
     for key in args.parts:
         p = find(parts, key)
@@ -277,8 +300,18 @@ def cmd_get(args, parts):
             bad += 1
             results.append({"id": key, "files": [], "from": None, "note": "not in the catalog"})
     out = Path(args.out)
+
+    def one(t):
+        r = save(t[0], out, t[1])
+        if not r["files"] or args.plain or r["note"] == "already here":
+            return r
+        try:
+            return with_colors(r, fits)
+        except Exception as e:
+            r["note"] = "; ".join(filter(None, [r["note"], f"Not colored: {type(e).__name__}: {e}"]))
+            return r
     with concurrent.futures.ThreadPoolExecutor(3) as pool:
-        for r in pool.map(lambda t: save(t[0], out, t[1]), todo):
+        for r in pool.map(one, todo):
             if others[r["id"]]:
                 also = "The same part number also covers: " + ", ".join(others[r["id"]])
                 r["note"] = "; ".join(filter(None, [r["note"], also]))
@@ -299,6 +332,7 @@ def cmd_get(args, parts):
 
 def cmd_add(args, parts):
     """Put parts into a 3D Builds design: the manufacturer's file, colored, with named mounting points."""
+    import part_colors
     import ready
     into = Path(args.into)
     cad = Path(args.cad) if args.cad else into.resolve().parent / "cad"
@@ -325,13 +359,13 @@ def cmd_add(args, parts):
         number = source.get("part_number") or p["id"]
         # Sizes that share one number keep their own ids.
         name = ready.slug(number if norm(number) == norm(p["id"]) or not same_number(parts, number, p) else p["id"])
-        text, colors, notes = ready.step_text(path, fit)
+        text, colors, notes = ready.step_text(path, fit, p["name"], r["from"])
         step = cad / (name + ".step")
         step.write_text(text, encoding="latin-1", newline="\n")
         into.mkdir(parents=True, exist_ok=True)
         title = p["name"] + (f" ({number})" if source.get("part_number") else "")
         if fit and fit.get("stock"):
-            color = (fit.get("paint") or {}).get("color") or ready.METAL
+            color = fit["stock"].get("color") or part_colors.usual(p["name"], r["from"])
             text, more = ready.stock(title, number, r["from"], step.name, fit["stock"], color)
             use = into / (name + ".part.txt")
             res.update(use=f'part("{name}.part", length: 300 mm)', **more)
@@ -447,6 +481,7 @@ def main():
     s = sub.add_parser("get", help="download CAD")
     s.add_argument("parts", nargs="+", help="part numbers or ids")
     s.add_argument("-o", "--out", default="cad", help="folder (default: cad)")
+    s.add_argument("--plain", action="store_true", help="leave each file exactly as the manufacturer has it, without colors")
     s.add_argument("--json", action="store_true")
     s = sub.add_parser("add", help="put parts into a 3D Builds design, colored and ready to place")
     s.add_argument("parts", nargs="+", help="part numbers or ids, or a group: " + ", ".join(GROUPS))

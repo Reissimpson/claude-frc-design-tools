@@ -21,13 +21,14 @@ Python 3.8 or later, no packages. The sketch tool needs Node 18 or later instead
 ```
 python frcparts.py search bearing 1/2 hex --brand rev --json   # find parts; every word must match
 python frcparts.py show WCP-0940 --json                        # links and notes for one part
-python frcparts.py get WCP-0940 REV-21-1650 -o cad --json      # the plain file, for any CAD tool
+python frcparts.py get WCP-0940 REV-21-1650 -o cad --json      # the file, colored, for any CAD tool
 python frcparts.py list --groups                               # what the catalog covers
 ```
 
 - Every bought part in a design is the manufacturer's own file. Never redraw one.
 - Exit code 1 means that something wasn't found or gave no file. The `note` field says why.
-- Most files are STEP. A few are Parasolid (`.x_t`) or come from a zip. `add` turns them all into STEP, and `get` leaves them as they are.
+- Most files are STEP. A few are Parasolid (`.x_t`) or come from a zip. Both commands turn Parasolid into STEP.
+- Import only files that `add` or `get` wrote. Many of the manufacturers' files have no color or a placeholder, and these commands set the real one.
 - Don't download the whole catalog. Get only the parts that the robot uses, and keep the files.
 - Never guess a part number or a link. If a part isn't here, say so and point to the manufacturer's site.
 

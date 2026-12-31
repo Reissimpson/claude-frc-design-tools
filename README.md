@@ -91,7 +91,7 @@ The files land in a folder named `cad`. No Python? Open [`catalog.csv`](frc-part
 ## Good to know
 
 - **Manufacturers' files are not in this repository.** The catalog links to them, and the tool downloads them from the manufacturer. Each manufacturer's own terms apply to its files.
-- **Shapes and sizes in those files are never changed.** The tool turns other formats into STEP, adds colors where a file has none, and notes where the mounting points are.
+- **Shapes and sizes in those files are never changed.** The tool turns other formats into STEP, sets the real colors where a file has none, and notes where the mounting points are.
 - Lines marked *(unconfirmed)* in the skills are guesses. Nothing made with the wiring method has been built yet.
 - Check every size and limit against the current game manual.
 - This is a personal project. It isn't affiliated with or endorsed by Anthropic, FIRST, Onshape or any manufacturer named here. Product names belong to their owners.

@@ -15,7 +15,7 @@ description: "Put real FRC parts into a design: motors, swerve modules, gears, w
 python frcparts.py add @drivebase @electronics WCP-1302 --into robot/project
 ```
 
-For each part, this downloads the manufacturer's file, translates it if it isn't STEP, adds colors if it has none, and writes a small file with its mounting points. Then:
+For each part, this downloads the manufacturer's file, translates it if it isn't STEP, gives it its real colors, and writes a small file with its mounting points. Then:
 
 1. Run `imports.add` with the list of files that it prints.
 2. Use a part as it says: `use hub = assembly("rev_11_1850.asm")`.
@@ -31,13 +31,14 @@ For each part, this downloads the manufacturer's file, translates it if it isn't
 ```
 python frcparts.py search bearing 1/2 hex --brand rev --json   # every word must match
 python frcparts.py show WCP-0940 --json                        # links and notes for one part
-python frcparts.py get WCP-0940 REV-21-1650 -o cad --json      # the file as it comes, for other CAD tools
+python frcparts.py get WCP-0940 REV-21-1650 -o cad --json      # the same files, colored, for other CAD tools
 python frcparts.py list --groups                               # what it covers
 ```
 
 - Never guess a part number or a link. If a part isn't in the catalog, say so.
 - "No file to download" means that no direct link was found. Give the user the product page, and ask them to attach the STEP file. List all such parts once, in one message. Or pick an equal part that has a file.
-- Where our notes say that colors were added, the manufacturer's file had none, or only a placeholder. Shapes and sizes are never changed.
+- **Colors: import only the files that `add` or `get` wrote**, never one you downloaded yourself or took from `cad/original`. Two in three of the manufacturers' files have no color, or a placeholder. The tool sets the real one, body by body, from product photos (`fits.json`), and a part it doesn't know gets the usual color of its kind (`part_colors.py`). No body comes in without one. Shapes and sizes are never changed.
+- A part that still shows without its color came in some other way, or with an older version of these tools. Update them, run `add` again, and import the file as a revision.
 
 ## If a download is blocked
 

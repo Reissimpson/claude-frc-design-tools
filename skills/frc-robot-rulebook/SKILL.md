@@ -44,7 +44,7 @@ A quick rough sketch at the start is fine. It is a guess to react to, and doesn'
 Every bought part in the model is the manufacturer's own file, never a redraw: swerve modules, motors, gearboxes, electronics, battery, tube, shaft, bearings, gears, pulleys, wheels, gussets and screws. Bring them in before drawing around them.
 
 Look in this order:
-1. The `frc-parts` skill. `frcparts.py add` downloads the manufacturer's file, gives it colors if it has none, and names its mounting points.
+1. The `frc-parts` skill. `frcparts.py add` downloads the manufacturer's file, gives it its real colors, and names its mounting points.
 2. A file the user has attached.
 3. The manufacturer's product page, or FRCDesignLib in Onshape. Ask the user for the file.
 

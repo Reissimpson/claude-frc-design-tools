@@ -80,6 +80,43 @@ def spread(text):
     return text[:end] + "\n".join(new) + "\n" + text[end:]
 
 
+def strip(text):
+    """Take the colors out, so that paint() can set them body by body. For files whose own colors are a placeholder."""
+    return re.sub(r"#\d+\s*=\s*(?:(?:OVER_RIDING_)?STYLED_ITEM|MECHANICAL_DESIGN_GEOMETRIC_PRESENTATION_REPRESENTATION)\b"
+                  r"(?:[^;']|'[^']*')*;", "", text)
+
+
+def bare(text):
+    """The bodies that still have a face without any color, which a CAD tool shows in its own grey."""
+    _, ents = split(text)
+    done = {r[-1] if not e.startswith("OVER") else r[-2] for e in ents.values()
+            if e.startswith(("STYLED_ITEM", "OVER_RIDING_STYLED_ITEM")) for r in [refs(e)] if len(r) > 1}
+    out = []
+    for s in solids(ents):
+        if s in done:
+            continue
+        shells = [n for r in refs(ents[s]) for n in ([r] + (refs(ents[r]) if ents.get(r, "").startswith("ORIENTED") else []))
+                  if ents.get(n, "").startswith(("CLOSED_SHELL", "OPEN_SHELL"))]
+        if any(n not in done and any(f not in done for f in refs(ents[n])) for n in shells):
+            out.append(s)
+    return out
+
+
+def fill(text, color):
+    """Give those bodies a color. Every color that is in the file stays."""
+    left = bare(text)
+    if not left:
+        return text
+    top = max(int(m[1]) for m in ENTITY.finditer(text)) + 1
+    chain = ["COLOUR_RGB('',%.6f,%.6f,%.6f)" % rgb(color), "FILL_AREA_STYLE_COLOUR('',#%d)", "FILL_AREA_STYLE('',(#%d))",
+             "SURFACE_STYLE_FILL_AREA(#%d)", "SURFACE_SIDE_STYLE('',(#%d))", "SURFACE_STYLE_USAGE(.BOTH.,#%d)",
+             "PRESENTATION_STYLE_ASSIGNMENT((#%d))"]
+    new = ["#%d=%s;" % (top + i, c % (top + i - 1) if i else c) for i, c in enumerate(chain)]
+    new += ["#%d=STYLED_ITEM('color',(#%d),#%d);" % (top + 7 + i, top + 6, s) for i, s in enumerate(left)]
+    end = text.rindex("ENDSEC;")
+    return text[:end] + "\n".join(new) + "\n" + text[end:]
+
+
 def paint(text, color="#c9cdd2", bodies=None, faces=None):
     """Color a STEP file. `color` is for the whole part. `bodies` and `faces` are {color: [entity numbers]}."""
     head, ents = split(text)

@@ -1,9 +1,10 @@
 """Turn a manufacturer's CAD file into a part that is ready to place in a 3D Builds design.
 
-Used by `frcparts.py add`. It never redraws a shape:
+Used by `frcparts.py add`, and `get` for the colors. It never redraws a shape:
 
 - Parasolid files are translated to STEP (xt_step.py).
-- Files without any color get one (step_paint.py). fits.json holds the colors, body by body where that is known.
+- Every body gets a color (step_paint.py): the one that fits.json holds for that file, else the manufacturer's own, else
+  the usual color of that kind of part (part_colors.py).
 - A small assembly beside the STEP file names its mounting points: both ends and the middle of its axis, its largest
   flat side, its holes. They were measured from the manufacturer's file, and are kept in fits.json by its address.
 - Tube and shaft get a part file that cuts the manufacturer's own stock to any length.
@@ -12,11 +13,11 @@ import json
 import re
 from pathlib import Path
 
+import part_colors
 import step_paint
 import xt_step
 
 HERE = Path(__file__).resolve().parent
-METAL = "#c9cdd2"
 
 
 def fits():
@@ -28,27 +29,39 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_") or "part"
 
 
-def step_text(path, fit):
-    """(STEP text ready to import, where its colors come from, notes)"""
-    text, notes = path.read_text(encoding="latin-1"), []
+def step_text(path, fit, title="", by=""):
+    """(STEP text ready to import, where its colors come from, notes)
+
+    Every body leaves here with a color. In this order: the colors that fits.json holds for this very file, the
+    manufacturer's own, and for a file that nobody has looked at yet, the usual color of that kind of part."""
+    fit, notes = fit or {}, []
+    text = path.read_text(encoding="latin-1")
     if path.suffix.lower() == ".x_t":
         text, missed = xt_step.convert(text, path.stem)
         notes += ["Translated from the manufacturer's Parasolid file, same shapes"] + missed
-    colors = "the manufacturer's"
-    if not step_paint.has_colors(text):
-        p = (fit or {}).get("paint") or {}
-        if p.get("bodies") or p.get("faces"):
-            if path.stat().st_size != fit["bytes"]:
-                notes.append("The manufacturer changed this file since its colors were set, so it has one color now")
-                p = {"color": p.get("color")}
-        text = step_paint.paint(text, p.get("color") or METAL, p.get("bodies"), p.get("faces"))
-        colors = "added by us, because the manufacturer's file has none"
-    elif (fit or {}).get("recolor"):
-        text = step_paint.recolor(text, fit["recolor"])
-        colors = "the manufacturer's, but we swapped the file's placeholder color"
-    if colors.startswith("the manufacturer's"):
+    p, usual = fit.get("paint"), part_colors.usual(title, by)
+    if p:
+        if (p.get("bodies") or p.get("faces")) and path.stat().st_size != fit["bytes"]:
+            notes.append("The manufacturer changed this file since its colors were set, so look at them")
+            p = {"color": p["color"]} if not step_paint.has_colors(text) else None
+    elif not step_paint.has_colors(text):
+        p = {"color": usual}
+    if p:
+        colors = "set by us, because the manufacturer's file has none" + (" of its own" if step_paint.has_colors(text) else "")
+        text = step_paint.paint(step_paint.strip(text), p["color"], p.get("bodies"), p.get("faces"))
+    else:
+        colors = "the manufacturer's"
+        if fit.get("recolor"):
+            text = step_paint.recolor(text, fit["recolor"])
+            colors = "the manufacturer's, but we swapped a placeholder color"
         text = step_paint.spread(text)
-    if (fit or {}).get("note"):
+    if step_paint.bare(text):
+        text = step_paint.fill(text, usual)
+        colors += ", and ours on bodies without one"
+        left = step_paint.bare(text)
+        if left:
+            notes.append("%d bodies still have no color" % len(left))
+    if fit.get("note"):
         notes.append(fit["note"])
     return text, colors, notes
 
@@ -156,7 +169,7 @@ def stock(title, number, by, step, t, color):
     lines = ["partdown 3", 'part "%s" {' % quoted(title),
              "  // %s own stock from their CAD file, cut to length. X runs along it, Z along its taller side." % owned(by),
              "  bought", '  designation "%s, cut to {length:inch} in"' % quoted(number),
-             '  material "%s"' % t.get("material") or material(title), '  color "%s"' % color, "",
+             '  material "%s"' % (t.get("material") or material(title)), '  color "%s"' % color, "",
              '  param length: length = %s mm in 5 mm..%s mm "Cut length"' % (num(full), num(full)),
              '  param shift: length = 0 mm in -50 mm..50 mm "Slides the holes along the piece"',
              '  stock = import("%s", origin: place(origin: %s, z: %s, x: %s))'
