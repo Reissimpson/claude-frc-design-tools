@@ -1,6 +1,6 @@
 {
   "name": "frc-design",
-  "description": "Design FRC robots with Claude: a 2D sketch to approve, then a robot from the manufacturers' own CAD, with drivetrain, electronics, wires and belly pan. Eight skills and 1,442 real parts.",
+  "description": "Design FRC robots with Claude: a 2D sketch that moves, then a robot from the manufacturers' own CAD, with drivetrain, electronics, wires and belly pan. Nine skills and 1,442 real parts.",
   "author": { "name": "Reissimpson" },
   "homepage": "https://github.com/Reissimpson/claude-frc-design-tools",
   "repository": "https://github.com/Reissimpson/claude-frc-design-tools",

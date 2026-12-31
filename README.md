@@ -14,7 +14,7 @@ Tools for designing FRC robots with Claude or another AI agent. The parts librar
 
 > Design an over-the-bumper intake for this year's game piece, on a 27 x 27 in swerve robot. Show me a first version in 3D.
 
-**3. Look at the sketch.** Claude first draws the robot in 2D, from the side and from above, and waits for you. Say what to change. When you say yes, it builds the robot in 3D.
+**3. Look at the sketch.** Claude first draws the robot in 2D and waits for you. Drag the mechanisms, type a new size, or say what to change. When you say yes, it builds the robot in 3D.
 
 For a whole robot, pick the strongest model and high effort. With less, Claude tends to stop early.
 
@@ -27,6 +27,30 @@ What it does then, by [this workflow](skills/robot-workflow/SKILL.md):
 5. A belly pan with pockets, cut round all of that
 6. A check for clashes, and for anything that is still missing
 7. Rounds of corrections, each one logged
+
+## The 2D sketch
+
+![The 2025 example robot in the sketch tool, scoring on L4](docs/sketch.png)
+
+[A to-scale sketch](skills/robot-sketch/SKILL.md) on one page, for any robot:
+
+- Drag the arm, elevator, intake or climber through its travel, in the side, front or top view
+- Step through every position, with the real field pieces and the game piece on its way through the robot
+- Click a size and type a new one. Overlaps, height and reach are checked as you go
+- For a shooter: the shot curve, the wheel speed it needs and how far out it scores
+- Say or draw what you want, and Claude changes the sketch
+
+**Two robots are in it to use, change or draw again:** a [2026 dumper](skills/robot-sketch/sketches/dumper-2026.md) and a [2025 Reefscape robot](skills/robot-sketch/sketches/reefscape-2025.md), each with every step and number. Ask Claude: "Open the 2026 example sketch, and make it 26 x 30 in."
+
+It works without Claude too. With Node 18 or later:
+
+```
+git clone https://github.com/Reissimpson/claude-frc-design-tools
+cd claude-frc-design-tools/skills/robot-sketch
+node tools/sketch.cjs page my-sketches sketches/dumper-2026.json sketches/reefscape-2025.json
+```
+
+Then open `my-sketches/index.html` in a browser. New robot, in the menu at the top left, starts your own.
 
 ## The viewer
 
@@ -47,7 +71,7 @@ Just ask: "Make a viewer for this." It also takes a STEP file from Onshape or ot
 
 | Folder | What it is |
 |---|---|
-| [`skills`](skills) | Eight skills: a quick start, a workflow for a whole robot, a CAD viewer, the parts tool, a robot rulebook, design style, printed threads and wiring. With tools for the sketch, drivetrain, belly pan and wires |
+| [`skills`](skills) | Nine skills: a quick start, the 2D sketch, a workflow for a whole robot, a CAD viewer, the parts tool, a robot rulebook, design style, printed threads and wiring. With tools for the drivetrain, belly pan and wires |
 | [`frc-parts-library`](frc-parts-library) | A catalog of 1,442 FRC parts as a spreadsheet, 1,181 of them with the manufacturer's own CAD |
 | [`design-log`](design-log) | An empty log for your own corrections, which the skills read |
 

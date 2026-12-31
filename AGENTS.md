@@ -4,11 +4,12 @@ Asked to design a robot or mechanism? Read `skills/start-frc-robot/SKILL.md` fir
 
 ## The tools
 
-Python 3.8 or later, no packages. Each file explains itself at the top.
+Python 3.8 or later, no packages. The sketch tool needs Node 18 or later instead. Each file explains itself at the top.
 
 | Command, in `skills/` | What it does |
 |---|---|
-| `robot-workflow/tools/sketch.py sketch.json robot/sketch.html` | 2D side and top view, for the user to approve |
+| `node robot-sketch/tools/sketch.cjs new robot/my-robot.json` | The 2D sketch, for the user to approve: moves, has every position, and can be changed on the page. Also `edit`, `check`, `recipe` and `page` |
+| `robot-workflow/tools/sketch.py sketch.json robot/sketch.html` | A plain side and top view, if there is no Node |
 | `frc-parts/frcparts.py add @drivebase @electronics WCP-1302 --into robot/project` | Real parts into a 3D Builds design: colored, with named mounting points |
 | `robot-workflow/tools/chassis.py robot/project --width 27 --length 27` | Swerve drivetrain at any size, from those parts |
 | `robot-wiring/wires.py wires.json robot/project` | Power and CAN wires, plug to plug, with ties |
@@ -43,6 +44,7 @@ Read the skill that fits before you design: `skills/<name>/SKILL.md`.
 | Skill | Read it before |
 |---|---|
 | `start-frc-robot` | A new design that starts from nothing |
+| `robot-sketch` | A 2D sketch, or notes left on one |
 | `robot-workflow` | A robot with more than one mechanism |
 | `cad-viewer` | Showing a design, or changing one that has a viewer |
 | `frc-parts` | Any bought part, or a blocked download |

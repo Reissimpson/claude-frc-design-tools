@@ -3,7 +3,8 @@
 | Skill | What it teaches |
 |---|---|
 | [`start-frc-robot`](start-frc-robot/SKILL.md) | From one sentence to a 2D sketch you approve, then a complete robot in 3D |
-| [`robot-workflow`](robot-workflow/SKILL.md) | How to build a whole robot: sketch, shared layout, drivetrain, mechanisms, electronics, wires, belly pan and rounds of corrections. With tools for the sketch, drivetrain and pan |
+| [`robot-sketch`](robot-sketch/SKILL.md) | How to make a 2D sketch that moves: pivots, positions, field pieces, shot and limits. With the page, two finished robots, and a step-by-step guide to draw each again |
+| [`robot-workflow`](robot-workflow/SKILL.md) | How to build a whole robot: sketch, shared layout, drivetrain, mechanisms, electronics, wires, belly pan and rounds of corrections. With tools for the drivetrain and pan |
 | [`cad-viewer`](cad-viewer/SKILL.md) | How to make a fast web viewer for a design, refresh it, and work through the notes drawn in it. The viewer and its tools are in this folder |
 | [`frc-parts`](frc-parts/SKILL.md) | How to put the manufacturers' own CAD into a design. The tool and its catalog are in this folder |
 | [`cad-design-style`](cad-design-style/SKILL.md) | How to think a design through, and ten checks before showing it |

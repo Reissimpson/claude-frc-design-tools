@@ -15,9 +15,9 @@ One page: the job, this season's limits with rule numbers, the motor list, and o
 
 ## 2. The 2D sketch, and stop
 
-Draw the robot in 2D at real size, from the side and from above: frame, bumpers, game piece, field element, every mechanism in all its positions, battery and electronics. Settle pivots, lengths and travel here, where a change takes seconds. The user's own sketch counts as exact.
+Draw the robot in 2D at real size, from the side, the front and above: frame, bumpers, game piece, field element, every mechanism in all its positions, battery and electronics. Settle pivots, lengths and travel here, where a change takes seconds. The user's own sketch counts as exact.
 
-`python tools/sketch.py sketch.json robot/sketch.html` draws it. The top of that file explains sketch.json.
+`robot-sketch` has the page and the steps: mechanisms that move, every position, field pieces, the shot, overlaps and limits. Without Node, `python tools/sketch.py sketch.json robot/sketch.html` draws a plain side and top view. The top of that file explains sketch.json.
 
 **Then stop and let the user review it.** Nothing is built in 3D before they say yes, unless they told you not to wait.
 
